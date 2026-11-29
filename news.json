@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-11-28T20:30:13.589Z",
+ "updatedAt": "2026-11-29T00:07:04.365Z",
  "items": [
+  {
+   "id": "rss-3492225041",
+   "title": "学校近くの爆発で生徒10人死亡、110人超負傷 アフガニスタン",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 34.567,
+   "lon": 68.381,
+   "cat": "conflict",
+   "at": "2026-11-28T23:38:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255551.html?ref=rss",
+   "place": "アフガニスタン"
+  },
+  {
+   "id": "rss-2554383523",
+   "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.312,
+   "lon": 31.098,
+   "cat": "conflict",
+   "at": "2026-11-28T23:33:49.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2604716380",
+   "title": "スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.835,
+   "lon": -3.985,
+   "cat": "disaster",
+   "at": "2026-11-28T23:31:37.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83122",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-2621493999",
+   "title": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.191,
+   "lon": 84.376,
+   "cat": "conflict",
+   "at": "2026-11-28T23:29:27.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83123",
+   "place": "ネパール"
+  },
+  {
+   "id": "rss-3173968952",
+   "title": "ミャンマー軍、結婚式会場などを空爆 少なくとも30人死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.688,
+   "lon": 96.746,
+   "cat": "conflict",
+   "at": "2026-11-28T23:06:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664665",
+   "place": "ミャンマー"
+  },
+  {
+   "id": "rss-3190746571",
+   "title": "台湾・台北市長選、野党の蒋氏が接戦制し再選",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.716,
+   "lon": 121.902,
+   "cat": "politics",
+   "at": "2026-11-28T23:02:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664664",
+   "place": "台北"
+  },
   {
    "id": "rss-628334818",
    "title": "スペイン総選挙 きょう投開票 住宅価格高騰への対応など争点",
@@ -446,18 +518,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-438074813",
-   "title": "ウクライナ情報局幹部「ロシアに停戦応じる兆候全くみられず」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.818,
-   "lon": 30.723,
-   "cat": "conflict",
-   "at": "2026-11-27T20:23:20.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82824",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-387201634",
    "title": "茂木外相 ガザ「平和評議会」代表と面会 “復興へ積極支援”",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -492,18 +552,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664568",
    "place": "パレスチナ"
-  },
-  {
-   "id": "rss-1263305004",
-   "title": "台湾統一地方選挙 28日投票へ 台北市長選挙の勝敗など焦点",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 25.178,
-   "lon": 120.995,
-   "cat": "politics",
-   "at": "2026-11-27T08:17:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82484",
-   "place": "台北"
   },
   {
    "id": "rss-2801076485",
@@ -672,54 +720,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQOSG256DV0V21C26A1000000/",
    "place": "東京"
-  },
-  {
-   "id": "rss-3551607907",
-   "title": "ガザでイスラエルの暗殺作戦が激化、停戦履行迫る米政権の要求にも応じず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.919,
-   "lon": 34.457,
-   "cat": "conflict",
-   "at": "2026-11-27T02:48:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255500.html?ref=rss",
-   "place": "ガザ"
-  },
-  {
-   "id": "rss-1425587116",
-   "title": "中国、豪比の防衛協定を非難 南シナ海の「緊張高める」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 11.922,
-   "lon": 114.658,
-   "cat": "other",
-   "at": "2026-11-27T02:22:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664456",
-   "place": "南シナ海"
-  },
-  {
-   "id": "rss-2314583593",
-   "title": "ミャンマー大統領、ジェノサイド認定したICJ判決の一部には従わないと表明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 19.263,
-   "lon": 96.179,
-   "cat": "politics",
-   "at": "2026-11-27T02:20:34.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c6742dd74d4eo?at_medium=RSS&at_campaign=rss",
-   "place": "ミャンマー"
-  },
-  {
-   "id": "rss-2767484688",
-   "title": "バングラデシュから10万人受け入れ ? SNS炎上で動いた外務省 「 事実と異なる 」 政治部取材メモ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.977,
-   "lon": 89.871,
-   "cat": "other",
-   "at": "2026-11-27T02:15:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261127-IRPOU743BFHD7F6BY4ZVQNQTRE/",
-   "place": "バングラデシュ"
   }
  ]
 }
