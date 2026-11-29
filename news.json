@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-11-29T03:22:00.675Z",
+ "updatedAt": "2026-11-29T04:27:18.671Z",
  "items": [
+  {
+   "id": "rss-2987149477",
+   "title": "イエメン北部で「数百万人が飢餓に直面」 国際NGOトップが警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 15.671,
+   "lon": 43.83,
+   "cat": "other",
+   "at": "2026-11-29T04:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664684",
+   "place": "イエメン"
+  },
   {
    "id": "rss-3207377095",
    "title": "中国で人気のぽっちゃりヒョウ、高齢で減量中止 健康優先",
@@ -708,18 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664497",
    "place": "フランス"
-  },
-  {
-   "id": "rss-3701156564",
-   "title": "オーストラリア LNG国内供給強化へ 日本に影響の可能性も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -34.981,
-   "lon": 148.767,
-   "cat": "other",
-   "at": "2026-11-27T04:47:31.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82383",
-   "place": "オーストラリア"
   }
  ]
 }
