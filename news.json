@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-11-29T06:36:29.470Z",
+ "updatedAt": "2026-11-29T07:58:00.215Z",
  "items": [
+  {
+   "id": "rss-2970224763",
+   "title": "国際海洋法裁、フォークランド沖の石油開発でアルゼンチンの申し立て退ける",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -34.949,
+   "lon": -58.084,
+   "cat": "other",
+   "at": "2026-11-29T07:26:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664699",
+   "place": "アルゼンチン"
+  },
+  {
+   "id": "rss-3695434217",
+   "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.708,
+   "lon": -73.264,
+   "cat": "diplomacy",
+   "at": "2026-11-29T07:13:46.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-4167289246",
+   "title": "中国の25歳男性、自作の空飛ぶボードで長江を横断",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.485,
+   "lon": 116.685,
+   "cat": "other",
+   "at": "2026-11-29T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664546",
+   "place": "中国"
+  },
   {
    "id": "rss-4167436341",
    "title": "中国初の600MW級圧縮空気エネルギー貯蔵システム用膨張タービンが完成",
@@ -23,18 +59,6 @@
    "at": "2026-11-29T06:00:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664557",
-   "place": "中国"
-  },
-  {
-   "id": "rss-4200991579",
-   "title": "中国主導のペプチドミクスデータ国際標準 ISOで正式にプロジェクト承認",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.611,
-   "lon": 116.776,
-   "cat": "other",
-   "at": "2026-11-29T05:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664556",
    "place": "中国"
   },
   {
@@ -660,18 +684,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664568",
    "place": "パレスチナ"
-  },
-  {
-   "id": "rss-2801076485",
-   "title": "イギリスの若者、3人に1人は性交経験なし 「セクスティング」やポルノ視聴は半数以上",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.952,
-   "lon": -0.303,
-   "cat": "other",
-   "at": "2026-11-27T06:55:34.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c6074pvlep5po?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
   }
  ]
 }
