@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T11:52:11.512Z",
+ "updatedAt": "2026-11-29T12:59:25.363Z",
  "items": [
   {
    "id": "rss-768916753",
@@ -696,18 +696,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261128de82848",
    "place": "ドイツ"
-  },
-  {
-   "id": "rss-3135344931",
-   "title": "広州モーターショー開幕 国内低迷で輸出シフト 日本への影響は",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.747,
-   "lon": 113.588,
-   "cat": "economy",
-   "at": "2026-11-27T11:59:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82597",
-   "place": "広州"
   }
  ]
 }
