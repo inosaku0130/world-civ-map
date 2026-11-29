@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T15:47:00.675Z",
+ "updatedAt": "2026-11-29T16:29:40.074Z",
  "items": [
   {
    "id": "rss-3413732649",
@@ -14,6 +14,18 @@
    "place": "イスラエル"
   },
   {
+   "id": "rss-3308325355",
+   "title": "警察官 ・ 検察官の 「 仕事 」 小中学生が体験 警視庁と東京地検の初共催 [ 東京都 ]： 朝日新聞",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.325,
+   "lon": 140.125,
+   "cat": "other",
+   "at": "2026-11-29T14:30:00.000Z",
+   "source": "asahi.com",
+   "url": "https://www.asahi.com/articles/ASVCY3C6MVCYUTIL009M.html",
+   "place": "東京"
+  },
+  {
    "id": "rss-1935694057",
    "title": "スペイン総選挙投票始まる 8年ぶりに政権交代の可能性",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -26,6 +38,54 @@
    "place": "スペイン"
   },
   {
+   "id": "rss-3842363132",
+   "title": "中国の高市首相冷遇 、 狙いは日本分断 榛葉氏 「 情報戦 、 心理戦にまんまとはまっている 」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.356,
+   "lon": 116.17,
+   "cat": "politics",
+   "at": "2026-11-29T13:15:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261129-USCWQCEK3NGCHB5UQTTELFVQ5A/",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2170843814",
+   "title": "春高バレー 土浦日大 ・ 男子は富山第一×近江 、 女子は下山学園×大阪国際の勝者と対戦",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.162,
+   "lon": 135.367,
+   "cat": "other",
+   "at": "2026-11-29T12:30:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261129-FRBFRNULT5KWNE5PXGTWMK55UY/",
+   "place": "大阪"
+  },
+  {
+   "id": "rss-3464000866",
+   "title": "盗撮被害で 「 周りの人全員が敵に見えて …」 ロンドン五輪出場の市川華菜さんらが特別授業",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.963,
+   "lon": -0.021,
+   "cat": "other",
+   "at": "2026-11-29T12:30:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261129-S75DLTDXMNL4RNH5T572ZA7BJE/",
+   "place": "ロンドン"
+  },
+  {
+   "id": "rss-2841000208",
+   "title": "［ 社説 ］ 台湾地方選が映す 「 現状維持 」 - 日本経済新聞",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.191,
+   "lon": 121.013,
+   "cat": "economy",
+   "at": "2026-11-29T12:30:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQODK2907D0Z21C26A1000000/",
+   "place": "台湾"
+  },
+  {
    "id": "rss-768916753",
    "title": "ティーバッグ1袋から百億のプラスチック粒子 19年カナダ研究",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -36,6 +96,30 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35255558.html?ref=rss",
    "place": "カナダ"
+  },
+  {
+   "id": "rss-2739127990",
+   "title": "サッカー : J1首位FC東京は引き分け 、 町田が3位浮上 29日の結果と戦評",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.987,
+   "lon": 139.408,
+   "cat": "other",
+   "at": "2026-11-29T10:45:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQODH291LS0Z21C26A1000000/",
+   "place": "東京"
+  },
+  {
+   "id": "rss-2077169299",
+   "title": "リトアニアの幻の絵画 、 ごみ捨て場に NY万博で展示後87年間不明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.424,
+   "lon": 23.186,
+   "cat": "other",
+   "at": "2026-11-29T10:45:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQOCB291AN0Z21C26A1000000/",
+   "place": "リトアニア"
   },
   {
    "id": "rss-4039111602",
@@ -131,18 +215,6 @@
    "at": "2026-11-29T06:10:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664558",
-   "place": "中国"
-  },
-  {
-   "id": "rss-4184213960",
-   "title": "中国の研究チーム 宇宙中性水素21cm線の直接観測に貢献",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.397,
-   "lon": 116.491,
-   "cat": "other",
-   "at": "2026-11-29T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664557",
    "place": "中国"
   },
   {
@@ -602,18 +674,6 @@
    "place": "台湾"
   },
   {
-   "id": "rss-2988110614",
-   "title": "安田学園中高校長から受験生へ 「 学校完結型 」 の学習環境が強み [ 東京都 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 36.171,
-   "lon": 139.653,
-   "cat": "other",
-   "at": "2026-11-28T02:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCW2CLYVCWOXIE046M.html",
-   "place": "東京"
-  },
-  {
    "id": "rss-1142370601",
    "title": "「イラク首相の取り組みを支持」、トランプ氏の投稿の背景に何が？",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -660,66 +720,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cwdd13d25jvyo?at_medium=RSS&at_campaign=rss",
    "place": "ニューヨーク"
-  },
-  {
-   "id": "rss-4066390236",
-   "title": "カナダ最高裁、ケベック州の一部公務員による宗教的シンボルの着用禁止を支持",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 45.85,
-   "lon": -75.889,
-   "cat": "other",
-   "at": "2026-11-28T01:57:34.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c9kgmdgv7vpno?at_medium=RSS&at_campaign=rss",
-   "place": "カナダ"
-  },
-  {
-   "id": "rss-3172836119",
-   "title": "ロシア、アルメニアに陣営選択迫る EU側かロシア側か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.604,
-   "lon": 37.124,
-   "cat": "other",
-   "at": "2026-11-28T01:09:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664615",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-1428083884",
-   "title": "プーチン氏の盟友ルカシェンコ氏、ウクライナの領土巡るロシアの主張に疑問符 「その理屈ならロシアはモンゴルに」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.909,
-   "lon": 30.56,
-   "cat": "other",
-   "at": "2026-11-28T00:30:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255529.html?ref=rss",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3105725643",
-   "title": "フランスの極左大統領候補、対独関係「抜本的見直し」要求 軍備増強を批判「どこと戦争するのか」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.535,
-   "lon": 2.755,
-   "cat": "conflict",
-   "at": "2026-11-27T23:57:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664611",
-   "place": "フランス"
-  },
-  {
-   "id": "rss-304839599",
-   "title": "ドイツ 冬の風物詩「クリスマスマーケット」が始まる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.43,
-   "lon": 14.042,
-   "cat": "other",
-   "at": "2026-11-27T23:45:32.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82848",
-   "place": "ドイツ"
   }
  ]
 }
