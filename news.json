@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-11-29T05:30:20.895Z",
+ "updatedAt": "2026-11-29T06:36:29.470Z",
  "items": [
+  {
+   "id": "rss-4167436341",
+   "title": "中国初の600MW級圧縮空気エネルギー貯蔵システム用膨張タービンが完成",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.554,
+   "lon": 116.778,
+   "cat": "other",
+   "at": "2026-11-29T06:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664558",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4184213960",
+   "title": "中国の研究チーム 宇宙中性水素21cm線の直接観測に貢献",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.397,
+   "lon": 116.491,
+   "cat": "other",
+   "at": "2026-11-29T06:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664557",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4200991579",
+   "title": "中国主導のペプチドミクスデータ国際標準 ISOで正式にプロジェクト承認",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.611,
+   "lon": 116.776,
+   "cat": "other",
+   "at": "2026-11-29T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664556",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4057838291",
+   "title": "世界遺産・北京頤和園の蘇州街が修復終え公開 皇室の市場「宮市」の趣を再現",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.574,
+   "lon": 116.803,
+   "cat": "economy",
+   "at": "2026-11-29T05:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664343",
+   "place": "北京"
+  },
   {
    "id": "rss-2869559049",
    "title": "韓国情報機関、台湾情報の中国提供を否定 自国民釈放めぐる報道で",
@@ -26,18 +74,6 @@
    "place": "北京"
   },
   {
-   "id": "rss-2255866054",
-   "title": "週末は「雪を求めて」ウインターシーズンの航空路線が地方都市の観光消費をけん引 中国",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.392,
-   "lon": 116.218,
-   "cat": "other",
-   "at": "2026-11-29T05:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664090",
-   "place": "中国"
-  },
-  {
    "id": "rss-2474122196",
    "title": "中国長江デルタ国際文化産業博が上海で開催 1500社超が出展、文化産業の連携促進",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -60,18 +96,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664684",
    "place": "イエメン"
-  },
-  {
-   "id": "rss-3207377095",
-   "title": "中国で人気のぽっちゃりヒョウ、高齢で減量中止 健康優先",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.326,
-   "lon": 116.397,
-   "cat": "other",
-   "at": "2026-11-29T02:47:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664677",
-   "place": "中国"
   },
   {
    "id": "rss-374131696",
@@ -300,18 +324,6 @@
    "source": "asahi.com",
    "url": "https://www.asahi.com/articles/ASVCW5KC3VCWUHBI009M.html",
    "place": "リトアニア"
-  },
-  {
-   "id": "rss-2845357396",
-   "title": "“エヌビディア半導体 輸出規制先の中国で確認”米メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.252,
-   "lon": 116.03,
-   "cat": "economy",
-   "at": "2026-11-28T08:12:06.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82966",
-   "place": "中国"
   },
   {
    "id": "rss-3156352690",
@@ -660,66 +672,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c6074pvlep5po?at_medium=RSS&at_campaign=rss",
    "place": "イギリス"
-  },
-  {
-   "id": "rss-1751017920",
-   "title": "ギャングが「金を出さないと殺すぞ」と恐喝、首都と世界遺産都市結ぶバスが運行停止に グアテマラ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 16.021,
-   "lon": -90.757,
-   "cat": "other",
-   "at": "2026-11-27T06:31:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664526",
-   "place": "グアテマラ"
-  },
-  {
-   "id": "rss-3145962123",
-   "title": "福岡県議会 「 5人衆 」 の政治資金 蔵内氏パーティー収入は3千万円超 [ 福岡県 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.747,
-   "lon": 129.848,
-   "cat": "politics",
-   "at": "2026-11-27T06:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCV4W3QVCVTIPE016M.html",
-   "place": "福岡"
-  },
-  {
-   "id": "rss-3572671051",
-   "title": "整う前に …… それは詐欺 ！ 熱波師警官がサウナで届けたアウフグース [ 大阪府 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.136,
-   "lon": 135.257,
-   "cat": "other",
-   "at": "2026-11-27T06:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCW1GM4VCWPTIL00FM.html",
-   "place": "大阪"
-  },
-  {
-   "id": "rss-3558039544",
-   "title": "「 もう一回話したい 」 駐輪場の利用者ら 、 男性の死悼み献花 福岡刺殺 [ 福岡県 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.848,
-   "lon": 129.906,
-   "cat": "other",
-   "at": "2026-11-27T06:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCW12YSVCWTIPE00HM.html",
-   "place": "福岡"
-  },
-  {
-   "id": "rss-2384488030",
-   "title": "事務所に入り被害男性と接触か 福岡刺殺事件 、 関与疑われる男を送検 [ 福岡県 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.73,
-   "lon": 129.749,
-   "cat": "other",
-   "at": "2026-11-27T06:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCW1FS3VCWTIPE00XM.html",
-   "place": "福岡"
   }
  ]
 }
