@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-11-29T04:27:18.671Z",
+ "updatedAt": "2026-11-29T05:30:20.895Z",
  "items": [
+  {
+   "id": "rss-2869559049",
+   "title": "韓国情報機関、台湾情報の中国提供を否定 自国民釈放めぐる報道で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.544,
+   "lon": 127.706,
+   "cat": "other",
+   "at": "2026-11-29T05:21:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664693",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-4041060672",
+   "title": "北京の大学が相次ぎ新学院を開設",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.427,
+   "lon": 116.264,
+   "cat": "other",
+   "at": "2026-11-29T05:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664342",
+   "place": "北京"
+  },
+  {
+   "id": "rss-2255866054",
+   "title": "週末は「雪を求めて」ウインターシーズンの航空路線が地方都市の観光消費をけん引 中国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.392,
+   "lon": 116.218,
+   "cat": "other",
+   "at": "2026-11-29T05:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664090",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2474122196",
+   "title": "中国長江デルタ国際文化産業博が上海で開催 1500社超が出展、文化産業の連携促進",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.567,
+   "lon": 121.158,
+   "cat": "other",
+   "at": "2026-11-29T05:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664089",
+   "place": "上海"
+  },
   {
    "id": "rss-2987149477",
    "title": "イエメン北部で「数百万人が飢餓に直面」 国際NGOトップが警告",
@@ -312,18 +360,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664635",
    "place": "台湾"
-  },
-  {
-   "id": "rss-1517960415",
-   "title": "中国の未成年者保護ホットライン インターネット関連の相談が多数",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.691,
-   "lon": 116.883,
-   "cat": "other",
-   "at": "2026-11-28T05:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3663896",
-   "place": "中国"
   },
   {
    "id": "rss-3126508900",
@@ -684,42 +720,6 @@
    "source": "asahi.com",
    "url": "https://www.asahi.com/articles/ASVCW1FS3VCWTIPE00XM.html",
    "place": "福岡"
-  },
-  {
-   "id": "rss-715503813",
-   "title": "米政府が「手違い」で中米に強制送還した男性、米国からスペインに到着 トランプ政権との争いに終止符",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.266,
-   "lon": -3.066,
-   "cat": "politics",
-   "at": "2026-11-27T05:57:25.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm174nxw20qno?at_medium=RSS&at_campaign=rss",
-   "place": "スペイン"
-  },
-  {
-   "id": "rss-3225202423",
-   "title": "ニュージーランド総選挙、連立与党が過半数に1議席届かず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -41.369,
-   "lon": 175.513,
-   "cat": "politics",
-   "at": "2026-11-27T05:23:19.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmd91jkqwx5zo?at_medium=RSS&at_campaign=rss",
-   "place": "ニュージーランド"
-  },
-  {
-   "id": "rss-3858930251",
-   "title": "フランス極右党首、反ユダヤ主義発言疑惑の第2弾に直面 「銀行界を牛耳っているのはシオニスト」と書き込んだか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.782,
-   "lon": 3.008,
-   "cat": "other",
-   "at": "2026-11-27T04:57:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664497",
-   "place": "フランス"
   }
  ]
 }
