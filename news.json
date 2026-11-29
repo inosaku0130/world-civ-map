@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-11-29T02:26:29.557Z",
+ "updatedAt": "2026-11-29T03:22:00.675Z",
  "items": [
+  {
+   "id": "rss-3207377095",
+   "title": "中国で人気のぽっちゃりヒョウ、高齢で減量中止 健康優先",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.326,
+   "lon": 116.397,
+   "cat": "other",
+   "at": "2026-11-29T02:47:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664677",
+   "place": "中国"
+  },
+  {
+   "id": "rss-374131696",
+   "title": "“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.919,
+   "lon": 50.857,
+   "cat": "conflict",
+   "at": "2026-11-29T02:34:13.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83175",
+   "place": "イラン"
+  },
   {
    "id": "rss-3224154714",
    "title": "ハマスを「テロ組織」と事実上認定 イスラエルのアラブ系党首、連立入りへ前進",
@@ -287,18 +311,6 @@
    "at": "2026-11-28T05:50:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3663896",
-   "place": "中国"
-  },
-  {
-   "id": "rss-1534738034",
-   "title": "中国の地下鉄駅構内で新たな消費体験 スポーツや学習も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.405,
-   "lon": 116.235,
-   "cat": "other",
-   "at": "2026-11-28T05:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3663895",
    "place": "中国"
   },
   {
@@ -708,18 +720,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261127de82383",
    "place": "オーストラリア"
-  },
-  {
-   "id": "rss-3926040727",
-   "title": "米国、EUの巨大IT企業課税案に反対",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.35,
-   "lon": 4.444,
-   "cat": "economy",
-   "at": "2026-11-27T04:37:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664493",
-   "place": "EU（ブリュッセル）"
   }
  ]
 }
