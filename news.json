@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-11-30T06:58:49.871Z",
+ "updatedAt": "2026-11-30T08:47:35.632Z",
  "items": [
+  {
+   "id": "rss-3254391244",
+   "title": "米グーグル、ベルギーでのデータセンター建設を一時停止、当局は「違法建設」と",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.376,
+   "lon": 4.763,
+   "cat": "other",
+   "at": "2026-11-30T08:21:27.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm3vgn50x1wxo?at_medium=RSS&at_campaign=rss",
+   "place": "ベルギー"
+  },
+  {
+   "id": "rss-2184489389",
+   "title": "金氏の訪中時に歓迎式典と会談 「共通の関心事」協議へ 中国外務省",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.388,
+   "lon": 116.213,
+   "cat": "diplomacy",
+   "at": "2026-11-30T07:58:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664895",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2050415532",
+   "title": "「再び偉大になるチャンス」 トランプ氏、スペイン右派勝利で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.61,
+   "lon": -4.209,
+   "cat": "other",
+   "at": "2026-11-30T07:35:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664889",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-2234969341",
+   "title": "アントネッリ、不運のラッセル抑え今季10勝目 カタールGP",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.595,
+   "lon": 51.175,
+   "cat": "other",
+   "at": "2026-11-30T07:15:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664882",
+   "place": "カタール"
+  },
+  {
+   "id": "rss-3535948805",
+   "title": "北朝鮮 12月末に最高人民会議を開催へ 対米政策など焦点",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.59,
+   "lon": 125.748,
+   "cat": "other",
+   "at": "2026-11-30T07:12:19.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83695",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-926683749",
+   "title": "米国が戦闘再開すれば「経済危機」起こす、イラン安全保障トップが警告 CNN EXCLUSIVE",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.133,
+   "lon": 51.219,
+   "cat": "conflict",
+   "at": "2026-11-30T07:12:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255599.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-1531104682",
+   "title": "極右政党が政権参加の可能性も、スペイン総選挙",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.216,
+   "lon": -3.134,
+   "cat": "politics",
+   "at": "2026-11-30T07:11:05.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/watch/ck9876g43102o?at_medium=RSS&at_campaign=rss",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-4133734008",
+   "title": "【三里河中国経済観察】中国、世界の湾岸地域との経済協力を推進",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.61,
+   "lon": 116.851,
+   "cat": "economy",
+   "at": "2026-11-30T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664544",
+   "place": "中国"
+  },
   {
    "id": "rss-3044955020",
    "title": "イエメンのフーシ派、サウジアラビアのガス施設とジッダ港を攻撃",
@@ -36,6 +132,42 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664861",
    "place": "ヨルダン川西岸"
+  },
+  {
+   "id": "rss-2100601294",
+   "title": "中国内蒙古自治区初の4F級国際空港が運営開始",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.198,
+   "lon": 116.035,
+   "cat": "other",
+   "at": "2026-11-30T06:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664890",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2151081246",
+   "title": "中国・四川省と重慶市の新たな観光ルートが欧米とASEANを結ぶ＝米メディア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 29.688,
+   "lon": 105.96,
+   "cat": "other",
+   "at": "2026-11-30T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664887",
+   "place": "重慶"
+  },
+  {
+   "id": "rss-2167858865",
+   "title": "パキスタン 11月25日を「宇宙記念日」に指定",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.12,
+   "lon": 73.064,
+   "cat": "other",
+   "at": "2026-11-30T05:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664886",
+   "place": "パキスタン"
   },
   {
    "id": "rss-1315259288",
@@ -122,30 +254,6 @@
    "place": "ホルムズ海峡"
   },
   {
-   "id": "rss-2997371294",
-   "title": "金正恩氏が中国を訪問予定 両国の国営メディア報じる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.391,
-   "lon": 116.56,
-   "cat": "diplomacy",
-   "at": "2026-11-30T03:49:31.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmvg2v1epk01o?at_medium=RSS&at_campaign=rss",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2725989534",
-   "title": "金正恩氏が訪中へ、習近平氏の招待で 中国国営メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.913,
-   "lon": 115.656,
-   "cat": "other",
-   "at": "2026-11-30T03:20:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255585.html?ref=rss",
-   "place": "中国"
-  },
-  {
    "id": "rss-3978311526",
    "title": "パプアニューギニア首相、台湾代表処閉鎖は中国の支持獲得が目的と明かす",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -194,18 +302,6 @@
    "place": "ベネズエラ"
   },
   {
-   "id": "rss-708094252",
-   "title": "スペイン総選挙、右派勢力が勝利 サンチェス首相は敗北認める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.95,
-   "lon": -3.831,
-   "cat": "politics",
-   "at": "2026-11-30T02:46:15.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwvg27pnvn32o?at_medium=RSS&at_campaign=rss",
-   "place": "スペイン"
-  },
-  {
    "id": "rss-1313968424",
    "title": "プロは 「 米国株に投資妙味あり 」 と判断 老後資金づくりの強い味方",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -216,18 +312,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQOUB274LW0X21C26A1000000/",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-1201410406",
-   "title": "金正恩氏、中国を国賓訪問へ 中朝メディア報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.66,
-   "lon": 116.918,
-   "cat": "diplomacy",
-   "at": "2026-11-30T02:39:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664788",
-   "place": "中国"
   },
   {
    "id": "rss-1369186596",
@@ -278,18 +362,6 @@
    "place": "コンゴ民主共和国"
   },
   {
-   "id": "rss-2834822121",
-   "title": "スペイン総選挙 野党が勝利宣言 8年ぶりの政権交代へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.912,
-   "lon": -3.882,
-   "cat": "politics",
-   "at": "2026-11-30T01:29:19.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83431",
-   "place": "スペイン"
-  },
-  {
    "id": "rss-736884271",
    "title": "北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -323,18 +395,6 @@
    "at": "2026-11-29T23:20:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664726",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-2902079692",
-   "title": "スペースX “イランが攻撃に「スターリンク」利用”報道を否定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.362,
-   "lon": 51.715,
-   "cat": "conflict",
-   "at": "2026-11-29T22:58:18.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83421",
    "place": "イラン"
   },
   {
@@ -554,18 +614,6 @@
    "place": "インドネシア"
   },
   {
-   "id": "rss-2445423674",
-   "title": "北朝鮮はどのようにして世界最高のハッカー軍団を築き上げたのか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.439,
-   "lon": 125.737,
-   "cat": "other",
-   "at": "2026-11-29T08:41:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255556.html?ref=rss",
-   "place": "北朝鮮"
-  },
-  {
    "id": "rss-2970224763",
    "title": "国際海洋法裁、フォークランド沖の石油開発でアルゼンチンの申し立て退ける",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -672,54 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664673",
    "place": "ベルギー"
-  },
-  {
-   "id": "rss-3173821857",
-   "title": "ウクライナ、重要インフラの被害状況の報道を制限へ 大統領令",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.464,
-   "lon": 31.301,
-   "cat": "politics",
-   "at": "2026-11-29T01:14:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664671",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3106858476",
-   "title": "米ロサンゼルス近郊沖でM5.0の地震、余震相次ぐ 旅客機が着陸中止",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.642,
-   "lon": -118.29,
-   "cat": "disaster",
-   "at": "2026-11-29T00:19:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664669",
-   "place": "ロサンゼルス"
-  },
-  {
-   "id": "rss-3123636095",
-   "title": "ロシア、ウクライナの無人機1200機以上を一晩で撃墜と発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.718,
-   "lon": 38.326,
-   "cat": "conflict",
-   "at": "2026-11-29T00:07:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664668",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-3492225041",
-   "title": "学校近くの爆発で生徒10人死亡、110人超負傷 アフガニスタン",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.567,
-   "lon": 68.381,
-   "cat": "conflict",
-   "at": "2026-11-28T23:38:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255551.html?ref=rss",
-   "place": "アフガニスタン"
   }
  ]
 }
