@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-11-30T10:01:49.607Z",
+ "updatedAt": "2026-11-30T11:15:04.346Z",
  "items": [
+  {
+   "id": "rss-9466582",
+   "title": "詐欺対策改善せず、中国SNS「小紅書」の接続遮断を無期限延長 台湾",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.798,
+   "lon": 117.102,
+   "cat": "other",
+   "at": "2026-11-30T10:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664920",
+   "place": "中国"
+  },
+  {
+   "id": "rss-344871867",
+   "title": "自然保護区でカバに襲われ死亡、ロシア人観光客の女性 南ア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.533,
+   "lon": 38.156,
+   "cat": "conflict",
+   "at": "2026-11-30T09:55:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664916",
+   "place": "ロシア"
+  },
   {
    "id": "rss-1172763751",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（11月30日の動き）",
@@ -156,18 +180,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664861",
    "place": "ヨルダン川西岸"
-  },
-  {
-   "id": "rss-2100601294",
-   "title": "中国内蒙古自治区初の4F級国際空港が運営開始",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.198,
-   "lon": 116.035,
-   "cat": "other",
-   "at": "2026-11-30T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664890",
-   "place": "中国"
   },
   {
    "id": "rss-2151081246",
@@ -636,18 +648,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664703",
    "place": "インドネシア"
-  },
-  {
-   "id": "rss-1065909526",
-   "title": "ロシア、ウクライナの無人機1000機以上撃墜と発表 前日も1200機超",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.002,
-   "lon": 37.105,
-   "cat": "conflict",
-   "at": "2026-11-29T07:39:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664700",
-   "place": "ロシア"
   },
   {
    "id": "rss-2970224763",
