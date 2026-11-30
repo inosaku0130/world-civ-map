@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-11-30T03:07:42.715Z",
+ "updatedAt": "2026-11-30T04:22:40.541Z",
  "items": [
+  {
+   "id": "rss-468891224",
+   "title": "ロシアがウクライナから連れ去った子どもは3万8000人超、再教育や軍事訓練の対象と報告書",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.32,
+   "lon": 37.871,
+   "cat": "conflict",
+   "at": "2026-11-30T04:18:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255587.html?ref=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3944756288",
+   "title": "米軍がイラン無人艇を破壊、ホルムズ海峡での機雷敷設を阻止",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 26.105,
+   "lon": 56.568,
+   "cat": "other",
+   "at": "2026-11-30T03:54:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664812",
+   "place": "ホルムズ海峡"
+  },
+  {
+   "id": "rss-2997371294",
+   "title": "金正恩氏が中国を訪問予定 両国の国営メディア報じる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.391,
+   "lon": 116.56,
+   "cat": "diplomacy",
+   "at": "2026-11-30T03:49:31.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmvg2v1epk01o?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2725989534",
+   "title": "金正恩氏が訪中へ、習近平氏の招待で 中国国営メディア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.913,
+   "lon": 115.656,
+   "cat": "other",
+   "at": "2026-11-30T03:20:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255585.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3978311526",
+   "title": "パプアニューギニア首相、台湾代表処閉鎖は中国の支持獲得が目的と明かす",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -7.006,
+   "lon": 145.33,
+   "cat": "politics",
+   "at": "2026-11-30T03:19:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664810",
+   "place": "パプアニューギニア"
+  },
+  {
+   "id": "rss-2580252743",
+   "title": "スペイン総選挙 、 中道右派の野党が勝利 極右と協力なら過半数",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.86,
+   "lon": -3.951,
+   "cat": "politics",
+   "at": "2026-11-30T03:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261130/k00/00m/030/030000c",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-2362459790",
+   "title": "今週の本棚 ・ 次回の予定 ： 12月5日の毎日新聞書評面は 『 14歳からのアメリカ史 』",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.183,
+   "lon": -77.501,
+   "cat": "other",
+   "at": "2026-11-30T03:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261126/k00/00m/040/165000c",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-1881359414",
+   "title": "世界最大のマーチングバンド、ベネズエラで記録更新 日本の記録抜く",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 10.229,
+   "lon": -66.473,
+   "cat": "other",
+   "at": "2026-11-30T03:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664807",
+   "place": "ベネズエラ"
+  },
   {
    "id": "rss-708094252",
    "title": "スペイン総選挙、右派勢力が勝利 サンチェス首相は敗北認める",
@@ -12,6 +108,18 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cwvg27pnvn32o?at_medium=RSS&at_campaign=rss",
    "place": "スペイン"
+  },
+  {
+   "id": "rss-1313968424",
+   "title": "プロは 「 米国株に投資妙味あり 」 と判断 老後資金づくりの強い味方",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.871,
+   "lon": -77.84,
+   "cat": "economy",
+   "at": "2026-11-30T02:45:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQOUB274LW0X21C26A1000000/",
+   "place": "アメリカ"
   },
   {
    "id": "rss-1201410406",
@@ -50,6 +158,18 @@
    "place": "ロサンゼルス"
   },
   {
+   "id": "rss-1208280319",
+   "title": "今永昇太の適応力と挑戦する姿勢を称賛 シカゴの記者が振り返るカブスでの3年間 （ スポニチ ）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 41.303,
+   "lon": -87.638,
+   "cat": "other",
+   "at": "2026-11-30T02:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261130/spp/sp0/102/108000c",
+   "place": "シカゴ"
+  },
+  {
    "id": "rss-3195828496",
    "title": "コンゴ民主共和国のエボラ死者6000人超、実際はさらに多い可能性",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -84,18 +204,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-3313566019",
-   "title": "スペイン総選挙で保守・極右が過半数確保、サンチェス首相が敗北認める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.094,
-   "lon": -3.297,
-   "cat": "politics",
-   "at": "2026-11-30T01:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664758",
-   "place": "スペイン"
   },
   {
    "id": "rss-3346974162",
@@ -242,18 +350,6 @@
    "place": "東京"
   },
   {
-   "id": "rss-3842363132",
-   "title": "中国の高市首相冷遇 、 狙いは日本分断 榛葉氏 「 情報戦 、 心理戦にまんまとはまっている 」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.356,
-   "lon": 116.17,
-   "cat": "politics",
-   "at": "2026-11-29T13:15:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261129-USCWQCEK3NGCHB5UQTTELFVQ5A/",
-   "place": "中国"
-  },
-  {
    "id": "rss-2170843814",
    "title": "春高バレー 土浦日大 ・ 男子は富山第一×近江 、 女子は下山学園×大阪国際の勝者と対戦",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -396,18 +492,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
    "place": "国連本部"
-  },
-  {
-   "id": "rss-4167289246",
-   "title": "中国の25歳男性、自作の空飛ぶボードで長江を横断",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.485,
-   "lon": 116.685,
-   "cat": "other",
-   "at": "2026-11-29T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664546",
-   "place": "中国"
   },
   {
    "id": "rss-4057838291",
@@ -636,90 +720,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261028de67174",
    "place": "ロシア"
-  },
-  {
-   "id": "rss-2842141883",
-   "title": "ガザ平和評議会の上級代表「今こそハマスの武装解除を」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.332,
-   "lon": 35.008,
-   "cat": "politics",
-   "at": "2026-11-28T10:01:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de83021",
-   "place": "ガザ"
-  },
-  {
-   "id": "rss-236152010",
-   "title": "リトアニア憲法改正で核兵器の配備可能へ 、 欧州 「 核抑止の転換期 」： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 54.977,
-   "lon": 24.268,
-   "cat": "other",
-   "at": "2026-11-28T09:45:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCW5KC3VCWUHBI009M.html",
-   "place": "リトアニア"
-  },
-  {
-   "id": "rss-2435052759",
-   "title": "台湾 統一地方選挙 開票始まる 政権基盤を強化できるか注目",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 25.055,
-   "lon": 122.355,
-   "cat": "politics",
-   "at": "2026-11-28T08:58:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82879",
-   "place": "台湾"
-  },
-  {
-   "id": "rss-3156352690",
-   "title": "ペルーとエクアドルの都市で冠水、エルニーニョに伴う豪雨",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -12.104,
-   "lon": -76.274,
-   "cat": "disaster",
-   "at": "2026-11-28T08:03:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664638",
-   "place": "ペルー"
-  },
-  {
-   "id": "rss-3206685547",
-   "title": "金正恩氏に訪中の可能性と報道、韓国情報機関が注視",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.876,
-   "lon": 126.55,
-   "cat": "other",
-   "at": "2026-11-28T07:38:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664637",
-   "place": "韓国"
-  },
-  {
-   "id": "rss-3189907928",
-   "title": "大統領の長男で軍司令官を「親の七光り」「キャベツ頭」とやゆした女性活動家、拉致される ウガンダ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.325,
-   "lon": 31.695,
-   "cat": "politics",
-   "at": "2026-11-28T06:49:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664636",
-   "place": "ウガンダ"
-  },
-  {
-   "id": "rss-3240240785",
-   "title": "台湾で統一地方選、中国の干渉に警戒感",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.747,
-   "lon": 121.944,
-   "cat": "other",
-   "at": "2026-11-28T06:23:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664635",
-   "place": "台湾"
   }
  ]
 }
