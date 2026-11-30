@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-11-30T02:06:52.875Z",
+ "updatedAt": "2026-11-30T03:07:42.715Z",
  "items": [
+  {
+   "id": "rss-708094252",
+   "title": "スペイン総選挙、右派勢力が勝利 サンチェス首相は敗北認める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.95,
+   "lon": -3.831,
+   "cat": "politics",
+   "at": "2026-11-30T02:46:15.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwvg27pnvn32o?at_medium=RSS&at_campaign=rss",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-1201410406",
+   "title": "金正恩氏、中国を国賓訪問へ 中朝メディア報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.66,
+   "lon": 116.918,
+   "cat": "diplomacy",
+   "at": "2026-11-30T02:39:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664788",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1369186596",
+   "title": "北朝鮮、12月下旬に最高人民会議開催へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.745,
+   "lon": 126.222,
+   "cat": "other",
+   "at": "2026-11-30T02:29:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664786",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-505350831",
+   "title": "米ロサンゼルス沖でM5.0の地震、100回以上の余震続く 強い揺れに住民驚き",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.989,
+   "lon": -117.56,
+   "cat": "disaster",
+   "at": "2026-11-30T02:15:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35255583.html?ref=rss",
+   "place": "ロサンゼルス"
+  },
+  {
+   "id": "rss-3195828496",
+   "title": "コンゴ民主共和国のエボラ死者6000人超、実際はさらに多い可能性",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -2.598,
+   "lon": 23.292,
+   "cat": "other",
+   "at": "2026-11-30T02:04:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664773",
+   "place": "コンゴ民主共和国"
+  },
   {
    "id": "rss-2834822121",
    "title": "スペイン総選挙 野党が勝利宣言 8年ぶりの政権交代へ",
@@ -48,18 +108,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664740",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-3026453315",
-   "title": "スペイン総選挙、保守派が勝利も政権運営には極右勢力の協力必要",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.839,
-   "lon": -3.98,
-   "cat": "politics",
-   "at": "2026-11-30T00:00:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255571.html?ref=rss",
-   "place": "スペイン"
   },
   {
    "id": "rss-3515044542",
@@ -359,18 +407,6 @@
    "at": "2026-11-29T06:50:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664546",
-   "place": "中国"
-  },
-  {
-   "id": "rss-4167436341",
-   "title": "中国初の600MW級圧縮空気エネルギー貯蔵システム用膨張タービンが完成",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.554,
-   "lon": 116.778,
-   "cat": "other",
-   "at": "2026-11-29T06:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664558",
    "place": "中国"
   },
   {
@@ -684,42 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664635",
    "place": "台湾"
-  },
-  {
-   "id": "rss-3126508900",
-   "title": "アメリカン航空の旅客機2機、地上走行中に主翼が接触 「ウィングレット」脱落",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.865,
-   "lon": -76.248,
-   "cat": "other",
-   "at": "2026-11-28T05:36:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255540.html?ref=rss",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-2609484992",
-   "title": "北朝鮮 12月下旬に党の重要会議開催 外交や核開発など方針注目",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.523,
-   "lon": 125.849,
-   "cat": "other",
-   "at": "2026-11-28T05:00:26.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82908",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-3307351261",
-   "title": "アルジェリア、ウクライナのリビアでのロシア船攻撃を非難 戦争の「波及」容認せず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.048,
-   "lon": 2.695,
-   "cat": "conflict",
-   "at": "2026-11-28T04:52:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664631",
-   "place": "アルジェリア"
   }
  ]
 }
