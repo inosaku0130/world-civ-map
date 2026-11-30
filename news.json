@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-11-30T11:15:04.346Z",
+ "updatedAt": "2026-11-30T12:30:35.832Z",
  "items": [
+  {
+   "id": "rss-507841181",
+   "title": "巨大な「宇宙物体」の断片が村に落下、発見時はまだ高温 25年ケニア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -1.081,
+   "lon": 36.337,
+   "cat": "other",
+   "at": "2026-11-30T12:30:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/fringe/35255613.html?ref=rss",
+   "place": "ケニア"
+  },
   {
    "id": "rss-9466582",
    "title": "詐欺対策改善せず、中国SNS「小紅書」の接続遮断を無期限延長 台湾",
@@ -708,18 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664342",
    "place": "北京"
-  },
-  {
-   "id": "rss-2474122196",
-   "title": "中国長江デルタ国際文化産業博が上海で開催 1500社超が出展、文化産業の連携促進",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.567,
-   "lon": 121.158,
-   "cat": "other",
-   "at": "2026-11-29T05:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664089",
-   "place": "上海"
   }
  ]
 }
