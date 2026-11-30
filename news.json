@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-11-30T14:06:34.415Z",
+ "updatedAt": "2026-11-30T16:28:57.801Z",
  "items": [
+  {
+   "id": "rss-4196934784",
+   "title": "中国初 外国人宇宙飛行士が地球に帰還",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.092,
+   "lon": 115.894,
+   "cat": "other",
+   "at": "2026-11-30T16:26:08.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84010",
+   "place": "中国"
+  },
   {
    "id": "rss-2028786441",
    "title": "イスラエル 「国際安定化部隊」の試験的な活動を承認",
@@ -168,18 +180,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/watch/ck9876g43102o?at_medium=RSS&at_campaign=rss",
    "place": "スペイン"
-  },
-  {
-   "id": "rss-4133734008",
-   "title": "【三里河中国経済観察】中国、世界の湾岸地域との経済協力を推進",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.61,
-   "lon": 116.851,
-   "cat": "economy",
-   "at": "2026-11-30T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664544",
-   "place": "中国"
   },
   {
    "id": "rss-3044955020",
