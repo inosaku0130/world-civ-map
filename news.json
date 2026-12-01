@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-01T06:57:31.970Z",
+ "updatedAt": "2026-12-01T09:41:33.126Z",
  "items": [
+  {
+   "id": "rss-3287622847",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月1日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.321,
+   "lon": 37.796,
+   "cat": "conflict",
+   "at": "2026-12-01T07:20:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73909",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-728134212",
+   "title": "ロシア代表選手の入国を制限するカナダ、国際大会が次々と別の国へ 「残念」と関係者",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.288,
+   "lon": 37.753,
+   "cat": "other",
+   "at": "2026-12-01T07:13:32.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmpw4vg0g5xwo?at_medium=RSS&at_campaign=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2041620643",
+   "title": "金総書記、北京に到着 初の国賓訪問で習主席と会談へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.268,
+   "lon": 116.13,
+   "cat": "diplomacy",
+   "at": "2026-12-01T07:02:27.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c3j4r1rd7xzro?at_medium=RSS&at_campaign=rss",
+   "place": "北京"
+  },
+  {
+   "id": "rss-1490212354",
+   "title": "イラン人女性ブロガーに死刑判決 ミサイル着弾現場の写真を共有",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.553,
+   "lon": 52.046,
+   "cat": "conflict",
+   "at": "2026-12-01T07:01:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665127",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-1863448962",
+   "title": "【三里河中国経済観察】COP31、気候変動対策の課題が浮き彫りに",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.444,
+   "lon": 116.554,
+   "cat": "economy",
+   "at": "2026-12-01T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664876",
+   "place": "中国"
+  },
   {
    "id": "rss-3855312180",
    "title": "金正恩氏、北京に到着 習近平氏と会談へ",
@@ -74,16 +134,28 @@
    "place": "中国"
   },
   {
-   "id": "rss-1358774222",
-   "title": "米政府、中国でのビジネスリスクについて警告",
+   "id": "rss-1607949877",
+   "title": "野球の中国代表 WBSCプレミア12に初出場",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.015,
-   "lon": 115.792,
+   "lat": 40.348,
+   "lon": 116.158,
    "cat": "other",
-   "at": "2026-12-01T05:18:15.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cj20q17xw11po?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T06:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665140",
    "place": "中国"
+  },
+  {
+   "id": "rss-3956272084",
+   "title": "中国の「嫦娥6号」が月の裏側から持ち帰ったサンプル 12月から上海で無料公開",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.502,
+   "lon": 121.072,
+   "cat": "other",
+   "at": "2026-12-01T05:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665132",
+   "place": "上海"
   },
   {
    "id": "rss-3145142160",
@@ -170,18 +242,6 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-2783113450",
-   "title": "アメリカ トランプ政権「中国での事業リスク増大」と警告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.366,
-   "lon": 116.526,
-   "cat": "politics",
-   "at": "2026-12-01T00:45:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84104",
-   "place": "中国"
-  },
-  {
    "id": "rss-2206496028",
    "title": "スイスが対テロ作戦、ISとアルカイダ支援容疑で6人逮捕 モスク閉鎖",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -216,18 +276,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664955",
    "place": "メキシコ"
-  },
-  {
-   "id": "rss-58813701",
-   "title": "ロシア、虐待受けた末に父親殺害した3姉妹の捜査打ち切り",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.714,
-   "lon": 38.321,
-   "cat": "conflict",
-   "at": "2026-11-30T23:28:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664947",
-   "place": "ロシア"
   },
   {
    "id": "rss-1985720808",
@@ -336,18 +384,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35255613.html?ref=rss",
    "place": "ケニア"
-  },
-  {
-   "id": "rss-344871867",
-   "title": "自然保護区でカバに襲われ死亡、ロシア人観光客の女性 南ア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.533,
-   "lon": 38.156,
-   "cat": "conflict",
-   "at": "2026-11-30T09:55:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664916",
-   "place": "ロシア"
   },
   {
    "id": "rss-736884271",
@@ -482,18 +518,6 @@
    "place": "パキスタン"
   },
   {
-   "id": "rss-1315259288",
-   "title": "中国北京で富山と宮城の魅力紹介 伝統工芸や食文化体験",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.362,
-   "lon": 116.254,
-   "cat": "other",
-   "at": "2026-11-30T05:27:14.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83577",
-   "place": "北京"
-  },
-  {
    "id": "rss-4196126383",
    "title": "エストニア、12月1日からロシア国境6か月閉鎖へ 破壊工作未遂受け",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -504,18 +528,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664839",
    "place": "エストニア"
-  },
-  {
-   "id": "rss-1524164716",
-   "title": "米軍“機雷敷設しようとしたイラン無人艇を攻撃” 応酬続く",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.244,
-   "lon": 51.556,
-   "cat": "conflict",
-   "at": "2026-11-30T05:24:59.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83609",
-   "place": "イラン"
   },
   {
    "id": "rss-4065278772",
@@ -662,6 +674,18 @@
    "place": "イスラエル"
   },
   {
+   "id": "rss-3254115501",
+   "title": "マレーシアの国際空港で22歳の日本人女性が転落死",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 3.133,
+   "lon": 102.442,
+   "cat": "other",
+   "at": "2026-11-29T22:33:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83400",
+   "place": "マレーシア"
+  },
+  {
    "id": "rss-2651942667",
    "title": "ローマ教皇に献上のストラ生んだ技 卒寿の博多織職人が作品展",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -695,30 +719,6 @@
    "at": "2026-11-29T20:55:00.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83406",
-   "place": "ミャンマー"
-  },
-  {
-   "id": "rss-3220560263",
-   "title": "パキスタン サウジアラビアに陸軍部隊派遣へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.982,
-   "lon": 72.615,
-   "cat": "other",
-   "at": "2026-11-29T20:09:20.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83402",
-   "place": "パキスタン"
-  },
-  {
-   "id": "rss-3718119975",
-   "title": "社説 ： ミャンマーとASEAN 暴力やめさせる努力こそ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 19.748,
-   "lon": 95.302,
-   "cat": "other",
-   "at": "2026-11-29T19:30:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261130/ddm/005/070/054000c",
    "place": "ミャンマー"
   }
  ]
