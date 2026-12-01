@@ -1,17 +1,53 @@
 {
- "updatedAt": "2026-12-01T02:29:05.283Z",
+ "updatedAt": "2026-12-01T04:40:11.569Z",
  "items": [
   {
-   "id": "rss-1882753634",
-   "title": "メローニ氏、スペイン総選挙での右派躍進はイタリアとの関係強化につながる",
+   "id": "rss-2155035553",
+   "title": "【解説】スペインの選挙は欧州にとって何を意味するのか",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.732,
-   "lon": -4.122,
+   "lat": 40.589,
+   "lon": -4.313,
    "cat": "politics",
-   "at": "2026-12-01T02:15:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665013",
+   "at": "2026-12-01T04:18:40.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cv0l37ynp49eo?at_medium=RSS&at_campaign=rss",
    "place": "スペイン"
+  },
+  {
+   "id": "rss-4197226413",
+   "title": "スペイン極右政党が大躍進、原動力は「国民の怒り」 不法移民や外国人犯罪などに不満",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.214,
+   "lon": -3.214,
+   "cat": "other",
+   "at": "2026-12-01T03:27:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665049",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-1511380038",
+   "title": "スペイン、右派勢力が連立協議へ サンチェス首相は与党党首と議員を辞職",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.656,
+   "lon": -4.223,
+   "cat": "diplomacy",
+   "at": "2026-12-01T03:16:06.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmx28pjj940do?at_medium=RSS&at_campaign=rss",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-2059617019",
+   "title": "フランス人ランナー14人を拘束、チリ地上絵の遺跡に不法侵入の疑い シンゾー・パリが謝罪",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.207,
+   "lon": 2.051,
+   "cat": "other",
+   "at": "2026-12-01T02:53:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/travel/35255641.html?ref=rss",
+   "place": "パリ"
   },
   {
    "id": "rss-383619743",
@@ -206,18 +242,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-15325066",
-   "title": "スペイン総選挙 右派が過半数確保で首相が党トップ辞任表明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.939,
-   "lon": -3.58,
-   "cat": "politics",
-   "at": "2026-11-30T13:25:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83966",
-   "place": "スペイン"
-  },
-  {
    "id": "rss-507841181",
    "title": "巨大な「宇宙物体」の断片が村に落下、発見時はまだ高温 25年ケニア",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -300,18 +324,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cm3vgn50x1wxo?at_medium=RSS&at_campaign=rss",
    "place": "ベルギー"
-  },
-  {
-   "id": "rss-2050415532",
-   "title": "「再び偉大になるチャンス」 トランプ氏、スペイン右派勝利で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.61,
-   "lon": -4.209,
-   "cat": "other",
-   "at": "2026-11-30T07:35:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664889",
-   "place": "スペイン"
   },
   {
    "id": "rss-2234969341",
@@ -708,18 +720,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQODK2907D0Z21C26A1000000/",
    "place": "台湾"
-  },
-  {
-   "id": "rss-768916753",
-   "title": "ティーバッグ1袋から百億のプラスチック粒子 19年カナダ研究",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 45.908,
-   "lon": -75.887,
-   "cat": "other",
-   "at": "2026-11-29T11:06:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35255558.html?ref=rss",
-   "place": "カナダ"
   }
  ]
 }
