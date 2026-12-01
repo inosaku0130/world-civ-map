@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-01T14:08:05.076Z",
+ "updatedAt": "2026-12-01T16:25:43.440Z",
  "items": [
+  {
+   "id": "rss-12901873",
+   "title": "各国が中央アジアと関係強化の中 カザフスタンー成田便就航",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.213,
+   "lon": 70.649,
+   "cat": "other",
+   "at": "2026-12-01T14:08:49.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84714",
+   "place": "カザフスタン"
+  },
   {
    "id": "rss-12754778",
    "title": "イスラエル首相候補とトランプ大統領が電話会談",
@@ -708,18 +720,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQOUB274LW0X21C26A1000000/",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-505350831",
-   "title": "米ロサンゼルス沖でM5.0の地震、100回以上の余震続く 強い揺れに住民驚き",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.989,
-   "lon": -117.56,
-   "cat": "disaster",
-   "at": "2026-11-30T02:15:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255583.html?ref=rss",
-   "place": "ロサンゼルス"
   }
  ]
 }
