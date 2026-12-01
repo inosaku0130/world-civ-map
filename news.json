@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-01T00:15:16.305Z",
+ "updatedAt": "2026-12-01T02:29:05.283Z",
  "items": [
+  {
+   "id": "rss-1882753634",
+   "title": "メローニ氏、スペイン総選挙での右派躍進はイタリアとの関係強化につながる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.732,
+   "lon": -4.122,
+   "cat": "politics",
+   "at": "2026-12-01T02:15:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665013",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-383619743",
+   "title": "国連 事務総長選びは10回目の投票でも決まらず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.852,
+   "lon": -74.672,
+   "cat": "diplomacy",
+   "at": "2026-12-01T02:14:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84121",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-2424752170",
+   "title": "ドイツ首相、ウクライナに戦域拡大の自制要請",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.764,
+   "lon": 12.963,
+   "cat": "politics",
+   "at": "2026-12-01T00:56:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664968",
+   "place": "ドイツ"
+  },
+  {
+   "id": "rss-2783113450",
+   "title": "アメリカ トランプ政権「中国での事業リスク増大」と警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.366,
+   "lon": 116.526,
+   "cat": "politics",
+   "at": "2026-12-01T00:45:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84104",
+   "place": "中国"
+  },
   {
    "id": "rss-2206496028",
    "title": "スイスが対テロ作戦、ISとアルカイダ支援容疑で6人逮捕 モスク閉鎖",
@@ -254,18 +302,6 @@
    "place": "ベルギー"
   },
   {
-   "id": "rss-2184489389",
-   "title": "金氏の訪中時に歓迎式典と会談 「共通の関心事」協議へ 中国外務省",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.388,
-   "lon": 116.213,
-   "cat": "diplomacy",
-   "at": "2026-11-30T07:58:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664895",
-   "place": "中国"
-  },
-  {
    "id": "rss-2050415532",
    "title": "「再び偉大になるチャンス」 トランプ氏、スペイン右派勝利で",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -312,18 +348,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35255599.html?ref=rss",
    "place": "イラン"
-  },
-  {
-   "id": "rss-1531104682",
-   "title": "極右政党が政権参加の可能性も、スペイン総選挙",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.216,
-   "lon": -3.134,
-   "cat": "politics",
-   "at": "2026-11-30T07:11:05.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/watch/ck9876g43102o?at_medium=RSS&at_campaign=rss",
-   "place": "スペイン"
   },
   {
    "id": "rss-3044955020",
@@ -696,30 +720,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35255558.html?ref=rss",
    "place": "カナダ"
-  },
-  {
-   "id": "rss-2739127990",
-   "title": "サッカー : J1首位FC東京は引き分け 、 町田が3位浮上 29日の結果と戦評",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.987,
-   "lon": 139.408,
-   "cat": "other",
-   "at": "2026-11-29T10:45:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQODH291LS0Z21C26A1000000/",
-   "place": "東京"
-  },
-  {
-   "id": "rss-2077169299",
-   "title": "リトアニアの幻の絵画 、 ごみ捨て場に NY万博で展示後87年間不明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.424,
-   "lon": 23.186,
-   "cat": "other",
-   "at": "2026-11-29T10:45:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQOCB291AN0Z21C26A1000000/",
-   "place": "リトアニア"
   }
  ]
 }
