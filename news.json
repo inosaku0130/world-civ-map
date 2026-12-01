@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-11-30T23:13:26.752Z",
+ "updatedAt": "2026-12-01T00:15:16.305Z",
  "items": [
+  {
+   "id": "rss-2206496028",
+   "title": "スイスが対テロ作戦、ISとアルカイダ支援容疑で6人逮捕 モスク閉鎖",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 46.864,
+   "lon": 8.173,
+   "cat": "conflict",
+   "at": "2026-11-30T23:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664957",
+   "place": "スイス"
+  },
+  {
+   "id": "rss-2386482123",
+   "title": "フランス サルコジ元大統領 2審も有罪判決 収監はされず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.81,
+   "lon": 3.121,
+   "cat": "politics",
+   "at": "2026-11-30T23:42:54.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84082",
+   "place": "フランス"
+  },
+  {
+   "id": "rss-2240051266",
+   "title": "メキシコ南部でM6.8の地震 グアテマラ、ホンジュラスでも揺れ観測",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.407,
+   "lon": -98.399,
+   "cat": "disaster",
+   "at": "2026-11-30T23:42:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664955",
+   "place": "メキシコ"
+  },
+  {
+   "id": "rss-58813701",
+   "title": "ロシア、虐待受けた末に父親殺害した3姉妹の捜査打ち切り",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.714,
+   "lon": 38.321,
+   "cat": "conflict",
+   "at": "2026-11-30T23:28:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3664947",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1985720808",
+   "title": "ネタニヤフ氏、今週中のイラン攻撃への支持を政敵アイゼンコット氏に要請 情報筋",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.835,
+   "lon": 50.822,
+   "cat": "conflict",
+   "at": "2026-11-30T23:21:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255622.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-104284654",
+   "title": "スウェーデン議会が選挙で敗北の首相再任",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 59.242,
+   "lon": 18.715,
+   "cat": "politics",
+   "at": "2026-11-30T23:20:25.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84078",
+   "place": "スウェーデン"
+  },
   {
    "id": "rss-4253115283",
    "title": "スウェーデン議会、クリステション首相を再任 極右が譲歩、野党陣営だった中央党が政権入り",
@@ -362,18 +434,6 @@
    "place": "ガザ"
   },
   {
-   "id": "rss-2902079692",
-   "title": "スペースX “イランが攻撃に「スターリンク」利用”報道を否定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.362,
-   "lon": 51.715,
-   "cat": "conflict",
-   "at": "2026-11-30T05:15:44.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83421",
-   "place": "イラン"
-  },
-  {
    "id": "rss-3927172699",
    "title": "スイス、厳格な武器輸出規制を緩和 国民投票で法改正支持",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -384,18 +444,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cr5y1pg2gx00o?at_medium=RSS&at_campaign=rss",
    "place": "スイス"
-  },
-  {
-   "id": "rss-468891224",
-   "title": "ロシアがウクライナから連れ去った子どもは3万8000人超、再教育や軍事訓練の対象と報告書",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.32,
-   "lon": 37.871,
-   "cat": "conflict",
-   "at": "2026-11-30T04:18:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255587.html?ref=rss",
-   "place": "ロシア"
   },
   {
    "id": "rss-3944756288",
@@ -672,54 +720,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQOCB291AN0Z21C26A1000000/",
    "place": "リトアニア"
-  },
-  {
-   "id": "rss-4039111602",
-   "title": "2600年間隠されていた建造物を発見、古代の工学技術知る手がかりに エジプト",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 29.932,
-   "lon": 31.934,
-   "cat": "other",
-   "at": "2026-11-29T10:11:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35255557.html?ref=rss",
-   "place": "エジプト"
-  },
-  {
-   "id": "rss-1562955391",
-   "title": "ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 45.102,
-   "lon": 33.465,
-   "cat": "other",
-   "at": "2026-11-29T09:30:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83295",
-   "place": "クリミア"
-  },
-  {
-   "id": "rss-1049131907",
-   "title": "いじめで17歳の女子高生死亡、少女4人逮捕 インドネシア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -5.974,
-   "lon": 106.312,
-   "cat": "conflict",
-   "at": "2026-11-29T08:58:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664703",
-   "place": "インドネシア"
-  },
-  {
-   "id": "rss-2970224763",
-   "title": "国際海洋法裁、フォークランド沖の石油開発でアルゼンチンの申し立て退ける",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -34.949,
-   "lon": -58.084,
-   "cat": "other",
-   "at": "2026-11-29T07:26:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664699",
-   "place": "アルゼンチン"
   }
  ]
 }
