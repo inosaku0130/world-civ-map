@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-01T04:40:11.569Z",
+ "updatedAt": "2026-12-01T06:57:31.970Z",
  "items": [
+  {
+   "id": "rss-3855312180",
+   "title": "金正恩氏、北京に到着 習近平氏と会談へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.959,
+   "lon": 115.717,
+   "cat": "diplomacy",
+   "at": "2026-12-01T06:41:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665114",
+   "place": "北京"
+  },
+  {
+   "id": "rss-510591820",
+   "title": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.649,
+   "lon": 30.024,
+   "cat": "conflict",
+   "at": "2026-12-01T06:22:50.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmx204z1n022o?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-3329695969",
+   "title": "北朝鮮のキム・ジョンウン総書記 中国・北京に到着 新華社通信",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.14,
+   "lon": 115.958,
+   "cat": "other",
+   "at": "2026-12-01T06:19:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+   "place": "北京"
+  },
+  {
+   "id": "rss-2950499648",
+   "title": "移送中に逃走した妊婦の受刑者、4日後に再び身柄拘束 米ニューメキシコ州",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.714,
+   "lon": -99.589,
+   "cat": "other",
+   "at": "2026-12-01T06:15:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35255654.html?ref=rss",
+   "place": "メキシコ"
+  },
+  {
+   "id": "rss-3329843064",
+   "title": "ゼレンスキー大統領「ロシアの20の石油精製施設攻撃」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.38,
+   "lon": 37.951,
+   "cat": "conflict",
+   "at": "2026-12-01T06:14:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84313",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3788201704",
+   "title": "米、中国での事業環境「著しい悪化」と警告 外国企業に対する当局の権限拡大で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.311,
+   "lon": 116.376,
+   "cat": "economy",
+   "at": "2026-12-01T06:11:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665110",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1358774222",
+   "title": "米政府、中国でのビジネスリスクについて警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.015,
+   "lon": 115.792,
+   "cat": "other",
+   "at": "2026-12-01T05:18:15.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cj20q17xw11po?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3145142160",
+   "title": "日産 メキシコの合弁工場をベトナムEVメーカーに売却へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.228,
+   "lon": -98.56,
+   "cat": "other",
+   "at": "2026-12-01T04:58:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84308",
+   "place": "メキシコ"
+  },
   {
    "id": "rss-2155035553",
    "title": "【解説】スペインの選挙は欧州にとって何を意味するのか",
@@ -218,18 +314,6 @@
    "place": "北朝鮮"
   },
   {
-   "id": "rss-4196934784",
-   "title": "中国初 外国人宇宙飛行士が地球に帰還",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.092,
-   "lon": 115.894,
-   "cat": "other",
-   "at": "2026-11-30T16:26:08.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84010",
-   "place": "中国"
-  },
-  {
    "id": "rss-2028786441",
    "title": "イスラエル 「国際安定化部隊」の試験的な活動を承認",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -254,18 +338,6 @@
    "place": "ケニア"
   },
   {
-   "id": "rss-9466582",
-   "title": "詐欺対策改善せず、中国SNS「小紅書」の接続遮断を無期限延長 台湾",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.798,
-   "lon": 117.102,
-   "cat": "other",
-   "at": "2026-11-30T10:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664920",
-   "place": "中国"
-  },
-  {
    "id": "rss-344871867",
    "title": "自然保護区でカバに襲われ死亡、ロシア人観光客の女性 南ア",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -275,18 +347,6 @@
    "at": "2026-11-30T09:55:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664916",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-1172763751",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（11月30日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.951,
-   "lon": 37.036,
-   "cat": "conflict",
-   "at": "2026-11-30T09:48:36.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261028de67176",
    "place": "ロシア"
   },
   {
@@ -660,66 +720,6 @@
    "source": "mainichi.jp",
    "url": "https://mainichi.jp/articles/20261130/ddm/005/070/054000c",
    "place": "ミャンマー"
-  },
-  {
-   "id": "rss-3254115501",
-   "title": "マレーシアの国際空港で22歳の日本人女性が転落死",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 3.133,
-   "lon": 102.442,
-   "cat": "other",
-   "at": "2026-11-29T18:04:17.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83400",
-   "place": "マレーシア"
-  },
-  {
-   "id": "rss-3308325355",
-   "title": "警察官 ・ 検察官の 「 仕事 」 小中学生が体験 警視庁と東京地検の初共催 [ 東京都 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.325,
-   "lon": 140.125,
-   "cat": "other",
-   "at": "2026-11-29T14:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVCY3C6MVCYUTIL009M.html",
-   "place": "東京"
-  },
-  {
-   "id": "rss-2170843814",
-   "title": "春高バレー 土浦日大 ・ 男子は富山第一×近江 、 女子は下山学園×大阪国際の勝者と対戦",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.162,
-   "lon": 135.367,
-   "cat": "other",
-   "at": "2026-11-29T12:30:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261129-FRBFRNULT5KWNE5PXGTWMK55UY/",
-   "place": "大阪"
-  },
-  {
-   "id": "rss-3464000866",
-   "title": "盗撮被害で 「 周りの人全員が敵に見えて …」 ロンドン五輪出場の市川華菜さんらが特別授業",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.963,
-   "lon": -0.021,
-   "cat": "other",
-   "at": "2026-11-29T12:30:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261129-S75DLTDXMNL4RNH5T572ZA7BJE/",
-   "place": "ロンドン"
-  },
-  {
-   "id": "rss-2841000208",
-   "title": "［ 社説 ］ 台湾地方選が映す 「 現状維持 」 - 日本経済新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 25.191,
-   "lon": 121.013,
-   "cat": "economy",
-   "at": "2026-11-29T12:30:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQODK2907D0Z21C26A1000000/",
-   "place": "台湾"
   }
  ]
 }
