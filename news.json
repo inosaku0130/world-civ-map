@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-02T09:15:26.578Z",
+ "updatedAt": "2026-12-02T11:40:36.699Z",
  "items": [
+  {
+   "id": "rss-2141765510",
+   "title": "中国、宇宙兵器の試験実施か 米国防総省「把握している」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.247,
+   "lon": 116.101,
+   "cat": "other",
+   "at": "2026-12-02T11:15:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665347",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2108210272",
+   "title": "イスラエル、西岸の入植者拠点6か所撤去 教会襲撃相次ぎ異例の対応",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.607,
+   "lon": 34.011,
+   "cat": "other",
+   "at": "2026-12-02T10:36:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665345",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2174187915",
+   "title": "在英中国大使館の違法スタンガン所持疑惑、中国が英の対応に猛反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.14,
+   "lon": 115.958,
+   "cat": "diplomacy",
+   "at": "2026-12-02T09:52:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665339",
+   "place": "中国"
+  },
+  {
+   "id": "rss-738996436",
+   "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.715,
+   "lon": 116.992,
+   "cat": "other",
+   "at": "2026-12-02T09:28:23.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
   {
    "id": "rss-2140779772",
    "title": "ウクライナが無人機で大規模攻撃、852機撃墜とロシア発表 3人死亡",
@@ -12,42 +60,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665327",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-2651953892",
-   "title": "金正恩氏、国賓待遇で中国訪問 トランプ氏を袖にしてから数週間後",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.3,
-   "lon": 116.094,
-   "cat": "diplomacy",
-   "at": "2026-12-02T07:26:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255716.html?ref=rss",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2107224534",
-   "title": "金氏、中国との関係発展は「最優先の戦略的課題」 習氏は「重要な合意」強調",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.17,
-   "lon": 115.998,
-   "cat": "diplomacy",
-   "at": "2026-12-02T07:18:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665321",
-   "place": "中国"
-  },
-  {
-   "id": "rss-4006604941",
-   "title": "中国の大学で「カエル王子」ケーキが人気 売り切れ続出",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.868,
-   "lon": 117.118,
-   "cat": "other",
-   "at": "2026-12-02T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665131",
-   "place": "中国"
   },
   {
    "id": "rss-211750945",
@@ -204,18 +216,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQOUA020PT0S6A201C2000000/",
    "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-1832696777",
-   "title": "イスラエルのレバノン攻撃は戦争犯罪の可能性大、国連報告書が認定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.716,
-   "lon": 34.156,
-   "cat": "conflict",
-   "at": "2026-12-02T03:28:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255704.html?ref=rss",
-   "place": "イスラエル"
   },
   {
    "id": "rss-2645208371",
