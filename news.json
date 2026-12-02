@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-02T21:59:48.759Z",
+ "updatedAt": "2026-12-02T23:56:26.526Z",
  "items": [
+  {
+   "id": "rss-2300996086",
+   "title": "ロシア“北朝鮮が軍事支援一時停止”情報「でっちあげ」と否定",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.573,
+   "lon": 38.132,
+   "cat": "conflict",
+   "at": "2026-12-02T23:45:12.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85417",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-438239092",
+   "title": "NATO外相会合“ロシアの脅威高まる”抑止力の強化など確認",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.168,
+   "lon": 37.67,
+   "cat": "diplomacy",
+   "at": "2026-12-02T23:31:50.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85420",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-346266087",
+   "title": "イスラエル連立協議が難航、元首相がアラブ系政党の閣外協力を拒否",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.27,
+   "lon": 35.084,
+   "cat": "diplomacy",
+   "at": "2026-12-02T23:22:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665362",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2242284129",
+   "title": "ロシアのウクライナ攻撃で24人死亡 ドイツ大使館も被害",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.797,
+   "lon": 36.831,
+   "cat": "conflict",
+   "at": "2026-12-02T23:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665359",
+   "place": "ロシア"
+  },
   {
    "id": "rss-1360195001",
    "title": "ウクライナ首都へのロシア軍攻撃相次ぐ 国立歌劇場の周辺にも",
@@ -12,30 +60,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3507877328",
-   "title": "武藤大使がロシア高官と会談 懸案解決へ 意思疎通継続で一致",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.771,
-   "lon": 36.873,
-   "cat": "diplomacy",
-   "at": "2026-12-02T20:32:26.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85378",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-1511193572",
-   "title": "北海道新聞の記者拘束“取材以外の活動が理由”とロシア外務省",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.878,
-   "lon": 36.938,
-   "cat": "other",
-   "at": "2026-12-02T20:30:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85389",
-   "place": "ロシア"
   },
   {
    "id": "rss-1639539277",
@@ -120,18 +144,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665327",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-1022350092",
-   "title": "【詳細】ロシア ウクライナに軍事侵攻（12月2日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.216,
-   "lon": 37.734,
-   "cat": "conflict",
-   "at": "2026-12-02T08:25:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73962",
-   "place": "ロシア"
   },
   {
    "id": "rss-211750945",
@@ -228,18 +240,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665300",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3655164132",
-   "title": "国連、イスラエルとヒズボラが「戦争犯罪」の可能性と レバノンでの戦闘で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.224,
-   "lon": 35.024,
-   "cat": "conflict",
-   "at": "2026-12-02T04:32:40.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/credqx51024lo?at_medium=RSS&at_campaign=rss",
-   "place": "イスラエル"
   },
   {
    "id": "rss-3533457907",
