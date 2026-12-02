@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T15:59:03.355Z",
+ "updatedAt": "2026-12-02T19:57:20.397Z",
  "items": [
   {
    "id": "rss-1639539277",
@@ -650,6 +650,18 @@
    "place": "スペイン"
   },
   {
+   "id": "rss-2156891822",
+   "title": "フィリピンのドゥテルテ前大統領、人道に対する罪で無罪主張 ICCで初公判",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 14.049,
+   "lon": 121.007,
+   "cat": "politics",
+   "at": "2026-12-01T04:11:36.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cw80839ny9jyo?at_medium=RSS&at_campaign=rss",
+   "place": "フィリピン"
+  },
+  {
    "id": "rss-4197226413",
    "title": "スペイン極右政党が大躍進、原動力は「国民の怒り」 不法移民や外国人犯罪などに不満",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -708,18 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664968",
    "place": "ドイツ"
-  },
-  {
-   "id": "rss-719100133",
-   "title": "メキシコ南部でM6.8の地震、現時点で被害報告されず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 19.183,
-   "lon": -98.698,
-   "cat": "disaster",
-   "at": "2026-12-01T00:16:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255630.html?ref=rss",
-   "place": "メキシコ"
   }
  ]
 }
