@@ -1,6 +1,114 @@
 {
- "updatedAt": "2026-12-02T04:21:04.801Z",
+ "updatedAt": "2026-12-02T06:34:44.199Z",
  "items": [
+  {
+   "id": "rss-2068986529",
+   "title": "ヨルダン川西岸の2教会に放火、イスラエル過激派か 米大使は「忌まわしい行為」と非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.626,
+   "lon": 35.597,
+   "cat": "diplomacy",
+   "at": "2026-12-02T05:54:41.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6y0xpqnd27lo?at_medium=RSS&at_campaign=rss",
+   "place": "ヨルダン川西岸"
+  },
+  {
+   "id": "rss-2715688509",
+   "title": "米ロサンゼルス周辺で記録的豪雨、冠水や土砂災害 1人行方不明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.966,
+   "lon": -117.59,
+   "cat": "disaster",
+   "at": "2026-12-02T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665287",
+   "place": "ロサンゼルス"
+  },
+  {
+   "id": "rss-4020455548",
+   "title": "カナダ 軍の機密情報も含まれるシステムにサイバー攻撃",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 44.832,
+   "lon": -75.646,
+   "cat": "conflict",
+   "at": "2026-12-02T05:19:59.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947",
+   "place": "カナダ"
+  },
+  {
+   "id": "rss-591538581",
+   "title": "イギリスの名優サー・マイケル・ケインが死去、93歳 100本以上の映画に出演",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.803,
+   "lon": -0.578,
+   "cat": "other",
+   "at": "2026-12-02T05:11:01.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crp3e9lwklq5o?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-3655164132",
+   "title": "国連、イスラエルとヒズボラが「戦争犯罪」の可能性と レバノンでの戦闘で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.224,
+   "lon": 35.024,
+   "cat": "conflict",
+   "at": "2026-12-02T04:32:40.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/credqx51024lo?at_medium=RSS&at_campaign=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-3533457907",
+   "title": "日本製品のEU優遇案 、 フランス 「 賛成しない 」 高市首相が直談判も ： 朝日新聞",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.293,
+   "lon": 4.179,
+   "cat": "politics",
+   "at": "2026-12-02T04:30:00.000Z",
+   "source": "asahi.com",
+   "url": "https://www.asahi.com/articles/ASVD17KCRVD1UHBI003M.html",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-2955799794",
+   "title": "金正恩氏 、 国賓初訪中で 「 中国最重視 」 鮮明 北朝鮮報道は米朝触れず ： 朝日新聞",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.841,
+   "lon": 117.083,
+   "cat": "other",
+   "at": "2026-12-02T04:30:00.000Z",
+   "source": "asahi.com",
+   "url": "https://www.asahi.com/articles/ASVD201M3VD2UHBI002M.html",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2582951807",
+   "title": "全日空 、 米国路線の利便性向上 ＮＹの新ターミナル活用で ： 時事ドットコム",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.415,
+   "lon": -76.925,
+   "cat": "other",
+   "at": "2026-12-02T04:30:00.000Z",
+   "source": "jiji.com",
+   "url": "https://www.jiji.com/jc/article?k=2026120200391&g=eco",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-3037692717",
+   "title": "エヌビディアのフアンCEOが米議会で証言、中国のスパイとされる人物に機密情報を提供したとは思っていないと",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.248,
+   "lon": 116.026,
+   "cat": "politics",
+   "at": "2026-12-02T04:26:22.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crq8ldzekxvno?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
   {
    "id": "rss-4158620179",
    "title": "巨人 アカデミーコーチ東野峻らアフリカ ・ タンザニアに派遣 「 野球の楽しみを広げられるように尽力 」（ スポニチ ）",
@@ -158,30 +266,6 @@
    "place": "エチオピア"
   },
   {
-   "id": "rss-1271405827",
-   "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.463,
-   "lon": 116.579,
-   "cat": "other",
-   "at": "2026-12-02T01:40:18.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84788",
-   "place": "中国"
-  },
-  {
-   "id": "rss-1178643994",
-   "title": "金総書記の中国訪問、習国家主席は「揺るぎない支持」を表明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.678,
-   "lon": 116.866,
-   "cat": "diplomacy",
-   "at": "2026-12-02T01:14:29.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmewvjdp5n1wo?at_medium=RSS&at_campaign=rss",
-   "place": "中国"
-  },
-  {
    "id": "rss-4024879709",
    "title": "AI搭載ドローン 、 夜の庁舎を警備 都が実証事業 、 自動で不審者検知 [ 東京都 ]： 朝日新聞",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -216,18 +300,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665195",
    "place": "タンザニア"
-  },
-  {
-   "id": "rss-3470995129",
-   "title": "トランプ大統領 イスラエルのアイゼンコット氏と「波長合う」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.403,
-   "lon": 35.262,
-   "cat": "politics",
-   "at": "2026-12-01T22:57:58.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84759",
-   "place": "イスラエル"
   },
   {
    "id": "rss-4207056360",
@@ -648,78 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664941",
    "place": "スウェーデン"
-  },
-  {
-   "id": "rss-244500343",
-   "title": "エストニア、ロシア国境を閉鎖 内相、長期化示唆",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 58.047,
-   "lon": 25.871,
-   "cat": "other",
-   "at": "2026-11-30T22:34:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664938",
-   "place": "エストニア"
-  },
-  {
-   "id": "rss-2184017862",
-   "title": "フィリピンのドゥテルテ前大統領ICCで初公判 無罪主張",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 14.706,
-   "lon": 120.359,
-   "cat": "politics",
-   "at": "2026-11-30T19:19:59.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84034",
-   "place": "フィリピン"
-  },
-  {
-   "id": "rss-4058480982",
-   "title": "北朝鮮キム総書記がきょうにも訪中 米めぐるやりとりが焦点",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.343,
-   "lon": 125.342,
-   "cat": "other",
-   "at": "2026-11-30T17:11:52.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83997",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-507841181",
-   "title": "巨大な「宇宙物体」の断片が村に落下、発見時はまだ高温 25年ケニア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -1.081,
-   "lon": 36.337,
-   "cat": "other",
-   "at": "2026-11-30T12:30:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35255613.html?ref=rss",
-   "place": "ケニア"
-  },
-  {
-   "id": "rss-2357935884",
-   "title": "少女の人身売買被害が増加、SNSなどで標的に 国連報告書",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.293,
-   "lon": -73.741,
-   "cat": "diplomacy",
-   "at": "2026-11-30T09:02:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664908",
-   "place": "国連本部"
-  },
-  {
-   "id": "rss-3254391244",
-   "title": "米グーグル、ベルギーでのデータセンター建設を一時停止、当局は「違法建設」と",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.376,
-   "lon": 4.763,
-   "cat": "other",
-   "at": "2026-11-30T08:21:27.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm3vgn50x1wxo?at_medium=RSS&at_campaign=rss",
-   "place": "ベルギー"
   }
  ]
 }
