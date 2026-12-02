@@ -1,6 +1,162 @@
 {
- "updatedAt": "2026-12-02T02:02:40.257Z",
+ "updatedAt": "2026-12-02T04:21:04.801Z",
  "items": [
+  {
+   "id": "rss-4158620179",
+   "title": "巨人 アカデミーコーチ東野峻らアフリカ ・ タンザニアに派遣 「 野球の楽しみを広げられるように尽力 」（ スポニチ ）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -6.322,
+   "lon": 35.466,
+   "cat": "other",
+   "at": "2026-12-02T04:00:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261202/spp/sp0/001/201000c",
+   "place": "タンザニア"
+  },
+  {
+   "id": "rss-1164762713",
+   "title": "原油の脱ホルムズ2新法が成立 2027年に代替調達への交付金制度",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 26.731,
+   "lon": 55.803,
+   "cat": "economy",
+   "at": "2026-12-02T03:30:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQOUA020PT0S6A201C2000000/",
+   "place": "ホルムズ海峡"
+  },
+  {
+   "id": "rss-1832696777",
+   "title": "イスラエルのレバノン攻撃は戦争犯罪の可能性大、国連報告書が認定",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.716,
+   "lon": 34.156,
+   "cat": "conflict",
+   "at": "2026-12-02T03:28:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255704.html?ref=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2645208371",
+   "title": "対馬での局留めチルドゆうパック引き受け停止 来日韓国人の 「 スシジャロ 」 受け取りが影響",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.018,
+   "lon": 126.738,
+   "cat": "other",
+   "at": "2026-12-02T03:00:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261202-6I27FR7Q3BD6DF5HFUEYSJX6PI/",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-1438832526",
+   "title": "英国の伝説的な俳優、マイケル・ケインさんが93歳で死去 「ミニミニ大作戦」や「ダークナイト」3部作",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.398,
+   "lon": 0.56,
+   "cat": "other",
+   "at": "2026-12-02T02:33:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/showbiz/35255701.html?ref=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-2695858865",
+   "title": "台湾危機 、 地方や産業 「 強靱性の確保を 」 兼原信克 ・ 元官房副長官補",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.406,
+   "lon": 121.299,
+   "cat": "other",
+   "at": "2026-12-02T02:30:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQOFH01AHM0R01C26A2000000/",
+   "place": "台湾"
+  },
+  {
+   "id": "rss-1407258817",
+   "title": "露のウクライナ子供連れ去り3万8000人超 米報告書 、 再教育や軍事訓練も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.869,
+   "lon": 30.507,
+   "cat": "conflict",
+   "at": "2026-12-02T02:30:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261202-4QYH5BSOK5NJFNCGOSLB6W34II/",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-3013056130",
+   "title": "玉川徹氏 女子大生が中国人留学生に線路に落とされ死亡した事件 、 刑法39条に言及し 「 古くて新しい問題 」（ スポニチ ）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.87,
+   "lon": 117.122,
+   "cat": "conflict",
+   "at": "2026-12-02T02:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261202/spp/sp0/006/151000c",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2258395227",
+   "title": "中朝首脳会談を北朝鮮も報道 「 協力分野の拡大で合意 」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.698,
+   "lon": 126.083,
+   "cat": "diplomacy",
+   "at": "2026-12-02T02:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261202/k00/00m/030/034000c",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-1321571297",
+   "title": "トランプ氏 、 イスラエルの元軍参謀長と電話協議 政権交代念頭か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.123,
+   "lon": 34.966,
+   "cat": "diplomacy",
+   "at": "2026-12-02T02:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261202/k00/00m/030/036000c",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-892116515",
+   "title": "ロシアの27年国防費 、 過去最高の34兆円 歳出全体の3割超に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.471,
+   "lon": 37.996,
+   "cat": "other",
+   "at": "2026-12-02T02:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261202/k00/00m/030/023000c",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-493633702",
+   "title": "逃走の金属盗から身を守れ ！ 住民参加の映像交え訓練 大阪",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 34.654,
+   "lon": 136.214,
+   "cat": "other",
+   "at": "2026-12-02T02:15:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261201/k00/00m/310/307000c",
+   "place": "大阪"
+  },
+  {
+   "id": "rss-2614184152",
+   "title": "殺人犯が脱獄、3週間で女性5人を殺害し遺体に性的暴行 女児1人も殺害か エチオピア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 8.906,
+   "lon": 39.414,
+   "cat": "conflict",
+   "at": "2026-12-02T02:02:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665231",
+   "place": "エチオピア"
+  },
   {
    "id": "rss-1271405827",
    "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
@@ -26,16 +182,16 @@
    "place": "中国"
   },
   {
-   "id": "rss-2462891391",
-   "title": "中国人留学生による殺人事件 冷静な対応を求める声も",
+   "id": "rss-4024879709",
+   "title": "AI搭載ドローン 、 夜の庁舎を警備 都が実証事業 、 自動で不審者検知 [ 東京都 ]： 朝日新聞",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.474,
-   "lon": 116.403,
-   "cat": "other",
-   "at": "2026-12-02T01:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665216",
-   "place": "中国"
+   "lat": 35.278,
+   "lon": 140.062,
+   "cat": "conflict",
+   "at": "2026-12-02T00:30:00.000Z",
+   "source": "asahi.com",
+   "url": "https://www.asahi.com/articles/ASVD133TBVD1OXIE01VM.html",
+   "place": "東京"
   },
   {
    "id": "rss-2719179837",
@@ -182,18 +338,6 @@
    "place": "カザフスタン"
   },
   {
-   "id": "rss-12754778",
-   "title": "イスラエル首相候補とトランプ大統領が電話会談",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30,
-   "lon": 34.724,
-   "cat": "diplomacy",
-   "at": "2026-12-01T13:15:39.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84702",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-417174981",
    "title": "「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -266,18 +410,6 @@
    "place": "ギリシャ"
   },
   {
-   "id": "rss-3973888346",
-   "title": "イスラエル人入植者が西岸の教会に放火 米大使「テロリスト」と非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.595,
-   "lon": 35.518,
-   "cat": "conflict",
-   "at": "2026-12-01T09:52:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665163",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-3287622847",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月1日の動き）",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -287,18 +419,6 @@
    "at": "2026-12-01T07:20:00.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261111de73909",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-728134212",
-   "title": "ロシア代表選手の入国を制限するカナダ、国際大会が次々と別の国へ 「残念」と関係者",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.288,
-   "lon": 37.753,
-   "cat": "other",
-   "at": "2026-12-01T07:13:32.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmpw4vg0g5xwo?at_medium=RSS&at_campaign=rss",
    "place": "ロシア"
   },
   {
@@ -336,18 +456,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665114",
    "place": "北京"
-  },
-  {
-   "id": "rss-510591820",
-   "title": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.649,
-   "lon": 30.024,
-   "cat": "conflict",
-   "at": "2026-12-01T06:22:50.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmx204z1n022o?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
   },
   {
    "id": "rss-3329695969",
@@ -590,18 +698,6 @@
    "place": "ケニア"
   },
   {
-   "id": "rss-736884271",
-   "title": "北朝鮮 キム・ジョンウン総書記 中国訪問へ 12月1日中国入りか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.889,
-   "lon": 126.414,
-   "cat": "diplomacy",
-   "at": "2026-11-30T09:30:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
-   "place": "北朝鮮"
-  },
-  {
    "id": "rss-2357935884",
    "title": "少女の人身売買被害が増加、SNSなどで標的に 国連報告書",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -624,102 +720,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cm3vgn50x1wxo?at_medium=RSS&at_campaign=rss",
    "place": "ベルギー"
-  },
-  {
-   "id": "rss-2234969341",
-   "title": "アントネッリ、不運のラッセル抑え今季10勝目 カタールGP",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 25.595,
-   "lon": 51.175,
-   "cat": "other",
-   "at": "2026-11-30T07:15:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664882",
-   "place": "カタール"
-  },
-  {
-   "id": "rss-3044955020",
-   "title": "イエメンのフーシ派、サウジアラビアのガス施設とジッダ港を攻撃",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 21.801,
-   "lon": 38.843,
-   "cat": "conflict",
-   "at": "2026-11-30T06:43:38.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cqy7re55p12yo?at_medium=RSS&at_campaign=rss",
-   "place": "ジッダ"
-  },
-  {
-   "id": "rss-1830040819",
-   "title": "グアテマラ、汚職疑いで警察官144人免職 ギャングの暴力激化背景に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 15.535,
-   "lon": -89.805,
-   "cat": "other",
-   "at": "2026-11-30T06:34:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664862",
-   "place": "グアテマラ"
-  },
-  {
-   "id": "rss-1846818438",
-   "title": "外国人記者への襲撃相次ぐ、イスラエル警察が捜査 ヨルダン川西岸",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.797,
-   "lon": 35.824,
-   "cat": "other",
-   "at": "2026-11-30T06:29:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664861",
-   "place": "ヨルダン川西岸"
-  },
-  {
-   "id": "rss-2151081246",
-   "title": "中国・四川省と重慶市の新たな観光ルートが欧米とASEANを結ぶ＝米メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 29.688,
-   "lon": 105.96,
-   "cat": "other",
-   "at": "2026-11-30T05:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664887",
-   "place": "重慶"
-  },
-  {
-   "id": "rss-2167858865",
-   "title": "パキスタン 11月25日を「宇宙記念日」に指定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.12,
-   "lon": 73.064,
-   "cat": "other",
-   "at": "2026-11-30T05:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664886",
-   "place": "パキスタン"
-  },
-  {
-   "id": "rss-4196126383",
-   "title": "エストニア、12月1日からロシア国境6か月閉鎖へ 破壊工作未遂受け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 58.227,
-   "lon": 26.188,
-   "cat": "other",
-   "at": "2026-11-30T05:25:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664839",
-   "place": "エストニア"
-  },
-  {
-   "id": "rss-4065278772",
-   "title": "国境なき医師団が「強い憤り」表明、イスラエル軍がガザの職員2人を殺害",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.528,
-   "lon": 35.268,
-   "cat": "conflict",
-   "at": "2026-11-30T05:20:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255590.html?ref=rss",
-   "place": "ガザ"
   }
  ]
 }
