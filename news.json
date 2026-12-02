@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T13:38:35.293Z",
+ "updatedAt": "2026-12-02T15:59:03.355Z",
  "items": [
   {
    "id": "rss-1639539277",
@@ -710,16 +710,16 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-2206496028",
-   "title": "スイスが対テロ作戦、ISとアルカイダ支援容疑で6人逮捕 モスク閉鎖",
+   "id": "rss-719100133",
+   "title": "メキシコ南部でM6.8の地震、現時点で被害報告されず",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 46.864,
-   "lon": 8.173,
-   "cat": "conflict",
-   "at": "2026-11-30T23:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664957",
-   "place": "スイス"
+   "lat": 19.183,
+   "lon": -98.698,
+   "cat": "disaster",
+   "at": "2026-12-01T00:16:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255630.html?ref=rss",
+   "place": "メキシコ"
   }
  ]
 }
