@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-02T00:02:25.065Z",
+ "updatedAt": "2026-12-02T02:02:40.257Z",
  "items": [
+  {
+   "id": "rss-1271405827",
+   "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.463,
+   "lon": 116.579,
+   "cat": "other",
+   "at": "2026-12-02T01:40:18.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84788",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1178643994",
+   "title": "金総書記の中国訪問、習国家主席は「揺るぎない支持」を表明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.678,
+   "lon": 116.866,
+   "cat": "diplomacy",
+   "at": "2026-12-02T01:14:29.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmewvjdp5n1wo?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2462891391",
+   "title": "中国人留学生による殺人事件 冷静な対応を求める声も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.474,
+   "lon": 116.403,
+   "cat": "other",
+   "at": "2026-12-02T01:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665216",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2719179837",
+   "title": "トランプ氏とアイゼンコット氏が電話会談 イランへの対応など協議",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.742,
+   "lon": 50.697,
+   "cat": "diplomacy",
+   "at": "2026-12-02T00:18:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255689.html?ref=rss",
+   "place": "イラン"
+  },
   {
    "id": "rss-1454832735",
    "title": "アルビノの2歳女児殺害、父親含む5人に死刑判決 タンザニア",
@@ -12,18 +60,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665195",
    "place": "タンザニア"
-  },
-  {
-   "id": "rss-3585737443",
-   "title": "中国の当局者や警備員、英国内の外交施設でスタンガン所持か 英国では違法",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.83,
-   "lon": 117.146,
-   "cat": "other",
-   "at": "2026-12-01T23:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665182",
-   "place": "中国"
   },
   {
    "id": "rss-3470995129",
@@ -194,18 +230,6 @@
    "place": "東京"
   },
   {
-   "id": "rss-1434823987",
-   "title": "中国政府 日本人のビザ免除措置を2028年末まで延長を発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.183,
-   "lon": 115.939,
-   "cat": "other",
-   "at": "2026-12-01T11:21:25.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84671",
-   "place": "中国"
-  },
-  {
    "id": "rss-3822889775",
    "title": "ムエタイ姿のピカチュウも！ バンコクに国外最大のポケモン公式店オープン",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -216,18 +240,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665168",
    "place": "バンコク"
-  },
-  {
-   "id": "rss-3884797646",
-   "title": "中国 高性能な歩行型ロボットの輸出規制 軍事転用懸念",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.508,
-   "lon": 116.715,
-   "cat": "conflict",
-   "at": "2026-12-01T10:44:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84643",
-   "place": "中国"
   },
   {
    "id": "rss-4052868026",
@@ -624,18 +636,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3664882",
    "place": "カタール"
-  },
-  {
-   "id": "rss-926683749",
-   "title": "米国が戦闘再開すれば「経済危機」起こす、イラン安全保障トップが警告 CNN EXCLUSIVE",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 36.133,
-   "lon": 51.219,
-   "cat": "conflict",
-   "at": "2026-11-30T07:12:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255599.html?ref=rss",
-   "place": "イラン"
   },
   {
    "id": "rss-3044955020",
