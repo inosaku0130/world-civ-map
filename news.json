@@ -1,16 +1,124 @@
 {
- "updatedAt": "2026-12-03T04:42:55.361Z",
+ "updatedAt": "2026-12-03T07:08:50.154Z",
  "items": [
   {
-   "id": "rss-561804651",
-   "title": "エヌビディアCEO、中国のスパイと疑われる不倫相手の雇用を検討",
+   "id": "rss-723122509",
+   "title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.23,
-   "lon": 116.078,
-   "cat": "other",
-   "at": "2026-12-03T03:40:00.000Z",
+   "lat": 50.289,
+   "lon": 31.067,
+   "cat": "conflict",
+   "at": "2026-12-03T07:04:01.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crn4k2982nypo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1523767592",
+   "title": "【三里河中国経済観察】深セン企業、アジア太平洋地域の産業協力を深化",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.73,
+   "lon": 116.934,
+   "cat": "economy",
+   "at": "2026-12-03T07:00:00.000Z",
    "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665429",
+   "url": "https://www.afpbb.com/articles/-/3665129",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2446113772",
+   "title": "中国、絶対零度に迫る世界最低温度を達成",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.15,
+   "lon": 115.971,
+   "cat": "other",
+   "at": "2026-12-03T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665217",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3012911143",
+   "title": "ロシア、ウクライナの無人機918機を撃墜と発表 2夜連続の大規模攻撃",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.525,
+   "lon": 38.068,
+   "cat": "conflict",
+   "at": "2026-12-03T06:47:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665483",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-831085198",
+   "title": "キーウのウクライナ国立歌劇場に被害、奏者1人死亡 活動停止へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.505,
+   "lon": 29.832,
+   "cat": "conflict",
+   "at": "2026-12-03T06:13:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665475",
+   "place": "キーウ"
+  },
+  {
+   "id": "rss-4194732004",
+   "title": "ウクライナ首都にロシアの攻撃、ドイツ大使館と歌劇場に被害 国内各地で20人超える死者",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.271,
+   "lon": 31.12,
+   "cat": "conflict",
+   "at": "2026-12-03T06:05:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255781.html?ref=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2978370167",
+   "title": "ネパール土石流、死者は5366人に 不明3915人を死亡認定",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 27.783,
+   "lon": 83.909,
+   "cat": "conflict",
+   "at": "2026-12-03T05:59:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665461",
+   "place": "ネパール"
+  },
+  {
+   "id": "rss-4007657039",
+   "title": "ロシアがウクライナ各地を攻撃、25人死亡と ドイツ大使館も損傷",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.378,
+   "lon": 37.873,
+   "cat": "conflict",
+   "at": "2026-12-03T05:40:16.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm98xjydrx1go?at_medium=RSS&at_campaign=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-44847777",
+   "title": "エヌビディアのフアンCEOは「わざと見ていない」印象だと共和党議員、ホワイトハウスとの密接な関係も明らかに",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.58,
+   "lon": -76.706,
+   "cat": "other",
+   "at": "2026-12-03T05:15:12.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cq39gpgw2kdpo?at_medium=RSS&at_campaign=rss",
+   "place": "ワシントン"
+  },
+  {
+   "id": "rss-2962578286",
+   "title": "中国で97歳の母を繰り返し施設に入所させた一人娘に裁判所が人身安全保護命令",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.372,
+   "lon": 116.534,
+   "cat": "other",
+   "at": "2026-12-03T05:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665484",
    "place": "中国"
   },
   {
@@ -38,18 +146,6 @@
    "place": "パラグアイ"
   },
   {
-   "id": "rss-2927890215",
-   "title": "ルビオ氏、ウクライナ戦争の波及リスク増大に警鐘",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.829,
-   "lon": 30.187,
-   "cat": "conflict",
-   "at": "2026-12-03T02:53:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665414",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-3692431137",
    "title": "北朝鮮キム総書記 中国への国賓訪問を終え帰国の途へ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -74,18 +170,6 @@
    "place": "アメリカ"
   },
   {
-   "id": "rss-2058047055",
-   "title": "中国が新型宇宙兵器の実験を実施、米国防総省が明らかに 「宇宙空間を戦闘領域と認識」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.63,
-   "lon": 116.802,
-   "cat": "conflict",
-   "at": "2026-12-03T01:47:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255755.html?ref=rss",
-   "place": "中国"
-  },
-  {
    "id": "rss-161565183",
    "title": "ノーベル平和賞選考委員長の再任見送り、ノルウェー与党",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -96,18 +180,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665379",
    "place": "ノルウェー"
-  },
-  {
-   "id": "rss-738996436",
-   "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で送検",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.715,
-   "lon": 116.992,
-   "cat": "other",
-   "at": "2026-12-03T00:57:11.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss",
-   "place": "中国"
   },
   {
    "id": "rss-4018176777",
@@ -134,18 +206,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-438239092",
-   "title": "NATO外相会合“ロシアの脅威高まる”抑止力の強化など確認",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.168,
-   "lon": 37.67,
-   "cat": "diplomacy",
-   "at": "2026-12-02T23:31:50.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85420",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-346266087",
    "title": "イスラエル連立協議が難航、元首相がアラブ系政党の閣外協力を拒否",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -156,30 +216,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665362",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-2242284129",
-   "title": "ロシアのウクライナ攻撃で24人死亡 ドイツ大使館も被害",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.797,
-   "lon": 36.831,
-   "cat": "conflict",
-   "at": "2026-12-02T23:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665359",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-1360195001",
-   "title": "ウクライナ首都へのロシア軍攻撃相次ぐ 国立歌劇場の周辺にも",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.185,
-   "lon": 31.005,
-   "cat": "conflict",
-   "at": "2026-12-02T21:35:59.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386",
-   "place": "ウクライナ"
   },
   {
    "id": "rss-1639539277",
@@ -216,6 +252,18 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665345",
    "place": "イスラエル"
+  },
+  {
+   "id": "rss-1457931112",
+   "title": "北朝鮮キム総書記と中国習主席が再び意見交わす",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.868,
+   "lon": 126.385,
+   "cat": "other",
+   "at": "2026-12-02T10:30:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
+   "place": "北朝鮮"
   },
   {
    "id": "rss-211750945",
@@ -398,18 +446,6 @@
    "place": "台湾"
   },
   {
-   "id": "rss-2258395227",
-   "title": "中朝首脳会談を北朝鮮も報道 「 協力分野の拡大で合意 」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.698,
-   "lon": 126.083,
-   "cat": "diplomacy",
-   "at": "2026-12-02T02:15:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261202/k00/00m/030/034000c",
-   "place": "北朝鮮"
-  },
-  {
    "id": "rss-493633702",
    "title": "逃走の金属盗から身を守れ ！ 住民参加の映像交え訓練 大阪",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -588,102 +624,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665167",
    "place": "ギリシャ"
-  },
-  {
-   "id": "rss-2041620643",
-   "title": "金総書記、北京に到着 初の国賓訪問で習主席と会談へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.268,
-   "lon": 116.13,
-   "cat": "diplomacy",
-   "at": "2026-12-01T07:02:27.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c3j4r1rd7xzro?at_medium=RSS&at_campaign=rss",
-   "place": "北京"
-  },
-  {
-   "id": "rss-1490212354",
-   "title": "イラン人女性ブロガーに死刑判決 ミサイル着弾現場の写真を共有",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.553,
-   "lon": 52.046,
-   "cat": "conflict",
-   "at": "2026-12-01T07:01:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665127",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-3855312180",
-   "title": "金正恩氏、北京に到着 習近平氏と会談へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.959,
-   "lon": 115.717,
-   "cat": "diplomacy",
-   "at": "2026-12-01T06:41:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665114",
-   "place": "北京"
-  },
-  {
-   "id": "rss-3329695969",
-   "title": "北朝鮮のキム・ジョンウン総書記 中国・北京に到着 新華社通信",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.14,
-   "lon": 115.958,
-   "cat": "other",
-   "at": "2026-12-01T06:19:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-   "place": "北京"
-  },
-  {
-   "id": "rss-2950499648",
-   "title": "移送中に逃走した妊婦の受刑者、4日後に再び身柄拘束 米ニューメキシコ州",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 19.714,
-   "lon": -99.589,
-   "cat": "other",
-   "at": "2026-12-01T06:15:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255654.html?ref=rss",
-   "place": "メキシコ"
-  },
-  {
-   "id": "rss-1972508279",
-   "title": "フィリピンのドゥテルテ前大統領、ICCで初公判 人道に対する罪で無罪主張",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 14.102,
-   "lon": 121.154,
-   "cat": "politics",
-   "at": "2026-12-01T05:03:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255643.html?ref=rss",
-   "place": "フィリピン"
-  },
-  {
-   "id": "rss-3956272084",
-   "title": "中国の「嫦娥6号」が月の裏側から持ち帰ったサンプル 12月から上海で無料公開",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.502,
-   "lon": 121.072,
-   "cat": "other",
-   "at": "2026-12-01T05:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665132",
-   "place": "上海"
-  },
-  {
-   "id": "rss-3145142160",
-   "title": "日産 メキシコの合弁工場をベトナムEVメーカーに売却へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 19.228,
-   "lon": -98.56,
-   "cat": "other",
-   "at": "2026-12-01T04:58:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84308",
-   "place": "メキシコ"
   }
  ]
 }
