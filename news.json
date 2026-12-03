@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-03T12:44:29.397Z",
+ "updatedAt": "2026-12-03T15:07:41.370Z",
  "items": [
+  {
+   "id": "rss-2669837621",
+   "title": "中国軍が東シナ海パトロール 詳細は明らかにせず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.853,
+   "lon": 117.176,
+   "cat": "other",
+   "at": "2026-12-03T13:17:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85979",
+   "place": "中国"
+  },
   {
    "id": "rss-2770503335",
    "title": "イスラエル軍 ヨルダン川西岸で「違法な入植拠点を摘発」",
@@ -168,18 +180,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35255781.html?ref=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-454629989",
-   "title": "中国のAIコア産業規模 29兆円弱相当に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.431,
-   "lon": 116.613,
-   "cat": "other",
-   "at": "2026-12-03T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665508",
-   "place": "中国"
   },
   {
    "id": "rss-2978370167",
@@ -612,18 +612,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84749",
    "place": "パレスチナ"
-  },
-  {
-   "id": "rss-12901873",
-   "title": "各国が中央アジアと関係強化の中 カザフスタンー成田便就航",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.213,
-   "lon": 70.649,
-   "cat": "other",
-   "at": "2026-12-01T14:08:49.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84714",
-   "place": "カザフスタン"
   }
  ]
 }
