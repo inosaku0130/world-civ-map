@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-03T07:08:50.154Z",
+ "updatedAt": "2026-12-03T10:08:11.625Z",
  "items": [
+  {
+   "id": "rss-1767723052",
+   "title": "ヘンリー王子とメーガン妃、警察による警護強化を認められず 米国移住時にレベル引き下げ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.395,
+   "lon": -76.875,
+   "cat": "other",
+   "at": "2026-12-03T09:19:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255796.html?ref=rss",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-2518571316",
+   "title": "観測史上最強のエルニーニョ、12月～来年1月にピークへ 国連予測",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.445,
+   "lon": -73.615,
+   "cat": "diplomacy",
+   "at": "2026-12-03T09:12:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665529",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-2995959973",
+   "title": "イスラエル野党議員「アラブ系政党頼らず」連立協議に影響も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.585,
+   "lon": 35.505,
+   "cat": "diplomacy",
+   "at": "2026-12-03T08:53:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85809",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-420927656",
+   "title": "韓国前大統領の妻・金建希被告、拘禁5年確定",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.673,
+   "lon": 126.356,
+   "cat": "politics",
+   "at": "2026-12-03T07:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665514",
+   "place": "韓国"
+  },
   {
    "id": "rss-723122509",
    "title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
@@ -74,6 +122,18 @@
    "place": "ウクライナ"
   },
   {
+   "id": "rss-454629989",
+   "title": "中国のAIコア産業規模 29兆円弱相当に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.431,
+   "lon": 116.613,
+   "cat": "other",
+   "at": "2026-12-03T06:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665508",
+   "place": "中国"
+  },
+  {
    "id": "rss-2978370167",
    "title": "ネパール土石流、死者は5366人に 不明3915人を死亡認定",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -108,18 +168,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cq39gpgw2kdpo?at_medium=RSS&at_campaign=rss",
    "place": "ワシントン"
-  },
-  {
-   "id": "rss-2962578286",
-   "title": "中国で97歳の母を繰り返し施設に入所させた一人娘に裁判所が人身安全保護命令",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.372,
-   "lon": 116.534,
-   "cat": "other",
-   "at": "2026-12-03T05:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665484",
-   "place": "中国"
   },
   {
    "id": "rss-1912630889",
@@ -278,18 +326,6 @@
    "place": "フィジー"
   },
   {
-   "id": "rss-2642154204",
-   "title": "「すすとがれきだらけ」 イスラエル人入植者が放火した疑いの教会内部、BBC記者が報告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.032,
-   "lon": 34.768,
-   "cat": "other",
-   "at": "2026-12-02T06:49:16.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/watch/cmjeqzkyk3qlo?at_medium=RSS&at_campaign=rss",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-2124149248",
    "title": "AIが塗り替える貿易都市の勢力図、西安が急浮上=中国",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -372,18 +408,6 @@
    "source": "asahi.com",
    "url": "https://www.asahi.com/articles/ASVD17KCRVD1UHBI003M.html",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-2582951807",
-   "title": "全日空 、 米国路線の利便性向上 ＮＹの新ターミナル活用で ： 時事ドットコム",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.415,
-   "lon": -76.925,
-   "cat": "other",
-   "at": "2026-12-02T04:30:00.000Z",
-   "source": "jiji.com",
-   "url": "https://www.jiji.com/jc/article?k=2026120200391&g=eco",
-   "place": "アメリカ"
   },
   {
    "id": "rss-4158620179",
