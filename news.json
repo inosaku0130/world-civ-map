@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-03T10:08:11.625Z",
+ "updatedAt": "2026-12-03T12:44:29.397Z",
  "items": [
+  {
+   "id": "rss-2770503335",
+   "title": "イスラエル軍 ヨルダン川西岸で「違法な入植拠点を摘発」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 32.147,
+   "lon": 34.768,
+   "cat": "other",
+   "at": "2026-12-03T12:24:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85973",
+   "place": "ヨルダン川西岸"
+  },
+  {
+   "id": "rss-203777891",
+   "title": "プーチン大統領 EU加盟を目指すアルメニア首相をけん制",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.746,
+   "lon": 5.049,
+   "cat": "politics",
+   "at": "2026-12-03T11:35:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85960",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-2400142245",
+   "title": "ロシア、ポーランドにミサイル迎撃を行わないよう警告「対抗措置取る」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.905,
+   "lon": 37.052,
+   "cat": "conflict",
+   "at": "2026-12-03T11:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665544",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-303778513",
+   "title": "野生のゾウに襲われフランス人女性死亡 インド北東部",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.716,
+   "lon": 2.996,
+   "cat": "conflict",
+   "at": "2026-12-03T10:07:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665539",
+   "place": "フランス"
+  },
   {
    "id": "rss-1767723052",
    "title": "ヘンリー王子とメーガン妃、警察による警護強化を認められず 米国移住時にレベル引き下げ",
@@ -240,18 +288,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35255750.html?ref=rss",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-2300996086",
-   "title": "ロシア“北朝鮮が軍事支援一時停止”情報「でっちあげ」と否定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.573,
-   "lon": 38.132,
-   "cat": "conflict",
-   "at": "2026-12-02T23:45:12.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85417",
-   "place": "ロシア"
   },
   {
    "id": "rss-346266087",
@@ -588,66 +624,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84714",
    "place": "カザフスタン"
-  },
-  {
-   "id": "rss-417174981",
-   "title": "「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.187,
-   "lon": 127.308,
-   "cat": "other",
-   "at": "2026-12-01T11:57:39.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84123",
-   "place": "韓国"
-  },
-  {
-   "id": "rss-2284628059",
-   "title": "AI活用やサイバー攻撃対策強化の補正案など審議 東京都議会開会 、 拉致問題条例案提出へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.823,
-   "lon": 139.112,
-   "cat": "conflict",
-   "at": "2026-12-01T11:30:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261201-EW7OWLCJ2JJB5AIBEITJ5MGEBM/",
-   "place": "東京"
-  },
-  {
-   "id": "rss-1148201752",
-   "title": "京都市 、 東京で企業誘致セミナー 市長 「 ビジネス都市として発展 」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.759,
-   "lon": 139.027,
-   "cat": "economy",
-   "at": "2026-12-01T11:30:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQOUF012FJ0R01C26A2000000/",
-   "place": "東京"
-  },
-  {
-   "id": "rss-3822889775",
-   "title": "ムエタイ姿のピカチュウも！ バンコクに国外最大のポケモン公式店オープン",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 13.244,
-   "lon": 100.574,
-   "cat": "other",
-   "at": "2026-12-01T11:06:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665168",
-   "place": "バンコク"
-  },
-  {
-   "id": "rss-3906777870",
-   "title": "ギリシャ外務・司法省へのサイバー攻撃、中国系集団が関与か 当局高官",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.477,
-   "lon": 23.821,
-   "cat": "conflict",
-   "at": "2026-12-01T10:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665167",
-   "place": "ギリシャ"
   }
  ]
 }
