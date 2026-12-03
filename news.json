@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-02T23:56:26.526Z",
+ "updatedAt": "2026-12-03T02:20:02.382Z",
  "items": [
+  {
+   "id": "rss-404683854",
+   "title": "エプスタイン文書 アメリカ連邦議会が追加公開を促す法案可決",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.28,
+   "lon": -77.371,
+   "cat": "politics",
+   "at": "2026-12-03T01:51:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85426",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-2058047055",
+   "title": "中国が新型宇宙兵器の実験を実施、米国防総省が明らかに 「宇宙空間を戦闘領域と認識」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.63,
+   "lon": 116.802,
+   "cat": "conflict",
+   "at": "2026-12-03T01:47:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255755.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-161565183",
+   "title": "ノーベル平和賞選考委員長の再任見送り、ノルウェー与党",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 59.899,
+   "lon": 11.497,
+   "cat": "politics",
+   "at": "2026-12-03T01:08:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665379",
+   "place": "ノルウェー"
+  },
+  {
+   "id": "rss-4018176777",
+   "title": "新型コロナの新たな変異株に警戒、米国で症例数増加 一挙に変異する「跳躍型」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.704,
+   "lon": -76.539,
+   "cat": "economy",
+   "at": "2026-12-03T00:52:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35255750.html?ref=rss",
+   "place": "アメリカ"
+  },
   {
    "id": "rss-2300996086",
    "title": "ロシア“北朝鮮が軍事支援一時停止”情報「でっちあげ」と否定",
@@ -119,18 +167,6 @@
    "at": "2026-12-02T09:52:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665339",
-   "place": "中国"
-  },
-  {
-   "id": "rss-738996436",
-   "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.715,
-   "lon": 116.992,
-   "cat": "other",
-   "at": "2026-12-02T09:28:23.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss",
    "place": "中国"
   },
   {
@@ -434,18 +470,6 @@
    "place": "ニューヨーク"
   },
   {
-   "id": "rss-3487625653",
-   "title": "アメリカ 民主党上院トップはシューマー氏が続投 攻防本格化へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.03,
-   "lon": -77.706,
-   "cat": "other",
-   "at": "2026-12-01T21:58:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84760",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-3672326557",
    "title": "エストニアがロシア国境の検問所閉鎖「破壊工作の対抗措置」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -696,30 +720,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/travel/35255641.html?ref=rss",
    "place": "パリ"
-  },
-  {
-   "id": "rss-383619743",
-   "title": "国連 事務総長選びは10回目の投票でも決まらず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.852,
-   "lon": -74.672,
-   "cat": "diplomacy",
-   "at": "2026-12-01T02:14:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84121",
-   "place": "国連本部"
-  },
-  {
-   "id": "rss-2424752170",
-   "title": "ドイツ首相、ウクライナに戦域拡大の自制要請",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.764,
-   "lon": 12.963,
-   "cat": "politics",
-   "at": "2026-12-01T00:56:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3664968",
-   "place": "ドイツ"
   }
  ]
 }
