@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-04T04:43:36.845Z",
+ "updatedAt": "2026-12-04T05:45:18.555Z",
  "items": [
+  {
+   "id": "rss-3099969204",
+   "title": "北朝鮮 キム総書記 国賓訪問終え帰国“訪問は成功裏に終了”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.703,
+   "lon": 126.166,
+   "cat": "diplomacy",
+   "at": "2026-12-04T05:29:41.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86169",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-2752202795",
+   "title": "中国当局、人間と人型ロボットの「過剰な感情的交友」を規制へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.946,
+   "lon": 115.699,
+   "cat": "other",
+   "at": "2026-12-04T04:49:01.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6eq4z188jvpo?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
   {
    "id": "rss-1147312383",
    "title": "ウクライナ外相、ポーランドによるロシアのミサイル迎撃案を「歓迎」",
@@ -96,18 +120,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665629",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-3362526674",
-   "title": "エヌビディア フアンCEO 中国へ半導体う回輸出の可能性認める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.524,
-   "lon": 116.661,
-   "cat": "economy",
-   "at": "2026-12-04T01:51:45.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
-   "place": "中国"
   },
   {
    "id": "rss-1281827525",
@@ -494,18 +506,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-1457931112",
-   "title": "北朝鮮キム総書記と中国習主席が再び意見交わす",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.868,
-   "lon": 126.385,
-   "cat": "other",
-   "at": "2026-12-02T10:30:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
-   "place": "北朝鮮"
-  },
-  {
    "id": "rss-211750945",
    "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用めぐり論争",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -552,42 +552,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665287",
    "place": "ロサンゼルス"
-  },
-  {
-   "id": "rss-4020455548",
-   "title": "カナダ 軍の機密情報も含まれるシステムにサイバー攻撃",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.832,
-   "lon": -75.646,
-   "cat": "conflict",
-   "at": "2026-12-02T05:19:59.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947",
-   "place": "カナダ"
-  },
-  {
-   "id": "rss-591538581",
-   "title": "イギリスの名優サー・マイケル・ケインが死去、93歳 100本以上の映画に出演",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.803,
-   "lon": -0.578,
-   "cat": "other",
-   "at": "2026-12-02T05:11:01.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/crp3e9lwklq5o?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-178195707",
-   "title": "米国など外部勢力は地域に真の安全をもたらすことはできない＝イラン外務省",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.251,
-   "lon": 51.566,
-   "cat": "other",
-   "at": "2026-12-02T05:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665300",
-   "place": "イラン"
   }
  ]
 }
