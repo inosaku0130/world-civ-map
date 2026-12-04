@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-04T01:19:38.096Z",
+ "updatedAt": "2026-12-04T03:13:25.678Z",
  "items": [
+  {
+   "id": "rss-1377551352",
+   "title": "ネパール、行方不明だった約4000人の死亡を追加認定 8月の土石流",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.61,
+   "lon": 83.334,
+   "cat": "conflict",
+   "at": "2026-12-04T02:42:08.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/ckvg2pvgp0qdo?at_medium=RSS&at_campaign=rss",
+   "place": "ネパール"
+  },
+  {
+   "id": "rss-1732920216",
+   "title": "福岡県議会 ・ 蔵内前議長らの海外視察で公文書偽造疑い 、 県警に職員が証言 背任容疑を視野",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.079,
+   "lon": 130.557,
+   "cat": "politics",
+   "at": "2026-12-04T02:30:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261204-JXP5UNFCOBIH7B7IEWDZBPH3PE/",
+   "place": "福岡"
+  },
+  {
+   "id": "rss-3412732233",
+   "title": "EU、ロシア人への観光ビザ発給削減で合意",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.89,
+   "lon": 3.641,
+   "cat": "diplomacy",
+   "at": "2026-12-04T02:08:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665629",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-3362526674",
+   "title": "エヌビディア フアンCEO 中国へ半導体う回輸出の可能性認める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.524,
+   "lon": 116.661,
+   "cat": "economy",
+   "at": "2026-12-04T01:51:45.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1281827525",
+   "title": "米、ロシア国営テレビ記者を拘束 強制送還手続きへ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.089,
+   "lon": 37.22,
+   "cat": "other",
+   "at": "2026-12-04T01:31:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665610",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3495908983",
+   "title": "アメリカの情報機関が暗号の安全性に懸念 ビットコイン急落",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.408,
+   "lon": -77.202,
+   "cat": "other",
+   "at": "2026-12-04T01:21:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86065",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-1147459478",
+   "title": "フランス、「人間動物園」の見せ物にしていた南米先住民6人の遺体返還",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.388,
+   "lon": 2.483,
+   "cat": "other",
+   "at": "2026-12-04T01:15:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665606",
+   "place": "フランス"
+  },
   {
    "id": "rss-271209013",
    "title": "ロシア、仏英大使呼び出し抗議 「ロシア人はイワン雷帝の時代からアジア人」とマクロン氏発言か 仏英は偽造と主張",
@@ -50,18 +134,6 @@
    "place": "韓国"
   },
   {
-   "id": "rss-1939278920",
-   "title": "ロシア、ウクライナ首都に3日連続で猛攻 歌劇場や商業施設が被弾 計20人死亡",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.342,
-   "lon": 37.558,
-   "cat": "conflict",
-   "at": "2026-12-03T23:22:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255815.html?ref=rss",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-1097253919",
    "title": "ドイツ ウクライナに防空システム用誘導ミサイル追加供与へ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -108,6 +180,42 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86052",
    "place": "ウクライナ"
+  },
+  {
+   "id": "rss-3328172832",
+   "title": "マンジャロ求め韓国から 「 対馬 」 殺到 、 割安の日本で入手し発送か … 郵便や宅配パンクし一時サービス停止",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.169,
+   "lon": 127.207,
+   "cat": "other",
+   "at": "2026-12-03T22:30:00.000Z",
+   "source": "yomiuri.co.jp",
+   "url": "https://www.yomiuri.co.jp/yomidr/article/20261204-GYT1T00006/",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-2873687515",
+   "title": "父親 「 暴力 、 しつけの範囲超えた 」 と供述 大阪 ・ 枚方3歳暴行死",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 34.797,
+   "lon": 134.881,
+   "cat": "other",
+   "at": "2026-12-03T22:30:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261203/k00/00m/040/311000c",
+   "place": "大阪"
+  },
+  {
+   "id": "rss-410228789",
+   "title": "「 苦しみを力に 」 ウィシュマさんの妹が受賞 東京弁護士会人権賞",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.582,
+   "lon": 140.467,
+   "cat": "other",
+   "at": "2026-12-03T22:30:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261203/k00/00m/310/043000c",
+   "place": "東京"
   },
   {
    "id": "rss-1399103966",
@@ -218,18 +326,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-420927656",
-   "title": "韓国前大統領の妻・金建希被告、拘禁5年確定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.673,
-   "lon": 126.356,
-   "cat": "politics",
-   "at": "2026-12-03T07:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665514",
-   "place": "韓国"
-  },
-  {
    "id": "rss-1523767592",
    "title": "【三里河中国経済観察】深セン企業、アジア太平洋地域の産業協力を深化",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -239,18 +335,6 @@
    "at": "2026-12-03T07:00:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665129",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2446113772",
-   "title": "中国、絶対零度に迫る世界最低温度を達成",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.15,
-   "lon": 115.971,
-   "cat": "other",
-   "at": "2026-12-03T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665217",
    "place": "中国"
   },
   {
@@ -336,18 +420,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665379",
    "place": "ノルウェー"
-  },
-  {
-   "id": "rss-4018176777",
-   "title": "新型コロナの新たな変異株に警戒、米国で症例数増加 一挙に変異する「跳躍型」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.704,
-   "lon": -76.539,
-   "cat": "economy",
-   "at": "2026-12-03T00:52:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255750.html?ref=rss",
-   "place": "アメリカ"
   },
   {
    "id": "rss-346266087",
@@ -528,54 +600,6 @@
    "source": "nikkei.com",
    "url": "https://www.nikkei.com/article/DGXZQOUA020PT0S6A201C2000000/",
    "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-1438832526",
-   "title": "英国の伝説的な俳優、マイケル・ケインさんが93歳で死去 「ミニミニ大作戦」や「ダークナイト」3部作",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.398,
-   "lon": 0.56,
-   "cat": "other",
-   "at": "2026-12-02T02:33:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/showbiz/35255701.html?ref=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-2695858865",
-   "title": "台湾危機 、 地方や産業 「 強靱性の確保を 」 兼原信克 ・ 元官房副長官補",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 25.406,
-   "lon": 121.299,
-   "cat": "other",
-   "at": "2026-12-02T02:30:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQOFH01AHM0R01C26A2000000/",
-   "place": "台湾"
-  },
-  {
-   "id": "rss-493633702",
-   "title": "逃走の金属盗から身を守れ ！ 住民参加の映像交え訓練 大阪",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.654,
-   "lon": 136.214,
-   "cat": "other",
-   "at": "2026-12-02T02:15:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261201/k00/00m/310/307000c",
-   "place": "大阪"
-  },
-  {
-   "id": "rss-2614184152",
-   "title": "殺人犯が脱獄、3週間で女性5人を殺害し遺体に性的暴行 女児1人も殺害か エチオピア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 8.906,
-   "lon": 39.414,
-   "cat": "conflict",
-   "at": "2026-12-02T02:02:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665231",
-   "place": "エチオピア"
   }
  ]
 }
