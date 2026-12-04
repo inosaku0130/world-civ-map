@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-04T05:45:18.555Z",
+ "updatedAt": "2026-12-04T06:45:39.952Z",
  "items": [
+  {
+   "id": "rss-1005572473",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月4日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.24,
+   "lon": 37.689,
+   "cat": "conflict",
+   "at": "2026-12-04T06:20:15.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73965",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-4078018216",
+   "title": "亡命のベネズエラ野党大統領候補が帰国 政権側の対応焦点",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 10.768,
+   "lon": -67.278,
+   "cat": "politics",
+   "at": "2026-12-04T06:12:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86262",
+   "place": "ベネズエラ"
+  },
+  {
+   "id": "rss-1330733359",
+   "title": "「スシジャロ」現象、安い痩せ薬求めて韓国人が対馬に殺到 大混乱に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.018,
+   "lon": 127.006,
+   "cat": "other",
+   "at": "2026-12-04T05:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665689",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-3362526674",
+   "title": "エヌビディア フアンCEO 中国へう回輸出 可能性認める【解説】",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.524,
+   "lon": 116.661,
+   "cat": "economy",
+   "at": "2026-12-04T05:35:53.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
+   "place": "中国"
+  },
   {
    "id": "rss-3099969204",
    "title": "北朝鮮 キム総書記 国賓訪問終え帰国“訪問は成功裏に終了”",
@@ -71,18 +119,6 @@
    "at": "2026-12-04T03:31:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665660",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2537663499",
-   "title": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言 米上院公聴会",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.033,
-   "lon": 115.739,
-   "cat": "other",
-   "at": "2026-12-04T03:28:15.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cq3dgmnxgx0jo?at_medium=RSS&at_campaign=rss",
    "place": "中国"
   },
   {
@@ -182,18 +218,6 @@
    "place": "パレスチナ"
   },
   {
-   "id": "rss-221023251",
-   "title": "ロシア、ウクライナに3日連続攻撃 10人死亡",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.663,
-   "lon": 38.252,
-   "cat": "conflict",
-   "at": "2026-12-03T23:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665586",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-1013365824",
    "title": "韓国「非常戒厳」2年 大統領は阻止の市民称賛",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -288,18 +312,6 @@
    "source": "mainichi.jp",
    "url": "https://mainichi.jp/articles/20261203/k00/00m/310/043000c",
    "place": "東京"
-  },
-  {
-   "id": "rss-3228158627",
-   "title": "韓国高官「中朝首脳会談 日本と協議し対応策講じるべき課題」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.557,
-   "lon": 127.724,
-   "cat": "diplomacy",
-   "at": "2026-12-03T16:20:34.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86025",
-   "place": "韓国"
   },
   {
    "id": "rss-2770503335",
@@ -516,42 +528,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665302",
    "place": "フィジー"
-  },
-  {
-   "id": "rss-2124149248",
-   "title": "AIが塗り替える貿易都市の勢力図、西安が急浮上=中国",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.071,
-   "lon": 109.42,
-   "cat": "economy",
-   "at": "2026-12-02T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665316",
-   "place": "西安"
-  },
-  {
-   "id": "rss-2068986529",
-   "title": "ヨルダン川西岸の2教会に放火、イスラエル過激派か 米大使は「忌まわしい行為」と非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.626,
-   "lon": 35.597,
-   "cat": "diplomacy",
-   "at": "2026-12-02T05:54:41.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c6y0xpqnd27lo?at_medium=RSS&at_campaign=rss",
-   "place": "ヨルダン川西岸"
-  },
-  {
-   "id": "rss-2715688509",
-   "title": "米ロサンゼルス周辺で記録的豪雨、冠水や土砂災害 1人行方不明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.966,
-   "lon": -117.59,
-   "cat": "disaster",
-   "at": "2026-12-02T05:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665287",
-   "place": "ロサンゼルス"
   }
  ]
 }
