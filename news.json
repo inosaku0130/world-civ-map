@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-04T03:13:25.678Z",
+ "updatedAt": "2026-12-04T04:43:36.845Z",
  "items": [
+  {
+   "id": "rss-1147312383",
+   "title": "ウクライナ外相、ポーランドによるロシアのミサイル迎撃案を「歓迎」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.488,
+   "lon": 29.81,
+   "cat": "conflict",
+   "at": "2026-12-04T04:24:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665674",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1540404786",
+   "title": "史上最強のエルニーニョ、12月～来年1月にピーク 世界の気温を過去最高に押し上げると国連予測",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 41.302,
+   "lon": -74.072,
+   "cat": "diplomacy",
+   "at": "2026-12-04T04:15:21.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c9e85rrzvjk2o?at_medium=RSS&at_campaign=rss",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-3680482589",
+   "title": "AI生成のワニ画像で騒動、ミャンマー人男に拘禁5週間 シンガポール",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 1.06,
+   "lon": 104.271,
+   "cat": "other",
+   "at": "2026-12-04T03:37:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665661",
+   "place": "シンガポール"
+  },
+  {
+   "id": "rss-3663704970",
+   "title": "金正恩氏が中国訪問終え帰国、実利重視の指導者像アピールか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.516,
+   "lon": 116.726,
+   "cat": "diplomacy",
+   "at": "2026-12-04T03:31:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665660",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2537663499",
+   "title": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言 米上院公聴会",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.033,
+   "lon": 115.739,
+   "cat": "other",
+   "at": "2026-12-04T03:28:15.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cq3dgmnxgx0jo?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
   {
    "id": "rss-1377551352",
    "title": "ネパール、行方不明だった約4000人の死亡を追加認定 8月の土石流",
@@ -218,18 +278,6 @@
    "place": "東京"
   },
   {
-   "id": "rss-1399103966",
-   "title": "仏極右政党ルペン氏“ウクライナに追加の財政支援行わない”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.944,
-   "lon": 30.133,
-   "cat": "other",
-   "at": "2026-12-03T21:45:17.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86044",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-3228158627",
    "title": "韓国高官「中朝首脳会談 日本と協議し対応策講じるべき課題」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -240,18 +288,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86025",
    "place": "韓国"
-  },
-  {
-   "id": "rss-2669837621",
-   "title": "中国軍が東シナ海パトロール 詳細は明らかにせず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.853,
-   "lon": 117.176,
-   "cat": "other",
-   "at": "2026-12-03T13:17:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85979",
-   "place": "中国"
   },
   {
    "id": "rss-2770503335",
@@ -324,18 +360,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85809",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-1523767592",
-   "title": "【三里河中国経済観察】深セン企業、アジア太平洋地域の産業協力を深化",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.73,
-   "lon": 116.934,
-   "cat": "economy",
-   "at": "2026-12-03T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665129",
-   "place": "中国"
   },
   {
    "id": "rss-831085198",
@@ -564,42 +588,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665300",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3533457907",
-   "title": "日本製品のEU優遇案 、 フランス 「 賛成しない 」 高市首相が直談判も ： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.293,
-   "lon": 4.179,
-   "cat": "politics",
-   "at": "2026-12-02T04:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVD17KCRVD1UHBI003M.html",
-   "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-4158620179",
-   "title": "巨人 アカデミーコーチ東野峻らアフリカ ・ タンザニアに派遣 「 野球の楽しみを広げられるように尽力 」（ スポニチ ）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -6.322,
-   "lon": 35.466,
-   "cat": "other",
-   "at": "2026-12-02T04:00:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261202/spp/sp0/001/201000c",
-   "place": "タンザニア"
-  },
-  {
-   "id": "rss-1164762713",
-   "title": "原油の脱ホルムズ2新法が成立 2027年に代替調達への交付金制度",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 26.731,
-   "lon": 55.803,
-   "cat": "economy",
-   "at": "2026-12-02T03:30:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQOUA020PT0S6A201C2000000/",
-   "place": "ホルムズ海峡"
   }
  ]
 }
