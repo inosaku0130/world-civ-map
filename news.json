@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-04T09:41:14.548Z",
+ "updatedAt": "2026-12-04T10:40:47.513Z",
  "items": [
+  {
+   "id": "rss-1632405887",
+   "title": "ゼレンスキー大統領“ロシアの軍産複合体施設を長距離攻撃”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.22,
+   "lon": 37.394,
+   "cat": "conflict",
+   "at": "2026-12-04T10:25:44.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86564",
+   "place": "ロシア"
+  },
   {
    "id": "rss-1941897715",
    "title": "シリア軍幹部4人がサウジアラビアで死亡 フーシ派の攻撃か",
@@ -120,18 +132,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665698",
    "place": "フランス"
-  },
-  {
-   "id": "rss-1005572473",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月4日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.24,
-   "lon": 37.689,
-   "cat": "conflict",
-   "at": "2026-12-04T06:20:15.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73965",
-   "place": "ロシア"
   },
   {
    "id": "rss-3107398233",
@@ -588,18 +588,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261202de85304",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-2108210272",
-   "title": "イスラエル、西岸の入植者拠点6か所撤去 教会襲撃相次ぎ異例の対応",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.607,
-   "lon": 34.011,
-   "cat": "other",
-   "at": "2026-12-02T10:36:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665345",
-   "place": "イスラエル"
   }
  ]
 }
