@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-03T23:06:26.055Z",
+ "updatedAt": "2026-12-04T01:19:38.096Z",
  "items": [
+  {
+   "id": "rss-271209013",
+   "title": "ロシア、仏英大使呼び出し抗議 「ロシア人はイワン雷帝の時代からアジア人」とマクロン氏発言か 仏英は偽造と主張",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.16,
+   "lon": 37.582,
+   "cat": "diplomacy",
+   "at": "2026-12-04T00:28:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665593",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-204245632",
+   "title": "ルペン氏、大統領になったらパレスチナの国家承認を撤回と表明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.827,
+   "lon": 34.444,
+   "cat": "politics",
+   "at": "2026-12-03T23:52:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665587",
+   "place": "パレスチナ"
+  },
+  {
+   "id": "rss-221023251",
+   "title": "ロシア、ウクライナに3日連続攻撃 10人死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.663,
+   "lon": 38.252,
+   "cat": "conflict",
+   "at": "2026-12-03T23:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665586",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1013365824",
+   "title": "韓国「非常戒厳」2年 大統領は阻止の市民称賛",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.865,
+   "lon": 126.612,
+   "cat": "politics",
+   "at": "2026-12-03T23:28:05.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86051",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-1939278920",
+   "title": "ロシア、ウクライナ首都に3日連続で猛攻 歌劇場や商業施設が被弾 計20人死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.342,
+   "lon": 37.558,
+   "cat": "conflict",
+   "at": "2026-12-03T23:22:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255815.html?ref=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1097253919",
+   "title": "ドイツ ウクライナに防空システム用誘導ミサイル追加供与へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 53.085,
+   "lon": 13.315,
+   "cat": "conflict",
+   "at": "2026-12-03T23:21:27.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86054",
+   "place": "ドイツ"
+  },
+  {
+   "id": "rss-1046921062",
+   "title": "オランダ外相「ICC締約国が米と対話へ」NHK単独取材に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.912,
+   "lon": 4.785,
+   "cat": "diplomacy",
+   "at": "2026-12-03T23:12:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86053",
+   "place": "オランダ"
+  },
   {
    "id": "rss-1080476300",
    "title": "ウクライナ歌劇場攻撃「狙いはドイツ大使館」軍事専門家が分析",
@@ -24,18 +108,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86052",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-1365548728",
-   "title": "アメリカでロシア人記者が拘束される ロシアは対抗措置を示唆",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.306,
-   "lon": 37.854,
-   "cat": "other",
-   "at": "2026-12-03T21:51:45.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86046",
-   "place": "ロシア"
   },
   {
    "id": "rss-1399103966",
@@ -96,18 +168,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85960",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-2400142245",
-   "title": "ロシア、ポーランドにミサイル迎撃を行わないよう警告「対抗措置取る」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.905,
-   "lon": 37.052,
-   "cat": "conflict",
-   "at": "2026-12-03T11:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665544",
-   "place": "ロシア"
   },
   {
    "id": "rss-303778513",
@@ -192,18 +252,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665217",
    "place": "中国"
-  },
-  {
-   "id": "rss-3012911143",
-   "title": "ロシア、ウクライナの無人機918機を撃墜と発表 2夜連続の大規模攻撃",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.525,
-   "lon": 38.068,
-   "cat": "conflict",
-   "at": "2026-12-03T06:47:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665483",
-   "place": "ロシア"
   },
   {
    "id": "rss-831085198",
@@ -482,18 +530,6 @@
    "place": "ホルムズ海峡"
   },
   {
-   "id": "rss-2645208371",
-   "title": "対馬での局留めチルドゆうパック引き受け停止 来日韓国人の 「 スシジャロ 」 受け取りが影響",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.018,
-   "lon": 126.738,
-   "cat": "other",
-   "at": "2026-12-02T03:00:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261202-6I27FR7Q3BD6DF5HFUEYSJX6PI/",
-   "place": "韓国"
-  },
-  {
    "id": "rss-1438832526",
    "title": "英国の伝説的な俳優、マイケル・ケインさんが93歳で死去 「ミニミニ大作戦」や「ダークナイト」3部作",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -540,42 +576,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665231",
    "place": "エチオピア"
-  },
-  {
-   "id": "rss-4024879709",
-   "title": "AI搭載ドローン 、 夜の庁舎を警備 都が実証事業 、 自動で不審者検知 [ 東京都 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.278,
-   "lon": 140.062,
-   "cat": "conflict",
-   "at": "2026-12-02T00:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVD133TBVD1OXIE01VM.html",
-   "place": "東京"
-  },
-  {
-   "id": "rss-2719179837",
-   "title": "トランプ氏とアイゼンコット氏が電話会談 イランへの対応など協議",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.742,
-   "lon": 50.697,
-   "cat": "diplomacy",
-   "at": "2026-12-02T00:18:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255689.html?ref=rss",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-1454832735",
-   "title": "アルビノの2歳女児殺害、父親含む5人に死刑判決 タンザニア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -6.054,
-   "lon": 34.299,
-   "cat": "conflict",
-   "at": "2026-12-01T23:51:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665195",
-   "place": "タンザニア"
   }
  ]
 }
