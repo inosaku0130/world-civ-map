@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-05T02:40:02.930Z",
+ "updatedAt": "2026-12-05T03:43:23.045Z",
  "items": [
+  {
+   "id": "rss-1047048025",
+   "title": "パキスタン南西部の鉱山施設で襲撃 外国人含む複数が人質",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.286,
+   "lon": 73.364,
+   "cat": "conflict",
+   "at": "2026-12-05T03:35:58.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86734",
+   "place": "パキスタン"
+  },
+  {
+   "id": "rss-1030123311",
+   "title": "CIAやFBIへのサイバー攻撃 中国系ハッカー集団関与か 米紙報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.482,
+   "lon": 116.605,
+   "cat": "conflict",
+   "at": "2026-12-05T03:30:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86721",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1869641410",
+   "title": "英仏首脳の偽の電話記録、日本語で浮上 ロシアはなぜ大ごとにしているのか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.356,
+   "lon": 37.842,
+   "cat": "diplomacy",
+   "at": "2026-12-05T02:47:35.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1662791159",
+   "title": "ロヒンギャ集団殺害認定に抗議、ミャンマーで国粋主義者や仏僧らがデモ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.378,
+   "lon": 96.333,
+   "cat": "conflict",
+   "at": "2026-12-05T02:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665807",
+   "place": "ミャンマー"
+  },
   {
    "id": "rss-955239616",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）",
@@ -146,18 +194,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-2921564496",
-   "title": "英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.3,
-   "lon": 37.846,
-   "cat": "diplomacy",
-   "at": "2026-12-04T23:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665792",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-2898220286",
    "title": "キューバで小型機が反政府ビラを散布 政府「明らかな挑発」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -288,18 +324,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665710",
    "place": "インドネシア"
-  },
-  {
-   "id": "rss-2479669010",
-   "title": "買い物だけじゃない 中国の若者に広がるマーケット巡り",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.563,
-   "lon": 116.712,
-   "cat": "other",
-   "at": "2026-12-04T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665215",
-   "place": "中国"
   },
   {
    "id": "rss-1414768549",
@@ -624,30 +648,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cq39gpgw2kdpo?at_medium=RSS&at_campaign=rss",
    "place": "ワシントン"
-  },
-  {
-   "id": "rss-3910314583",
-   "title": "パラグアイの前ファーストレディ、資金洗浄罪などで訴追",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -23.328,
-   "lon": -57.646,
-   "cat": "other",
-   "at": "2026-12-03T03:05:51.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwkgmlgz60jdo?at_medium=RSS&at_campaign=rss",
-   "place": "パラグアイ"
-  },
-  {
-   "id": "rss-3692431137",
-   "title": "北朝鮮キム総書記 中国への国賓訪問を終え帰国の途へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.706,
-   "lon": 126.092,
-   "cat": "diplomacy",
-   "at": "2026-12-03T02:49:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85373",
-   "place": "北朝鮮"
   }
  ]
 }
