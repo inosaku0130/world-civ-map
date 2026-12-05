@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-05T07:59:09.742Z",
+ "updatedAt": "2026-12-05T08:54:07.535Z",
  "items": [
+  {
+   "id": "rss-1511645493",
+   "title": "米F16戦闘機、味方の誤射で墜落 イラン軍発表",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.568,
+   "lon": 51.988,
+   "cat": "disaster",
+   "at": "2026-12-05T07:59:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665830",
+   "place": "イラン"
+  },
   {
    "id": "rss-1062839906",
    "title": "ウクライナの公共放送にも被害 ロシアによるキーウ攻撃続く",
@@ -696,18 +708,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665529",
    "place": "国連本部"
-  },
-  {
-   "id": "rss-2995959973",
-   "title": "イスラエル野党議員「アラブ系政党頼らず」連立協議に影響も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.585,
-   "lon": 35.505,
-   "cat": "diplomacy",
-   "at": "2026-12-03T08:53:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85809",
-   "place": "イスラエル"
   }
  ]
 }
