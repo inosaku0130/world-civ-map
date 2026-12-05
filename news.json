@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T10:56:49.834Z",
+ "updatedAt": "2026-12-05T13:02:00.170Z",
  "items": [
   {
    "id": "rss-2823490936",
@@ -708,18 +708,6 @@
    "source": "mainichi.jp",
    "url": "https://mainichi.jp/articles/20261203/k00/00m/310/043000c",
    "place": "東京"
-  },
-  {
-   "id": "rss-2770503335",
-   "title": "イスラエル軍 ヨルダン川西岸で「違法な入植拠点を摘発」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 32.147,
-   "lon": 34.768,
-   "cat": "other",
-   "at": "2026-12-03T12:24:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85973",
-   "place": "ヨルダン川西岸"
   }
  ]
 }
