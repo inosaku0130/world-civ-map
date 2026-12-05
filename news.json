@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-05T06:39:50.566Z",
+ "updatedAt": "2026-12-05T07:59:09.742Z",
  "items": [
+  {
+   "id": "rss-1062839906",
+   "title": "ウクライナの公共放送にも被害 ロシアによるキーウ攻撃続く",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.542,
+   "lon": 29.805,
+   "cat": "conflict",
+   "at": "2026-12-05T07:28:58.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86793",
+   "place": "キーウ"
+  },
+  {
+   "id": "rss-2132655245",
+   "title": "クロコダイルがビーチで男性襲う、椅子を投げつけるなどして撃退試み メキシコ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 18.864,
+   "lon": -99.047,
+   "cat": "other",
+   "at": "2026-12-05T07:28:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255887.html?ref=rss",
+   "place": "メキシコ"
+  },
+  {
+   "id": "rss-955239616",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.327,
+   "lon": 37.804,
+   "cat": "conflict",
+   "at": "2026-12-05T07:22:13.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73966",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1394055065",
+   "title": "「性暴力の圧倒的多数は男性によるもの」仏パリ市、子ども指導員281人を停職処分 108人は性的虐待疑い",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.672,
+   "lon": 2.937,
+   "cat": "other",
+   "at": "2026-12-05T07:12:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665827",
+   "place": "パリ"
+  },
+  {
+   "id": "rss-3258396804",
+   "title": "中国のBLGがeスポーツ世界大会で優勝 関連消費も活況",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.568,
+   "lon": 116.795,
+   "cat": "other",
+   "at": "2026-12-05T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665716",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1360499827",
+   "title": "高速道路のトンネルで火災、26人死亡 中国福建省",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.085,
+   "lon": 115.808,
+   "cat": "conflict",
+   "at": "2026-12-05T06:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665825",
+   "place": "中国"
+  },
   {
    "id": "rss-263762239",
    "title": "中国人移民の料理人、NY地下鉄で激しい暴行受け死亡 12歳少年など3人逮捕",
@@ -26,18 +98,6 @@
    "place": "フィジー"
   },
   {
-   "id": "rss-2359035914",
-   "title": "中国のAIモデルDeepSeekが史上最高を記録 週間呼び出し量は米国の9倍",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.355,
-   "lon": 116.435,
-   "cat": "other",
-   "at": "2026-12-05T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665318",
-   "place": "中国"
-  },
-  {
    "id": "rss-1444387922",
    "title": "フランス、親パレスチナ派のスウェーデン人研究者を強制送還 ハマスによる攻撃を賛美したとされる発言めぐり",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -48,18 +108,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665822",
    "place": "フランス"
-  },
-  {
-   "id": "rss-1557617020",
-   "title": "中国の珠海航空ショー 海外メディアが「異例の開放性」に注目",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.654,
-   "lon": 116.91,
-   "cat": "other",
-   "at": "2026-12-05T05:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665143",
-   "place": "中国"
   },
   {
    "id": "rss-3093520185",
@@ -156,18 +204,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86734",
    "place": "パキスタン"
-  },
-  {
-   "id": "rss-1869641410",
-   "title": "英仏首脳の偽の電話記録、日本語で浮上 ロシアはなぜ大ごとにしているのか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.356,
-   "lon": 37.842,
-   "cat": "diplomacy",
-   "at": "2026-12-05T02:47:35.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss",
-   "place": "ロシア"
   },
   {
    "id": "rss-1662791159",
