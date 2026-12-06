@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:29:10.080Z",
+ "updatedAt": "2026-12-06T15:29:30.889Z",
  "items": [
   {
    "id": "rss-2261178426",
@@ -552,18 +552,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86667",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-2626859014",
-   "title": "インドネシアのパプア地方で62人死亡 偽情報の拡散が背景か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -5.626,
-   "lon": 106.853,
-   "cat": "conflict",
-   "at": "2026-12-04T15:01:55.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86637",
-   "place": "インドネシア"
   }
  ]
 }
