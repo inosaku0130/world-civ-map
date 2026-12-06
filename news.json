@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-06T08:26:53.376Z",
+ "updatedAt": "2026-12-06T09:22:00.687Z",
  "items": [
+  {
+   "id": "rss-2261178426",
+   "title": "アフリカにおけるロシアの軍事プレゼンス、ウクライナが突いたその弱点とは",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.784,
+   "lon": 38.414,
+   "cat": "conflict",
+   "at": "2026-12-06T09:12:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255905.html?ref=rss",
+   "place": "ロシア"
+  },
   {
    "id": "rss-983524019",
    "title": "イスラエル、ガザでハマス軍事部門トップを殺害 夜間空爆で",
@@ -386,18 +398,6 @@
    "place": "インド"
   },
   {
-   "id": "rss-3665718422",
-   "title": "英仏、両国首脳の偽の電話記録めぐるロシアの主張を一蹴 「最低を更新」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.313,
-   "lon": 37.519,
-   "cat": "diplomacy",
-   "at": "2026-12-05T05:02:03.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr1ew9lwe1ngo?at_medium=RSS&at_campaign=rss",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-3726585391",
    "title": "米大統領報道官にウォルツ国連大使、トランプ氏発表",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -588,18 +588,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86465",
    "place": "シリア"
-  },
-  {
-   "id": "rss-3838808954",
-   "title": "カンボジアの負の歴史伝える平和博物館が完成 日本が協力",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 12.462,
-   "lon": 105.268,
-   "cat": "other",
-   "at": "2026-12-04T08:41:33.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86336",
-   "place": "カンボジア"
   }
  ]
 }
