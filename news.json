@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T10:18:05.180Z",
+ "updatedAt": "2026-12-06T12:12:31.386Z",
  "items": [
   {
    "id": "rss-2261178426",
@@ -564,18 +564,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86632",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-28660769",
-   "title": "フアンCEO公聴会 疑惑追及相次ぐ“う回輸出拠点”マレーシアは",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 3.004,
-   "lon": 102.271,
-   "cat": "economy",
-   "at": "2026-12-04T11:40:43.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86423",
-   "place": "マレーシア"
   }
  ]
 }
