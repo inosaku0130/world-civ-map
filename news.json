@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-06T05:05:49.868Z",
+ "updatedAt": "2026-12-06T06:01:59.804Z",
  "items": [
+  {
+   "id": "rss-892458335",
+   "title": "中国初の完全自律航行型AI魚群探知無人艇が発表",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.471,
+   "lon": 116.323,
+   "cat": "other",
+   "at": "2026-12-06T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665731",
+   "place": "中国"
+  },
+  {
+   "id": "rss-488038132",
+   "title": "中国国務院台湾事務弁 大陸部の俳優・張凌赫氏の台湾訪問拒否は政治的な操作と批判",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.456,
+   "lon": 116.646,
+   "cat": "diplomacy",
+   "at": "2026-12-06T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665510",
+   "place": "中国"
+  },
+  {
+   "id": "rss-437852370",
+   "title": "中国大陸の時代劇「逐玉」 台湾で再び注目高まる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.111,
+   "lon": 115.92,
+   "cat": "other",
+   "at": "2026-12-06T05:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665509",
+   "place": "中国"
+  },
   {
    "id": "rss-3307979793",
    "title": "ウクライナ侵攻でのロシア軍死者、60万人超と推計 英MI6長官",
@@ -12,30 +48,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35255902.html?ref=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-1409846946",
-   "title": "中国海警船、フィリピン船に放水銃使用 比当局は危険な操船を非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.279,
-   "lon": 116.067,
-   "cat": "other",
-   "at": "2026-12-06T03:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665884",
-   "place": "中国"
-  },
-  {
-   "id": "rss-1342736470",
-   "title": "26人死亡の中国トンネル火災、高速道が一部通行再開 運転手ら5人拘束",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.231,
-   "lon": 116.003,
-   "cat": "conflict",
-   "at": "2026-12-06T02:58:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665880",
-   "place": "中国"
   },
   {
    "id": "rss-76632895",
@@ -168,18 +180,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261206de86919",
    "place": "イギリス"
-  },
-  {
-   "id": "rss-800305343",
-   "title": "中国海警局の船2隻 尖閣諸島沖で日本の領海に侵入",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.494,
-   "lon": 116.354,
-   "cat": "other",
-   "at": "2026-12-05T15:12:37.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86901",
-   "place": "中国"
   },
   {
    "id": "rss-2823490936",
@@ -600,42 +600,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86262",
    "place": "ベネズエラ"
-  },
-  {
-   "id": "rss-3275174423",
-   "title": "年間インバウンド客1000万人突破 外国人観光客は上海を「行くべき場所リスト」に追加",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.782,
-   "lon": 121.712,
-   "cat": "other",
-   "at": "2026-12-04T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665717",
-   "place": "上海"
-  },
-  {
-   "id": "rss-1330733359",
-   "title": "「スシジャロ」現象、安い痩せ薬求めて韓国人が対馬に殺到 大混乱に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.018,
-   "lon": 127.006,
-   "cat": "other",
-   "at": "2026-12-04T05:44:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665689",
-   "place": "韓国"
-  },
-  {
-   "id": "rss-3099969204",
-   "title": "北朝鮮 キム総書記 国賓訪問終え帰国“訪問は成功裏に終了”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.703,
-   "lon": 126.166,
-   "cat": "diplomacy",
-   "at": "2026-12-04T05:29:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86169",
-   "place": "北朝鮮"
   }
  ]
 }
