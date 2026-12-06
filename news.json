@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T03:59:10.360Z",
+ "updatedAt": "2026-12-06T05:05:49.868Z",
  "items": [
   {
    "id": "rss-3307979793",
@@ -636,18 +636,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86169",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-1540404786",
-   "title": "史上最強のエルニーニョ、12月～来年1月にピーク 世界の気温を過去最高に押し上げると国連予測",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 41.302,
-   "lon": -74.072,
-   "cat": "diplomacy",
-   "at": "2026-12-04T04:15:21.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c9e85rrzvjk2o?at_medium=RSS&at_campaign=rss",
-   "place": "国連本部"
   }
  ]
 }
