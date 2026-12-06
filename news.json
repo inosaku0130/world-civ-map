@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-06T01:58:26.508Z",
+ "updatedAt": "2026-12-06T02:54:11.893Z",
  "items": [
+  {
+   "id": "rss-76632895",
+   "title": "カナダ企業運営の鉱山に武装勢力が襲撃、人質の外国人労働者ら8人殺害 パキスタン",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 45.26,
+   "lon": -75.074,
+   "cat": "conflict",
+   "at": "2026-12-06T02:50:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255900.html?ref=rss",
+   "place": "カナダ"
+  },
   {
    "id": "rss-3742377272",
    "title": "ベネズエラ野党指導者マチャド氏の車列襲撃、政府支持者らが投石",
@@ -170,15 +182,15 @@
    "place": "ワシントン"
   },
   {
-   "id": "rss-3458230357",
-   "title": "F16戦闘機がホルムズ海峡付近で墜落、米中央軍発表 イランメディア「友軍による誤射」",
+   "id": "rss-3395370232",
+   "title": "「ホルムズ海峡付近でアメリカのF16戦闘機 墜落」複数メディア",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 26.148,
-   "lon": 56.702,
+   "lat": 26.123,
+   "lon": 56.592,
    "cat": "disaster",
-   "at": "2026-12-05T09:08:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255888.html?ref=rss",
+   "at": "2026-12-05T09:52:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86746",
    "place": "ホルムズ海峡"
   },
   {
@@ -648,42 +660,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665661",
    "place": "シンガポール"
-  },
-  {
-   "id": "rss-1377551352",
-   "title": "ネパール、行方不明だった約4000人の死亡を追加認定 8月の土石流",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 28.61,
-   "lon": 83.334,
-   "cat": "conflict",
-   "at": "2026-12-04T02:42:08.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/ckvg2pvgp0qdo?at_medium=RSS&at_campaign=rss",
-   "place": "ネパール"
-  },
-  {
-   "id": "rss-1732920216",
-   "title": "福岡県議会 ・ 蔵内前議長らの海外視察で公文書偽造疑い 、 県警に職員が証言 背任容疑を視野",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.079,
-   "lon": 130.557,
-   "cat": "politics",
-   "at": "2026-12-04T02:30:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261204-JXP5UNFCOBIH7B7IEWDZBPH3PE/",
-   "place": "福岡"
-  },
-  {
-   "id": "rss-3412732233",
-   "title": "EU、ロシア人への観光ビザ発給削減で合意",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.89,
-   "lon": 3.641,
-   "cat": "diplomacy",
-   "at": "2026-12-04T02:08:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665629",
-   "place": "EU（ブリュッセル）"
   }
  ]
 }
