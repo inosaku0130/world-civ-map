@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T09:22:00.687Z",
+ "updatedAt": "2026-12-06T10:18:05.180Z",
  "items": [
   {
    "id": "rss-2261178426",
@@ -576,18 +576,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86423",
    "place": "マレーシア"
-  },
-  {
-   "id": "rss-1941897715",
-   "title": "シリア軍幹部4人がサウジアラビアで死亡 フーシ派の攻撃か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.605,
-   "lon": 35.578,
-   "cat": "conflict",
-   "at": "2026-12-04T09:32:20.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86465",
-   "place": "シリア"
   }
  ]
 }
