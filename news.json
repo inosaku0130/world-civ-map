@@ -1,6 +1,126 @@
 {
- "updatedAt": "2026-12-07T07:00:11.661Z",
+ "updatedAt": "2026-12-07T08:47:37.063Z",
  "items": [
+  {
+   "id": "rss-130729880",
+   "title": "中国系移民死亡の暴行事件、加害者の「厳罰」求める NYの中国総領事館",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.295,
+   "lon": 116.165,
+   "cat": "conflict",
+   "at": "2026-12-07T08:36:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666120",
+   "place": "中国"
+  },
+  {
+   "id": "rss-217638866",
+   "title": "米軍の戦闘機墜落は「味方の誤射」 ホルムズ海峡付近",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 26.704,
+   "lon": 55.843,
+   "cat": "disaster",
+   "at": "2026-12-07T08:08:47.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwp806jljd8eo?at_medium=RSS&at_campaign=rss",
+   "place": "ホルムズ海峡"
+  },
+  {
+   "id": "rss-1642014761",
+   "title": "「準備なんてしようがない」 アメリカ各地の銃殺刑に立ち会った人たち",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.371,
+   "lon": -76.984,
+   "cat": "other",
+   "at": "2026-12-07T07:47:02.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cq1k9rv9r8zpo?at_medium=RSS&at_campaign=rss",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-992477393",
+   "title": "米大統領報道官に「シグナルゲート」事件のウォルツ氏 どんな人なのか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.214,
+   "lon": -77.382,
+   "cat": "politics",
+   "at": "2026-12-07T07:46:18.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cr5y19g0l307o?at_medium=RSS&at_campaign=rss",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-2541680701",
+   "title": "オーストラリア 子どものSNS利用禁止から1年 成果と課題は",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -35.348,
+   "lon": 149.8,
+   "cat": "other",
+   "at": "2026-12-07T07:20:14.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87599",
+   "place": "オーストラリア"
+  },
+  {
+   "id": "rss-2479890730",
+   "title": "フェルスタッペン、アブダビGPで通算6度目の優勝",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.251,
+   "lon": 54.876,
+   "cat": "other",
+   "at": "2026-12-07T07:16:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666100",
+   "place": "アブダビ"
+  },
+  {
+   "id": "rss-1968228831",
+   "title": "ガザ民間人殺害を告発の映画『NAZA』、7日から無料配信 24言語字幕で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.319,
+   "lon": 35.067,
+   "cat": "conflict",
+   "at": "2026-12-07T07:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666099",
+   "place": "ガザ"
+  },
+  {
+   "id": "rss-2094152588",
+   "title": "中国で拡大する氷雪経済 山東省の小都市がスキー手袋の一大生産地に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.396,
+   "lon": 116.222,
+   "cat": "economy",
+   "at": "2026-12-07T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666115",
+   "place": "中国"
+  },
+  {
+   "id": "rss-780752341",
+   "title": "【三里河中国経済観察】中国国産大型クルーズ船、広州で就航",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.693,
+   "lon": 113.439,
+   "cat": "economy",
+   "at": "2026-12-07T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665478",
+   "place": "広州"
+  },
+  {
+   "id": "rss-2110930207",
+   "title": "世界初 中国が宇宙でマウスの完全ワイヤレス埋め込み型脳波収集実験を実施",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.494,
+   "lon": 116.698,
+   "cat": "other",
+   "at": "2026-12-07T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666114",
+   "place": "中国"
+  },
   {
    "id": "rss-4266909729",
    "title": "台湾、先端半導体の輸出規制強化を検討 中国への密輸問題で",
@@ -14,16 +134,16 @@
    "place": "台湾"
   },
   {
-   "id": "rss-2241334304",
-   "title": "米NY地下鉄で中国系移民が暴行受け死亡、市民ら「正義」求め大規模行進",
+   "id": "rss-2027042112",
+   "title": "世界初 ローターセイル6基搭載のローロー船 上海で引き渡し",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.373,
-   "lon": 116.536,
-   "cat": "conflict",
-   "at": "2026-12-07T05:47:25.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/ckx27wgw689zo?at_medium=RSS&at_campaign=rss",
-   "place": "中国"
+   "lat": 31.213,
+   "lon": 122.209,
+   "cat": "other",
+   "at": "2026-12-07T06:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666111",
+   "place": "上海"
   },
   {
    "id": "rss-2086657902",
@@ -48,18 +168,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261111de73968",
    "place": "ロシア"
-  },
-  {
-   "id": "rss-2199766468",
-   "title": "アメリカ南部で竜巻 少なくとも25人けが 建物への被害も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.745,
-   "lon": -76.485,
-   "cat": "other",
-   "at": "2026-12-07T04:52:49.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87664",
-   "place": "アメリカ"
   },
   {
    "id": "rss-1968920379",
@@ -132,18 +240,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665991",
    "place": "コンゴ民主共和国"
-  },
-  {
-   "id": "rss-3998341849",
-   "title": "中国、宇宙兵器でのミサイル迎撃実験に成功 米軍司令官が確認",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.088,
-   "lon": 115.813,
-   "cat": "conflict",
-   "at": "2026-12-07T00:39:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255919.html?ref=rss",
-   "place": "中国"
   },
   {
    "id": "rss-1085322566",
@@ -314,18 +410,6 @@
    "place": "ウクライナ"
   },
   {
-   "id": "rss-825347859",
-   "title": "中国製の防寒・暖房用品 スペインで売れ行き好調",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.624,
-   "lon": 116.794,
-   "cat": "other",
-   "at": "2026-12-06T06:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665735",
-   "place": "中国"
-  },
-  {
    "id": "rss-3307979793",
    "title": "ウクライナ侵攻でのロシア軍死者、60万人超と推計 英MI6長官",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -371,18 +455,6 @@
    "at": "2026-12-06T01:33:00.000Z",
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35255899.html?ref=rss",
-   "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-3792710129",
-   "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 26.576,
-   "lon": 55.674,
-   "cat": "other",
-   "at": "2026-12-06T00:42:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665870",
    "place": "ホルムズ海峡"
   },
   {
@@ -468,54 +540,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86854",
    "place": "ワシントン"
-  },
-  {
-   "id": "rss-1511645493",
-   "title": "米F16戦闘機、味方の誤射で墜落 イラン軍発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.568,
-   "lon": 51.988,
-   "cat": "disaster",
-   "at": "2026-12-05T07:59:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665830",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-1062839906",
-   "title": "ウクライナの公共放送にも被害 ロシアによるキーウ攻撃続く",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.542,
-   "lon": 29.805,
-   "cat": "conflict",
-   "at": "2026-12-05T07:28:58.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86793",
-   "place": "キーウ"
-  },
-  {
-   "id": "rss-2132655245",
-   "title": "クロコダイルがビーチで男性襲う、椅子を投げつけるなどして撃退試み メキシコ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 18.864,
-   "lon": -99.047,
-   "cat": "other",
-   "at": "2026-12-05T07:28:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255887.html?ref=rss",
-   "place": "メキシコ"
-  },
-  {
-   "id": "rss-1394055065",
-   "title": "「性暴力の圧倒的多数は男性によるもの」仏パリ市、子ども指導員281人を停職処分 108人は性的虐待疑い",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.672,
-   "lon": 2.937,
-   "cat": "other",
-   "at": "2026-12-05T07:12:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665827",
-   "place": "パリ"
   }
  ]
 }
