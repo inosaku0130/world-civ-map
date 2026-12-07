@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-07T22:32:49.688Z",
+ "updatedAt": "2026-12-07T23:39:53.037Z",
  "items": [
+  {
+   "id": "rss-4275390153",
+   "title": "ゼレンスキー氏、ロシア軍は「ここ数年で最も弱い状態にある」 英首相・皇太子と会談",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.274,
+   "lon": 37.466,
+   "cat": "diplomacy",
+   "at": "2026-12-07T22:41:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666167",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-878139601",
+   "title": "アメリカ政府 AIを利用した暗号技術の研究に規制を検討か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.195,
+   "lon": -76.934,
+   "cat": "other",
+   "at": "2026-12-07T22:36:44.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88087",
+   "place": "アメリカ"
+  },
   {
    "id": "rss-777473887",
    "title": "ICC締約国会議 制裁撤回などアメリカと対話行うグループ設置へ",
@@ -182,18 +206,6 @@
    "place": "アメリカ"
   },
   {
-   "id": "rss-992477393",
-   "title": "米大統領報道官に「シグナルゲート」事件のウォルツ氏 どんな人なのか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.214,
-   "lon": -77.382,
-   "cat": "politics",
-   "at": "2026-12-07T07:46:18.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr5y19g0l307o?at_medium=RSS&at_campaign=rss",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-2541680701",
    "title": "オーストラリア 子どものSNS利用禁止から1年 成果と課題は",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -264,18 +276,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666111",
    "place": "上海"
-  },
-  {
-   "id": "rss-1190126282",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月7日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.917,
-   "lon": 37.068,
-   "cat": "conflict",
-   "at": "2026-12-07T05:22:53.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73968",
-   "place": "ロシア"
   },
   {
    "id": "rss-1968920379",
@@ -552,18 +552,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665869",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-3809340653",
-   "title": "パキスタンで分離主義勢力が鉱山襲撃、外国人3人含む8人死亡",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.266,
-   "lon": 73.069,
-   "cat": "conflict",
-   "at": "2026-12-05T23:37:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665867",
-   "place": "パキスタン"
   }
  ]
 }
