@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-07T05:43:25.449Z",
+ "updatedAt": "2026-12-07T07:00:11.661Z",
  "items": [
+  {
+   "id": "rss-4266909729",
+   "title": "台湾、先端半導体の輸出規制強化を検討 中国への密輸問題で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.861,
+   "lon": 122.173,
+   "cat": "economy",
+   "at": "2026-12-07T06:37:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666084",
+   "place": "台湾"
+  },
+  {
+   "id": "rss-2241334304",
+   "title": "米NY地下鉄で中国系移民が暴行受け死亡、市民ら「正義」求め大規模行進",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.373,
+   "lon": 116.536,
+   "cat": "conflict",
+   "at": "2026-12-07T05:47:25.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/ckx27wgw689zo?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
   {
    "id": "rss-2086657902",
    "title": "AI企業の暗号技術、米政府が監督へ アルトマン氏が言及",
@@ -302,18 +326,6 @@
    "place": "中国"
   },
   {
-   "id": "rss-808570240",
-   "title": "中国の大学、教員・学生に週最大1億トークンを無償提供 「計算資源」が学習に欠かせない資源に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.596,
-   "lon": 116.834,
-   "cat": "other",
-   "at": "2026-12-06T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665734",
-   "place": "中国"
-  },
-  {
    "id": "rss-3307979793",
    "title": "ウクライナ侵攻でのロシア軍死者、60万人超と推計 英MI6長官",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -504,30 +516,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665827",
    "place": "パリ"
-  },
-  {
-   "id": "rss-1343722208",
-   "title": "ナオエロ、HIV危機のフィジーからの入国者全員に検査義務付け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -18.002,
-   "lon": 178.316,
-   "cat": "other",
-   "at": "2026-12-05T06:13:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665824",
-   "place": "フィジー"
-  },
-  {
-   "id": "rss-1444387922",
-   "title": "フランス、親パレスチナ派のスウェーデン人研究者を強制送還 ハマスによる攻撃を賛美したとされる発言めぐり",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.176,
-   "lon": 1.932,
-   "cat": "conflict",
-   "at": "2026-12-05T05:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665822",
-   "place": "フランス"
   }
  ]
 }
