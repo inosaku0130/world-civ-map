@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-08T00:37:31.413Z",
+ "updatedAt": "2026-12-08T02:05:54.548Z",
  "items": [
+  {
+   "id": "rss-2159983136",
+   "title": "NASA、新型宇宙望遠鏡「ローマン」の画像を初公開 ハッブルの100倍超の視野",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 41.379,
+   "lon": 12.644,
+   "cat": "other",
+   "at": "2026-12-08T01:39:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666199",
+   "place": "ローマ"
+  },
+  {
+   "id": "rss-1791307754",
+   "title": "エヌビディア法務幹部、フアン氏の中国への私用端末持ち込みに「何を考えていたのか分からない」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.308,
+   "lon": 116.45,
+   "cat": "other",
+   "at": "2026-12-08T00:59:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/business/35255989.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2198752991",
+   "title": "12年前に消息を絶ったマレーシア航空MH370便、インド洋で捜索再開",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 2.912,
+   "lon": 102.148,
+   "cat": "other",
+   "at": "2026-12-08T00:39:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35255988.html?ref=rss",
+   "place": "マレーシア"
+  },
   {
    "id": "rss-3352374176",
    "title": "NY地下鉄で中国出身の料理人が暴行死、13歳と17歳の少年を殺人罪で訴追",
@@ -180,18 +216,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666137",
    "place": "ハノイ"
-  },
-  {
-   "id": "rss-3493816256",
-   "title": "中国外務省 ホーム突き落としは「悲劇」「反日教育存在せず」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.478,
-   "lon": 116.333,
-   "cat": "other",
-   "at": "2026-12-07T09:40:01.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87941",
-   "place": "中国"
   },
   {
    "id": "rss-1563877203",
@@ -504,30 +528,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35255900.html?ref=rss",
    "place": "カナダ"
-  },
-  {
-   "id": "rss-3742377272",
-   "title": "ベネズエラ野党指導者マチャド氏の車列襲撃、政府支持者らが投石",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 10.268,
-   "lon": -66.422,
-   "cat": "politics",
-   "at": "2026-12-06T01:41:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665873",
-   "place": "ベネズエラ"
-  },
-  {
-   "id": "rss-66584431",
-   "title": "ホルムズ海峡付近でのF16墜落、米軍が調査 「友軍による誤射」の可能性含め",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 26.411,
-   "lon": 56.976,
-   "cat": "disaster",
-   "at": "2026-12-06T01:33:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255899.html?ref=rss",
-   "place": "ホルムズ海峡"
   }
  ]
 }
