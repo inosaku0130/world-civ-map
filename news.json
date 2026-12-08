@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-08T20:57:28.729Z",
+ "updatedAt": "2026-12-08T23:00:46.147Z",
  "items": [
+  {
+   "id": "rss-2759311273",
+   "title": "ドイツで「極右」州政権誕生 第2次大戦後初",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.627,
+   "lon": 12.781,
+   "cat": "politics",
+   "at": "2026-12-08T22:53:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666387",
+   "place": "ドイツ"
+  },
+  {
+   "id": "rss-3474593165",
+   "title": "米 ベッセント財務長官“イランGDP25％減”制裁の効果を強調",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.062,
+   "lon": 51.124,
+   "cat": "diplomacy",
+   "at": "2026-12-08T22:42:47.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3441037927",
+   "title": "「メガスピード」複数の幹部が中国情報機関と接触か 米紙報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.894,
+   "lon": 115.63,
+   "cat": "other",
+   "at": "2026-12-08T22:37:59.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88734",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3407335594",
+   "title": "「国連水会議」開幕 AIデータセンターで水の需要増 資源保護を",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.599,
+   "lon": -73.41,
+   "cat": "diplomacy",
+   "at": "2026-12-08T22:29:53.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88728",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-3172448928",
+   "title": "パキスタンがアフガニスタンを越境攻撃 鉱山襲撃関与と主張",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 34.089,
+   "lon": 72.757,
+   "cat": "conflict",
+   "at": "2026-12-08T22:09:47.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88726",
+   "place": "パキスタン"
+  },
+  {
+   "id": "rss-3189226547",
+   "title": "ロシアによる北海道新聞記者拘束を考えるシンポジウム 東京",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.337,
+   "lon": 140.064,
+   "cat": "other",
+   "at": "2026-12-08T22:01:11.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88727",
+   "place": "東京"
+  },
+  {
+   "id": "rss-3390705070",
+   "title": "米国務省 ICCに対応迫る「締約国が歯止めをかけることを期待」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.457,
+   "lon": -76.869,
+   "cat": "other",
+   "at": "2026-12-08T21:59:01.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88733",
+   "place": "アメリカ"
+  },
   {
    "id": "rss-3222781785",
    "title": "北海道新聞記者の拘束不服申し立て モスクワの裁判所が却下",
@@ -83,18 +167,6 @@
    "at": "2026-12-08T10:51:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666367",
-   "place": "中国"
-  },
-  {
-   "id": "rss-3983003274",
-   "title": "中国 ことし11月までの貿易黒字 1兆1500億ドル余 輸出拡大で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.581,
-   "lon": 116.813,
-   "cat": "economy",
-   "at": "2026-12-08T10:43:55.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88507",
    "place": "中国"
   },
   {
@@ -216,18 +288,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256003.html?ref=rss",
    "place": "イラン"
-  },
-  {
-   "id": "rss-576352495",
-   "title": "米国 日本によるパトリオットミサイルの増産要請を拒否",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.985,
-   "lon": -77.765,
-   "cat": "conflict",
-   "at": "2026-12-08T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666345",
-   "place": "アメリカ"
   },
   {
    "id": "rss-3076806106",
@@ -638,18 +698,6 @@
    "place": "ナイジェリア"
   },
   {
-   "id": "rss-3682280201",
-   "title": "イラン、女性のバイク免許取得を解禁 ただし「ヒジャブ着用」が条件",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.706,
-   "lon": 52.172,
-   "cat": "other",
-   "at": "2026-12-07T02:54:43.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cqe9kmv2yv1zo?at_medium=RSS&at_campaign=rss",
-   "place": "イラン"
-  },
-  {
    "id": "rss-1434969574",
    "title": "F16戦闘機の墜落は友軍の誤射、米中央軍が予備調査結果を公表 ホルムズ海峡付近",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -672,42 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665991",
    "place": "コンゴ民主共和国"
-  },
-  {
-   "id": "rss-588018345",
-   "title": "フランス大統領選挙 有力候補ルペン氏と伊メローニ首相が接近",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.686,
-   "lon": 2.88,
-   "cat": "politics",
-   "at": "2026-12-06T23:58:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87469",
-   "place": "フランス"
-  },
-  {
-   "id": "rss-3467200011",
-   "title": "フーシ派、サウジ首都の超高層ビルを攻撃 紅海の発電所も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 20.568,
-   "lon": 38.495,
-   "cat": "conflict",
-   "at": "2026-12-06T23:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665955",
-   "place": "紅海"
-  },
-  {
-   "id": "rss-537538393",
-   "title": "戦時下のキーウでクリスマスツリー点灯 平和を願う市民の声",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.739,
-   "lon": 30.144,
-   "cat": "other",
-   "at": "2026-12-06T22:07:49.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87454",
-   "place": "キーウ"
   }
  ]
 }
