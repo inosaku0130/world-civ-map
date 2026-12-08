@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-08T06:24:06.634Z",
+ "updatedAt": "2026-12-08T07:51:38.325Z",
  "items": [
+  {
+   "id": "rss-3105323082",
+   "title": "12年前に消息絶ったマレーシア航空MH370便、捜索を再開 家族は真相解明への望み捨てず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 3.027,
+   "lon": 102.301,
+   "cat": "other",
+   "at": "2026-12-08T07:27:40.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cr868dlw6dleo?at_medium=RSS&at_campaign=rss",
+   "place": "マレーシア"
+  },
+  {
+   "id": "rss-585799794",
+   "title": "米国防長官、政府閉鎖なら欧州から部隊撤退と トランプ氏はアジアからの移動も警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.684,
+   "lon": -76.566,
+   "cat": "other",
+   "at": "2026-12-08T07:18:53.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crq5v9v877q4o?at_medium=RSS&at_campaign=rss",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-1206903901",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月8日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.036,
+   "lon": 37.226,
+   "cat": "conflict",
+   "at": "2026-12-08T07:11:10.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73969",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2446335492",
+   "title": "中国料理が無形文化遺産に 世界に広がる中国料理ファン",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.863,
+   "lon": 117.189,
+   "cat": "other",
+   "at": "2026-12-08T07:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666102",
+   "place": "中国"
+  },
+  {
+   "id": "rss-871368267",
+   "title": "イラン戦争における「勝利」の定義、米軍司令官にも分からず トランプ氏の戦略巡る混乱が浮き彫りに",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.864,
+   "lon": 50.86,
+   "cat": "conflict",
+   "at": "2026-12-08T07:00:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256003.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3208063947",
+   "title": "中国料理の無形文化遺産登録 食文化を通じた世界との対話",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.587,
+   "lon": 116.821,
+   "cat": "other",
+   "at": "2026-12-08T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3665713",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2463113111",
+   "title": "中国の3歳児、1分間に側転55回でギネス世界記録",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.334,
+   "lon": 116.483,
+   "cat": "other",
+   "at": "2026-12-08T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666103",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3076806106",
+   "title": "16歳未満のSNS禁止、英国は2027年5月施行 保護者の9割が支持",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.342,
+   "lon": 0.408,
+   "cat": "other",
+   "at": "2026-12-08T06:48:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666302",
+   "place": "イギリス"
+  },
   {
    "id": "rss-277796618",
    "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走 ベルギー",
@@ -38,18 +134,6 @@
    "place": "イギリス"
   },
   {
-   "id": "rss-277825726",
-   "title": "中国海警局の船2隻 沖縄 尖閣諸島沖で日本領海に再び侵入",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.124,
-   "lon": 115.938,
-   "cat": "other",
-   "at": "2026-12-08T04:45:16.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88275",
-   "place": "中国"
-  },
-  {
    "id": "rss-2757664440",
    "title": "NASA、ローマン宇宙望遠鏡で捉えた初めての画像を公開 「暗黒物質」の謎に迫る",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -60,18 +144,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35255999.html?ref=rss",
    "place": "ローマ"
-  },
-  {
-   "id": "rss-321351352",
-   "title": "中国のスパイ活動に関与か、豪警察が40歳男を逮捕 私立探偵使い個人情報も収集",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.378,
-   "lon": 116.275,
-   "cat": "other",
-   "at": "2026-12-08T04:31:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666278",
-   "place": "中国"
   },
   {
    "id": "rss-492366215",
@@ -120,18 +192,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666253",
    "place": "東京"
-  },
-  {
-   "id": "rss-2737916868",
-   "title": "NYの中国人男性暴行死、少年2人を殺人罪で訴追 トランプ氏「けだもの」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.749,
-   "lon": 116.96,
-   "cat": "other",
-   "at": "2026-12-08T02:42:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666230",
-   "place": "中国"
   },
   {
    "id": "rss-2721286344",
@@ -326,18 +386,6 @@
    "place": "ハノイ"
   },
   {
-   "id": "rss-1563877203",
-   "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張 科学と倫理の両面から疑念の声",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.828,
-   "lon": 36.95,
-   "cat": "conflict",
-   "at": "2026-12-07T09:16:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255940.html?ref=rss",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-217638866",
    "title": "米軍の戦闘機墜落は「味方の誤射」 ホルムズ海峡付近",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -348,18 +396,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cwp806jljd8eo?at_medium=RSS&at_campaign=rss",
    "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-1642014761",
-   "title": "「準備なんてしようがない」 アメリカ各地の銃殺刑に立ち会った人たち",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.371,
-   "lon": -76.984,
-   "cat": "other",
-   "at": "2026-12-07T07:47:02.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cq1k9rv9r8zpo?at_medium=RSS&at_campaign=rss",
-   "place": "アメリカ"
   },
   {
    "id": "rss-2541680701",
@@ -588,42 +624,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665911",
    "place": "ガザ"
-  },
-  {
-   "id": "rss-966746400",
-   "title": "韓国の閣僚候補、シンガポール蔑視の過去発言を謝罪 野党は指名撤回要求",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.018,
-   "lon": 104.215,
-   "cat": "politics",
-   "at": "2026-12-06T07:31:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665910",
-   "place": "シンガポール"
-  },
-  {
-   "id": "rss-1185002542",
-   "title": "ヒズボラ指導者が「無期限」の抗議継続表明、首相は「戦闘行為」と非難 レバノン",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.61,
-   "lon": 35.889,
-   "cat": "conflict",
-   "at": "2026-12-06T07:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665909",
-   "place": "レバノン"
-  },
-  {
-   "id": "rss-3291952042",
-   "title": "台湾の動画クリエイターが伝える中国大陸の日常",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.732,
-   "lon": 122.002,
-   "cat": "other",
-   "at": "2026-12-06T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665714",
-   "place": "台湾"
   }
  ]
 }
