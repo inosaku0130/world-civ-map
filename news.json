@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-08T02:05:54.548Z",
+ "updatedAt": "2026-12-08T03:02:18.001Z",
  "items": [
+  {
+   "id": "rss-2737916868",
+   "title": "NYの中国人男性暴行死、少年2人を殺人罪で訴追 トランプ氏「けだもの」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.749,
+   "lon": 116.96,
+   "cat": "other",
+   "at": "2026-12-08T02:42:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666230",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2721286344",
+   "title": "ベルギーの女性受刑者、15歳の娘と服を交換し脱走",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.833,
+   "lon": 5.089,
+   "cat": "other",
+   "at": "2026-12-08T02:31:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666227",
+   "place": "ベルギー"
+  },
+  {
+   "id": "rss-1692543082",
+   "title": "バンクシーが英俳優サー・マイケル・ケインを追悼、ロンドンに壁画",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.799,
+   "lon": -0.506,
+   "cat": "other",
+   "at": "2026-12-08T02:07:38.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cqvg23yvv4pjo?at_medium=RSS&at_campaign=rss",
+   "place": "ロンドン"
+  },
+  {
+   "id": "rss-1291627028",
+   "title": "バーナム氏、ウクライナへのミサイル追加供与を発表 ゼレンスキー氏は訪英し皇太子とも面会",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.725,
+   "lon": 30.048,
+   "cat": "conflict",
+   "at": "2026-12-08T01:54:08.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
   {
    "id": "rss-2159983136",
    "title": "NASA、新型宇宙望遠鏡「ローマン」の画像を初公開 ハッブルの100倍超の視野",
@@ -158,18 +206,6 @@
    "place": "上海"
   },
   {
-   "id": "rss-1258281322",
-   "title": "ウクライナ軍総司令官 “軍の人的損失が減少 徹底抗戦を継続”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.018,
-   "lon": 30.515,
-   "cat": "other",
-   "at": "2026-12-07T12:48:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88018",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-2228079350",
    "title": "アイゼンコット氏側、対イラン共同作戦を支持 「組閣で阻止狙い」批判一蹴",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -180,18 +216,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666139",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3812443922",
-   "title": "中国最大規模航空ショー 陸海空総合的軍事力の誇示がねらいか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.498,
-   "lon": 116.702,
-   "cat": "conflict",
-   "at": "2026-12-07T10:56:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87958",
-   "place": "中国"
   },
   {
    "id": "rss-3644814827",
@@ -516,18 +540,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3665714",
    "place": "台湾"
-  },
-  {
-   "id": "rss-76632895",
-   "title": "カナダ企業運営の鉱山に武装勢力が襲撃、人質の外国人労働者ら8人殺害 パキスタン",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 45.26,
-   "lon": -75.074,
-   "cat": "conflict",
-   "at": "2026-12-06T02:50:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255900.html?ref=rss",
-   "place": "カナダ"
   }
  ]
 }
