@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-08T07:51:38.325Z",
+ "updatedAt": "2026-12-08T09:09:16.792Z",
  "items": [
+  {
+   "id": "rss-3595808862",
+   "title": "北朝鮮、軍艦の建造資金調達を模索 国民にモバイルアプリを通じた寄付を呼びかけ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.403,
+   "lon": 125.422,
+   "cat": "other",
+   "at": "2026-12-08T09:04:53.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwyvd2p0pp7eo?at_medium=RSS&at_campaign=rss",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-1032173376",
+   "title": "走行中の列車の屋根を走る、8歳男児を逮捕 エジプト",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 29.625,
+   "lon": 31.525,
+   "cat": "other",
+   "at": "2026-12-08T08:38:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256014.html?ref=rss",
+   "place": "エジプト"
+  },
+  {
+   "id": "rss-577485328",
+   "title": "中国AI企業、最新モデルの公開方針見直し サイバー攻撃などへの悪用懸念",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.493,
+   "lon": 116.429,
+   "cat": "conflict",
+   "at": "2026-12-08T08:07:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666335",
+   "place": "中国"
+  },
   {
    "id": "rss-3105323082",
    "title": "12年前に消息絶ったマレーシア航空MH370便、捜索を再開 家族は真相解明への望み捨てず",
@@ -74,16 +110,16 @@
    "place": "中国"
   },
   {
-   "id": "rss-2463113111",
-   "title": "中国の3歳児、1分間に側転55回でギネス世界記録",
+   "id": "rss-576352495",
+   "title": "米国 日本によるパトリオットミサイルの増産要請を拒否",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.334,
-   "lon": 116.483,
-   "cat": "other",
-   "at": "2026-12-08T06:50:00.000Z",
+   "lat": 38.985,
+   "lon": -77.765,
+   "cat": "conflict",
+   "at": "2026-12-08T07:00:00.000Z",
    "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666103",
-   "place": "中国"
+   "url": "https://www.afpbb.com/articles/-/3666345",
+   "place": "アメリカ"
   },
   {
    "id": "rss-3076806106",
@@ -96,6 +132,30 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666302",
    "place": "イギリス"
+  },
+  {
+   "id": "rss-509242019",
+   "title": "上海マラソン開催 スポーツブランドや観光業にも経済効果",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.642,
+   "lon": 121.18,
+   "cat": "economy",
+   "at": "2026-12-08T06:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666341",
+   "place": "上海"
+  },
+  {
+   "id": "rss-778816756",
+   "title": "ロシアが中国の自動車輸出先で首位に返り咲き",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.746,
+   "lon": 38.362,
+   "cat": "economy",
+   "at": "2026-12-08T06:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666339",
+   "place": "ロシア"
   },
   {
    "id": "rss-277796618",
@@ -290,18 +350,6 @@
    "place": "アメリカ"
   },
   {
-   "id": "rss-777473887",
-   "title": "ICC締約国会議 制裁撤回などアメリカと対話行うグループ設置へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.728,
-   "lon": -76.43,
-   "cat": "diplomacy",
-   "at": "2026-12-07T22:19:17.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-1539809502",
    "title": "【動画】20万羽のフラミンゴが集まるインドの塩湖",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -312,18 +360,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83672",
    "place": "インド"
-  },
-  {
-   "id": "rss-760696268",
-   "title": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.313,
-   "lon": 37.519,
-   "cat": "politics",
-   "at": "2026-12-07T21:55:53.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88088",
-   "place": "ロシア"
   },
   {
    "id": "rss-3086644435",
@@ -612,18 +648,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-983524019",
-   "title": "イスラエル、ガザでハマス軍事部門トップを殺害 夜間空爆で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.786,
-   "lon": 34.089,
-   "cat": "conflict",
-   "at": "2026-12-06T07:53:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665911",
-   "place": "ガザ"
   }
  ]
 }
