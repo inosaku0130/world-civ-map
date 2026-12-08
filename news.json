@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-08T10:29:52.223Z",
+ "updatedAt": "2026-12-08T11:42:01.427Z",
  "items": [
+  {
+   "id": "rss-845088589",
+   "title": "パキスタンがアフガン南西部を空爆、鉱山襲撃受け 死者数で双方に隔たり",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.658,
+   "lon": 72.26,
+   "cat": "conflict",
+   "at": "2026-12-08T11:22:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666369",
+   "place": "パキスタン"
+  },
+  {
+   "id": "rss-777473887",
+   "title": "ICC締約国会議 制裁撤回などアメリカと対話行うグループ設置へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.728,
+   "lon": -76.43,
+   "cat": "diplomacy",
+   "at": "2026-12-08T11:15:54.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-610201923",
+   "title": "中国、AIの安全性確保へ国際的な枠組み構築を支持 アンソロピックCEOの発言受け",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.364,
+   "lon": 116.523,
+   "cat": "other",
+   "at": "2026-12-08T10:51:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666367",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3983003274",
+   "title": "中国 ことし11月までの貿易黒字 1兆1500億ドル余 輸出拡大で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.581,
+   "lon": 116.813,
+   "cat": "economy",
+   "at": "2026-12-08T10:43:55.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88507",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2446033449",
+   "title": "SNS禁止から1年、オーストラリアの10代の若者たちに意見を聞く",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -35.078,
+   "lon": 148.637,
+   "cat": "other",
+   "at": "2026-12-08T10:33:41.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/watch/ckm2m92p6zv3o?at_medium=RSS&at_campaign=rss",
+   "place": "オーストラリア"
+  },
   {
    "id": "rss-643757161",
    "title": "米政府機、3日間で2度ロシアに飛来 高官訪問の臆測も",
@@ -110,18 +170,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-2446335492",
-   "title": "中国料理が無形文化遺産に 世界に広がる中国料理ファン",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.863,
-   "lon": 117.189,
-   "cat": "other",
-   "at": "2026-12-08T07:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666102",
-   "place": "中国"
-  },
-  {
    "id": "rss-871368267",
    "title": "イラン戦争における「勝利」の定義、米軍司令官にも分からず トランプ氏の戦略巡る混乱が浮き彫りに",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -132,18 +180,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256003.html?ref=rss",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3208063947",
-   "title": "中国料理の無形文化遺産登録 食文化を通じた世界との対話",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.587,
-   "lon": 116.821,
-   "cat": "other",
-   "at": "2026-12-08T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665713",
-   "place": "中国"
   },
   {
    "id": "rss-576352495",
@@ -360,18 +396,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666176",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-878139601",
-   "title": "アメリカ政府 AIを利用した暗号技術の研究に規制を検討か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.195,
-   "lon": -76.934,
-   "cat": "other",
-   "at": "2026-12-07T22:36:44.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88087",
-   "place": "アメリカ"
   },
   {
    "id": "rss-1539809502",
