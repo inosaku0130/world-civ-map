@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-08T05:13:27.210Z",
+ "updatedAt": "2026-12-08T06:24:06.634Z",
  "items": [
+  {
+   "id": "rss-277796618",
+   "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走 ベルギー",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.095,
+   "lon": 3.838,
+   "cat": "other",
+   "at": "2026-12-08T05:52:45.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm4gn8g5p83eo?at_medium=RSS&at_campaign=rss",
+   "place": "ベルギー"
+  },
+  {
+   "id": "rss-4271781618",
+   "title": "ロンドン中心部にバンクシー新作 マイケル・ケインさんを追悼",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.994,
+   "lon": -0.056,
+   "cat": "other",
+   "at": "2026-12-08T05:51:31.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88297",
+   "place": "ロンドン"
+  },
+  {
+   "id": "rss-3084138341",
+   "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.064,
+   "lon": 0.036,
+   "cat": "other",
+   "at": "2026-12-08T05:34:31.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
   {
    "id": "rss-277825726",
    "title": "中国海警局の船2隻 沖縄 尖閣諸島沖で日本領海に再び侵入",
