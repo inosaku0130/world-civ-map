@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-09T11:25:58.704Z",
+ "updatedAt": "2026-12-09T13:00:35.724Z",
  "items": [
+  {
+   "id": "rss-710144225",
+   "title": "北朝鮮が少なくとも2発の弾道ミサイル発射 EEZ飛来確認されず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.63,
+   "lon": 126.068,
+   "cat": "conflict",
+   "at": "2026-12-09T12:52:14.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89050",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-1124432074",
+   "title": "ホワイトハウスのチャン広報部長が来年1月に退任、「とても優れた人物」とトランプ氏",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.007,
+   "lon": -77.659,
+   "cat": "other",
+   "at": "2026-12-09T11:53:24.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c3vg2zjr27z1o?at_medium=RSS&at_campaign=rss",
+   "place": "ワシントン"
+  },
   {
    "id": "rss-2635954429",
    "title": "ゼレンスキー氏、トランプ氏はウクライナの勝利を望まず 米ポリティコのインタビュー",
@@ -420,18 +444,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666360",
    "place": "インド"
-  },
-  {
-   "id": "rss-3595808862",
-   "title": "北朝鮮、軍艦の建造資金調達を模索 国民にモバイルアプリを通じた寄付を呼びかけ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.403,
-   "lon": 125.422,
-   "cat": "other",
-   "at": "2026-12-08T09:04:53.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwyvd2p0pp7eo?at_medium=RSS&at_campaign=rss",
-   "place": "北朝鮮"
   },
   {
    "id": "rss-1032173376",
