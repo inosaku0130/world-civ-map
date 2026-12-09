@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-09T14:58:18.571Z",
+ "updatedAt": "2026-12-09T16:48:56.890Z",
  "items": [
+  {
+   "id": "rss-4094614270",
+   "title": "ロシア拘束 北海道新聞記者の勾留延長 来年3月13日まで",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.232,
+   "lon": 37.754,
+   "cat": "other",
+   "at": "2026-12-09T15:49:37.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89305",
+   "place": "ロシア"
+  },
   {
    "id": "rss-4052614742",
    "title": "オーストラリア 16歳未満SNS禁止法めぐり事業者に初の制裁金",
@@ -420,18 +432,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/watch/ckm2m92p6zv3o?at_medium=RSS&at_campaign=rss",
    "place": "オーストラリア"
-  },
-  {
-   "id": "rss-643757161",
-   "title": "米政府機、3日間で2度ロシアに飛来 高官訪問の臆測も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.965,
-   "lon": 37.132,
-   "cat": "diplomacy",
-   "at": "2026-12-08T10:17:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666365",
-   "place": "ロシア"
   },
   {
    "id": "rss-1886051162",
