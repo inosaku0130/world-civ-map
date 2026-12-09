@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-09T00:01:41.465Z",
+ "updatedAt": "2026-12-09T01:22:30.055Z",
  "items": [
+  {
+   "id": "rss-1036842894",
+   "title": "モスクは「子どもにとって危険」と発言、女性記者に拘禁1年 アルジェリア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.416,
+   "lon": 3.377,
+   "cat": "other",
+   "at": "2026-12-09T01:05:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666409",
+   "place": "アルジェリア"
+  },
+  {
+   "id": "rss-3357296927",
+   "title": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.49,
+   "lon": 116.349,
+   "cat": "economy",
+   "at": "2026-12-09T00:56:50.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88749",
+   "place": "中国"
+  },
+  {
+   "id": "rss-6097082",
+   "title": "軍艦の建造目指す北朝鮮、クラファンで資金調達 国民にアプリで寄付促す",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.031,
+   "lon": 125.003,
+   "cat": "other",
+   "at": "2026-12-09T00:45:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256045.html?ref=rss",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-919399561",
+   "title": "フィリピンでの児童性的虐待事件に関与か、フランスで男8人訴追 ライブ配信で虐待を指示",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 14.282,
+   "lon": 121.318,
+   "cat": "other",
+   "at": "2026-12-09T00:02:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666400",
+   "place": "フィリピン"
+  },
   {
    "id": "rss-2759458368",
    "title": "NY中国人移民殺害、中国系市議が闘う決意表明「アジア系はもう格好の標的にはならない」",
@@ -132,18 +180,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88665",
    "place": "韓国"
-  },
-  {
-   "id": "rss-277825726",
-   "title": "中国海警局の船2隻が一時 沖縄 尖閣諸島沖で日本領海に侵入",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.124,
-   "lon": 115.938,
-   "cat": "other",
-   "at": "2026-12-08T12:56:43.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88275",
-   "place": "中国"
   },
   {
    "id": "rss-845088589",
@@ -684,42 +720,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cwyvd1edn247o?at_medium=RSS&at_campaign=rss",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-2087496545",
-   "title": "武装集団の村襲撃が相次ぐ、少なくとも80人死亡 ナイジェリア中部",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 8.963,
-   "lon": 8.122,
-   "cat": "conflict",
-   "at": "2026-12-07T03:05:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666026",
-   "place": "ナイジェリア"
-  },
-  {
-   "id": "rss-1434969574",
-   "title": "F16戦闘機の墜落は友軍の誤射、米中央軍が予備調査結果を公表 ホルムズ海峡付近",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 26.11,
-   "lon": 56.651,
-   "cat": "disaster",
-   "at": "2026-12-07T01:50:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35255928.html?ref=rss",
-   "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-1253245851",
-   "title": "コンゴ民主共和国で武力紛争激化、エボラ封じ込め「ほぼ不可能」に WHO",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -3.513,
-   "lon": 23.671,
-   "cat": "other",
-   "at": "2026-12-07T01:26:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665991",
-   "place": "コンゴ民主共和国"
   }
  ]
 }
