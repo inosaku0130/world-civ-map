@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-09T01:22:30.055Z",
+ "updatedAt": "2026-12-09T04:02:15.818Z",
  "items": [
+  {
+   "id": "rss-246773517",
+   "title": "ドイツ極右政党、州政権を握る 戦後初の「重大な転換点」と首相警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.624,
+   "lon": 12.701,
+   "cat": "politics",
+   "at": "2026-12-09T03:38:26.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss",
+   "place": "ドイツ"
+  },
+  {
+   "id": "rss-2957686426",
+   "title": "中国 11月消費者物価指数 5か月連続で1%下回る",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.852,
+   "lon": 117.174,
+   "cat": "economy",
+   "at": "2026-12-09T03:06:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88834",
+   "place": "中国"
+  },
+  {
+   "id": "rss-507859862",
+   "title": "北海道へのミサイル配備にロシア外務省「断じて容認できない」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.512,
+   "lon": 38.127,
+   "cat": "conflict",
+   "at": "2026-12-09T02:57:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88816",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3335965077",
+   "title": "女性客に服装規定守らせていない イラン警察、カフェ・飲食店の取り締まり開始",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.958,
+   "lon": 50.908,
+   "cat": "other",
+   "at": "2026-12-09T02:53:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666448",
+   "place": "イラン"
+  },
   {
    "id": "rss-1036842894",
    "title": "モスクは「子どもにとって危険」と発言、女性記者に拘禁1年 アルジェリア",
@@ -84,18 +132,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3441037927",
-   "title": "「メガスピード」複数の幹部が中国情報機関と接触か 米紙報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.894,
-   "lon": 115.63,
-   "cat": "other",
-   "at": "2026-12-08T22:37:59.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88734",
-   "place": "中国"
   },
   {
    "id": "rss-3407335594",
@@ -350,18 +386,6 @@
    "place": "上海"
   },
   {
-   "id": "rss-778816756",
-   "title": "ロシアが中国の自動車輸出先で首位に返り咲き",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.746,
-   "lon": 38.362,
-   "cat": "economy",
-   "at": "2026-12-08T06:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666339",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-277796618",
    "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走 ベルギー",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -566,18 +590,6 @@
    "place": "上海"
   },
   {
-   "id": "rss-2228079350",
-   "title": "アイゼンコット氏側、対イラン共同作戦を支持 「組閣で阻止狙い」批判一蹴",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.852,
-   "lon": 50.768,
-   "cat": "other",
-   "at": "2026-12-07T10:58:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666139",
-   "place": "イラン"
-  },
-  {
    "id": "rss-3644814827",
    "title": "海外の有望投資先 1位インドが5年連続 ただ収益面では課題も",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -707,18 +719,6 @@
    "at": "2026-12-07T04:30:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666051",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-479533821",
-   "title": "アイゼンコット氏、イスラエル新政権樹立の準備整ったと大統領に報告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.45,
-   "lon": 35.401,
-   "cat": "politics",
-   "at": "2026-12-07T03:08:24.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwyvd1edn247o?at_medium=RSS&at_campaign=rss",
    "place": "イスラエル"
   }
  ]
