@@ -1,17 +1,65 @@
 {
- "updatedAt": "2026-12-09T05:34:04.608Z",
+ "updatedAt": "2026-12-09T07:20:16.649Z",
  "items": [
   {
-   "id": "rss-3145799173",
-   "title": "米司法省、エヌビディア製チップを中国に密輸したと企業幹部を起訴、メガスピードと連携か",
+   "id": "rss-1699039863",
+   "title": "融解するスイスの氷河、ミイラ化した遺体見つかる 指に刻印入りの金の指輪、謎解明の手がかりに？",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.09,
-   "lon": 115.891,
-   "cat": "economy",
-   "at": "2026-12-09T04:48:19.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmn0dpr9ww3xo?at_medium=RSS&at_campaign=rss",
+   "lat": 46.44,
+   "lon": 7.532,
+   "cat": "other",
+   "at": "2026-12-09T07:02:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/fringe/35256078.html?ref=rss",
+   "place": "スイス"
+  },
+  {
+   "id": "rss-2724770297",
+   "title": "中国・新疆の唐辛子、世界の口紅を彩る",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.502,
+   "lon": 116.63,
+   "cat": "other",
+   "at": "2026-12-09T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666321",
    "place": "中国"
+  },
+  {
+   "id": "rss-2775103154",
+   "title": "中国・甘粛省臨夏、バラを活用した料理で新たな食文化を創出",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.701,
+   "lon": 116.896,
+   "cat": "other",
+   "at": "2026-12-09T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666324",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3397338214",
+   "title": "エヌビディア製半導体の中国密輸、米がメガスピードの仲介役を起訴",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.835,
+   "lon": 117.075,
+   "cat": "other",
+   "at": "2026-12-09T06:41:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666526",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3447671071",
+   "title": "中ロ戦略安全保障協議が北京で開催",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.426,
+   "lon": 116.53,
+   "cat": "diplomacy",
+   "at": "2026-12-09T05:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666521",
+   "place": "北京"
   },
   {
    "id": "rss-1811859963",
@@ -50,18 +98,6 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-2957686426",
-   "title": "中国 11月消費者物価指数 5か月連続で1%下回る",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.852,
-   "lon": 117.174,
-   "cat": "economy",
-   "at": "2026-12-09T03:06:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88834",
-   "place": "中国"
-  },
-  {
    "id": "rss-507859862",
    "title": "北海道へのミサイル配備にロシア外務省「断じて容認できない」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -96,18 +132,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666409",
    "place": "アルジェリア"
-  },
-  {
-   "id": "rss-3357296927",
-   "title": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.49,
-   "lon": 116.349,
-   "cat": "economy",
-   "at": "2026-12-09T00:56:50.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88749",
-   "place": "中国"
   },
   {
    "id": "rss-6097082",
@@ -636,78 +660,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cwp806jljd8eo?at_medium=RSS&at_campaign=rss",
    "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-2541680701",
-   "title": "オーストラリア 子どものSNS利用禁止から1年 成果と課題は",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -35.348,
-   "lon": 149.8,
-   "cat": "other",
-   "at": "2026-12-07T07:20:14.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87599",
-   "place": "オーストラリア"
-  },
-  {
-   "id": "rss-2479890730",
-   "title": "フェルスタッペン、アブダビGPで通算6度目の優勝",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.251,
-   "lon": 54.876,
-   "cat": "other",
-   "at": "2026-12-07T07:16:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666100",
-   "place": "アブダビ"
-  },
-  {
-   "id": "rss-1968228831",
-   "title": "ガザ民間人殺害を告発の映画『NAZA』、7日から無料配信 24言語字幕で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.319,
-   "lon": 35.067,
-   "cat": "conflict",
-   "at": "2026-12-07T07:03:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666099",
-   "place": "ガザ"
-  },
-  {
-   "id": "rss-780752341",
-   "title": "【三里河中国経済観察】中国国産大型クルーズ船、広州で就航",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.693,
-   "lon": 113.439,
-   "cat": "economy",
-   "at": "2026-12-07T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3665478",
-   "place": "広州"
-  },
-  {
-   "id": "rss-4266909729",
-   "title": "台湾、先端半導体の輸出規制強化を検討 中国への密輸問題で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.861,
-   "lon": 122.173,
-   "cat": "economy",
-   "at": "2026-12-07T06:37:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666084",
-   "place": "台湾"
-  },
-  {
-   "id": "rss-2027042112",
-   "title": "世界初 ローターセイル6基搭載のローロー船 上海で引き渡し",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.213,
-   "lon": 122.209,
-   "cat": "other",
-   "at": "2026-12-07T06:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666111",
-   "place": "上海"
   }
  ]
 }
