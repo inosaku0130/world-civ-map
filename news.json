@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T20:52:12.405Z",
+ "updatedAt": "2026-12-09T22:14:23.281Z",
  "items": [
   {
    "id": "rss-3098771242",
@@ -708,18 +708,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35255988.html?ref=rss",
    "place": "マレーシア"
-  },
-  {
-   "id": "rss-1539809502",
-   "title": "【動画】20万羽のフラミンゴが集まるインドの塩湖",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 29.161,
-   "lon": 77.183,
-   "cat": "other",
-   "at": "2026-12-07T21:59:21.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83672",
-   "place": "インド"
   }
  ]
 }
