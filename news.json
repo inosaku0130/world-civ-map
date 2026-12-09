@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-09T07:20:16.649Z",
+ "updatedAt": "2026-12-09T09:29:56.197Z",
  "items": [
+  {
+   "id": "rss-3535746697",
+   "title": "冷戦期の「ソビエト・グリーン」に酷似？ パントンが選ぶ2027年の色、ロシアで反響",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.498,
+   "lon": 38.11,
+   "cat": "other",
+   "at": "2026-12-09T09:11:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/style/design/35256080.html?ref=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2790318718",
+   "title": "サウジアラビア首都の高層ビルにフーシ派攻撃か 13人けが",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.992,
+   "lon": 46.294,
+   "cat": "conflict",
+   "at": "2026-12-09T09:01:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89042",
+   "place": "サウジアラビア"
+  },
+  {
+   "id": "rss-485673325",
+   "title": "パキスタンとアフガニスタンが攻撃の応酬 対立の激化懸念",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.198,
+   "lon": 73.245,
+   "cat": "conflict",
+   "at": "2026-12-09T08:57:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89102",
+   "place": "パキスタン"
+  },
+  {
+   "id": "rss-3295076310",
+   "title": "中国の宇宙探査機「天問2号」、小惑星からのサンプル採取に成功 映像公開",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.285,
+   "lon": 116.152,
+   "cat": "other",
+   "at": "2026-12-09T08:45:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/fringe/35256079.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1416990792",
+   "title": "北朝鮮、短距離弾道ミサイル数発を発射 韓国軍",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.529,
+   "lon": 125.857,
+   "cat": "conflict",
+   "at": "2026-12-09T08:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666560",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-3380413500",
+   "title": "アサド政権崩壊から2年、シリア各地で大規模な祝賀集会",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.803,
+   "lon": 35.842,
+   "cat": "politics",
+   "at": "2026-12-09T08:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666555",
+   "place": "シリア"
+  },
+  {
+   "id": "rss-2791304456",
+   "title": "小泉防衛相 米国防次官補と面会 防衛費などめぐり意見交換か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.43,
+   "lon": -76.829,
+   "cat": "other",
+   "at": "2026-12-09T07:29:49.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89022",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-1888896254",
+   "title": "イラン、9日を全国的な「祝日」に インフル流行と燃料不足で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.182,
+   "lon": 51.208,
+   "cat": "other",
+   "at": "2026-12-09T07:28:31.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crvg2zpv87vxo?at_medium=RSS&at_campaign=rss",
+   "place": "イラン"
+  },
   {
    "id": "rss-1699039863",
    "title": "融解するスイスの氷河、ミイラ化した遺体見つかる 指に刻印入りの金の指輪、謎解明の手がかりに？",
@@ -35,18 +131,6 @@
    "at": "2026-12-09T06:50:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666324",
-   "place": "中国"
-  },
-  {
-   "id": "rss-3397338214",
-   "title": "エヌビディア製半導体の中国密輸、米がメガスピードの仲介役を起訴",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.835,
-   "lon": 117.075,
-   "cat": "other",
-   "at": "2026-12-09T06:41:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666526",
    "place": "中国"
   },
   {
@@ -362,42 +446,6 @@
    "place": "マレーシア"
   },
   {
-   "id": "rss-585799794",
-   "title": "米国防長官、政府閉鎖なら欧州から部隊撤退と トランプ氏はアジアからの移動も警告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.684,
-   "lon": -76.566,
-   "cat": "other",
-   "at": "2026-12-08T07:18:53.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/crq5v9v877q4o?at_medium=RSS&at_campaign=rss",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-1206903901",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月8日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.036,
-   "lon": 37.226,
-   "cat": "conflict",
-   "at": "2026-12-08T07:11:10.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73969",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-871368267",
-   "title": "イラン戦争における「勝利」の定義、米軍司令官にも分からず トランプ氏の戦略巡る混乱が浮き彫りに",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.864,
-   "lon": 50.86,
-   "cat": "conflict",
-   "at": "2026-12-08T07:00:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256003.html?ref=rss",
-   "place": "イラン"
-  },
-  {
    "id": "rss-3076806106",
    "title": "16歳未満のSNS禁止、英国は2027年5月施行 保護者の9割が支持",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -648,18 +696,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-217638866",
-   "title": "米軍の戦闘機墜落は「味方の誤射」 ホルムズ海峡付近",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 26.704,
-   "lon": 55.843,
-   "cat": "disaster",
-   "at": "2026-12-07T08:08:47.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwp806jljd8eo?at_medium=RSS&at_campaign=rss",
-   "place": "ホルムズ海峡"
   }
  ]
 }
