@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-10T06:49:40.899Z",
+ "updatedAt": "2026-12-10T09:14:09.396Z",
  "items": [
+  {
+   "id": "rss-2611074231",
+   "title": "北朝鮮 弾道ミサイルの可能性があるもの発射 被害確認されず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.9,
+   "lon": 126.352,
+   "cat": "conflict",
+   "at": "2026-12-10T08:37:01.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-686628367",
+   "title": "トランプ政権、NYに連邦要員の受け入れ要求 地下鉄警備の強化求める 中国人男性の暴行死受け",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.414,
+   "lon": 116.59,
+   "cat": "politics",
+   "at": "2026-12-10T08:13:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256155.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-229196786",
+   "title": "アメリカ議会下院 中国車の販売禁止法案を可決",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.487,
+   "lon": 116.421,
+   "cat": "politics",
+   "at": "2026-12-10T08:06:48.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89651",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1845982883",
+   "title": "米下院、中国製自動車の輸入禁止法案を可決 中国は反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.487,
+   "lon": 116.421,
+   "cat": "politics",
+   "at": "2026-12-10T08:05:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666792",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4026823090",
+   "title": "EU、中国との貿易戦争に備え新たな対抗措置を提案",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.626,
+   "lon": 4.812,
+   "cat": "conflict",
+   "at": "2026-12-10T07:41:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666786",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-4129607375",
+   "title": "米中央軍司令官、対イラン開戦前に「もっと綿密な計画」必要と大統領顧問らに警告していた NYT報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.31,
+   "lon": 51.721,
+   "cat": "politics",
+   "at": "2026-12-10T06:58:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666752",
+   "place": "イラン"
+  },
   {
    "id": "rss-3287475752",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）",
@@ -14,18 +86,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-3326824157",
-   "title": "NYネイルサロン経営者への襲撃、ヘイトクライムと認定 中国人男性の暴行死めぐるデモと同日",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.282,
-   "lon": 116.147,
-   "cat": "politics",
-   "at": "2026-12-10T05:56:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256144.html?ref=rss",
-   "place": "中国"
-  },
-  {
    "id": "rss-1972168103",
    "title": "エヌビディア、フアンCEOの基本給を1ドルに 米政府から多額制裁金を科される恐れあると",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -36,6 +96,18 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss",
    "place": "アメリカ"
+  },
+  {
+   "id": "rss-4213348375",
+   "title": "ショッピングに最適な世界の都市 上海が首位、東京は3位",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.876,
+   "lon": 121.836,
+   "cat": "other",
+   "at": "2026-12-10T05:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666749",
+   "place": "上海"
   },
   {
    "id": "rss-2149259953",
@@ -168,18 +240,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256122.html?ref=rss",
    "place": "ロシア"
-  },
-  {
-   "id": "rss-1940728029",
-   "title": "巨額汚職で元当局者に異例の死刑執行、中国",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.577,
-   "lon": 116.808,
-   "cat": "other",
-   "at": "2026-12-10T00:42:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666611",
-   "place": "中国"
   },
   {
    "id": "rss-2163537712",
@@ -326,18 +386,6 @@
    "place": "ウクライナ"
   },
   {
-   "id": "rss-1534434125",
-   "title": "CIAが米AI企業に中国のAI関連情報を提供か、中国が「深刻な懸念」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.937,
-   "lon": 115.611,
-   "cat": "economy",
-   "at": "2026-12-09T09:29:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666567",
-   "place": "中国"
-  },
-  {
    "id": "rss-2790318718",
    "title": "サウジアラビア首都の高層ビルにフーシ派攻撃か 13人けが",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -458,18 +506,6 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-3335965077",
-   "title": "女性客に服装規定守らせていない イラン警察、カフェ・飲食店の取り締まり開始",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.958,
-   "lon": 50.908,
-   "cat": "other",
-   "at": "2026-12-09T02:53:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666448",
-   "place": "イラン"
-  },
-  {
    "id": "rss-1036842894",
    "title": "モスクは「子どもにとって危険」と発言、女性記者に拘禁1年 アルジェリア",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -480,18 +516,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666409",
    "place": "アルジェリア"
-  },
-  {
-   "id": "rss-6097082",
-   "title": "軍艦の建造目指す北朝鮮、クラファンで資金調達 国民にアプリで寄付促す",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.031,
-   "lon": 125.003,
-   "cat": "other",
-   "at": "2026-12-09T00:45:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256045.html?ref=rss",
-   "place": "北朝鮮"
   },
   {
    "id": "rss-919399561",
@@ -612,30 +636,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666360",
    "place": "インド"
-  },
-  {
-   "id": "rss-1032173376",
-   "title": "走行中の列車の屋根を走る、8歳男児を逮捕 エジプト",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 29.625,
-   "lon": 31.525,
-   "cat": "other",
-   "at": "2026-12-08T08:38:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256014.html?ref=rss",
-   "place": "エジプト"
-  },
-  {
-   "id": "rss-3105323082",
-   "title": "12年前に消息絶ったマレーシア航空MH370便、捜索を再開 家族は真相解明への望み捨てず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 3.027,
-   "lon": 102.301,
-   "cat": "other",
-   "at": "2026-12-08T07:27:40.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr868dlw6dleo?at_medium=RSS&at_campaign=rss",
-   "place": "マレーシア"
   }
  ]
 }
