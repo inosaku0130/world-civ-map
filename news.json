@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-10T22:20:20.099Z",
+ "updatedAt": "2026-12-10T23:43:39.088Z",
  "items": [
+  {
+   "id": "rss-3690756759",
+   "title": "イスラエルで政権交代、アイゼンコット新政権が発足 ネタニヤフ氏は退陣",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.513,
+   "lon": 35.486,
+   "cat": "politics",
+   "at": "2026-12-10T23:26:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256185.html?ref=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-42186265",
+   "title": "イスラエル新首相にアイゼンコット氏、ネタニヤフ氏退陣 国内の分断克服と国際的地位回復へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.954,
+   "lon": 34.396,
+   "cat": "politics",
+   "at": "2026-12-10T22:57:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666831",
+   "place": "イスラエル"
+  },
   {
    "id": "rss-930027696",
    "title": "中国 来年の経済方針示す “内需拡大・AIの雇用への影響注視”",
@@ -276,30 +300,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666687",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-3719596928",
-   "title": "ノーベル平和賞ピレイ氏、イスラエル指導者らはいずれ国際法廷で裁かれると確信",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.782,
-   "lon": 34.244,
-   "cat": "other",
-   "at": "2026-12-10T02:41:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666667",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-3213059925",
-   "title": "イスラエルのアイゼンコット氏、超正統派政党とも連立合意 信任投票を前に足場固める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.835,
-   "lon": 34.238,
-   "cat": "diplomacy",
-   "at": "2026-12-10T02:24:54.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c3zxv2x24nlro?at_medium=RSS&at_campaign=rss",
-   "place": "イスラエル"
   },
   {
    "id": "rss-1604881459",
@@ -588,18 +588,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666400",
    "place": "フィリピン"
-  },
-  {
-   "id": "rss-3407335594",
-   "title": "「国連水会議」開幕 AIデータセンターで水の需要増 資源保護を",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.599,
-   "lon": -73.41,
-   "cat": "diplomacy",
-   "at": "2026-12-08T22:29:53.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88728",
-   "place": "国連本部"
   }
  ]
 }
