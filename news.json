@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-09T23:32:27.445Z",
+ "updatedAt": "2026-12-10T00:50:20.926Z",
  "items": [
+  {
+   "id": "rss-1940728029",
+   "title": "巨額汚職で元当局者に異例の死刑執行、中国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.577,
+   "lon": 116.808,
+   "cat": "other",
+   "at": "2026-12-10T00:42:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666611",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2163537712",
+   "title": "コロンビアでドローン攻撃、1人死亡 大統領「私が標的だった」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 4.199,
+   "lon": -73.913,
+   "cat": "conflict",
+   "at": "2026-12-09T23:49:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256119.html?ref=rss",
+   "place": "コロンビア"
+  },
+  {
+   "id": "rss-2897292719",
+   "title": "アメリカ議会下院がつなぎ予算案可決 政府閉鎖回避へ調整続く",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.009,
+   "lon": -77.656,
+   "cat": "politics",
+   "at": "2026-12-09T23:39:19.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89353",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-3752857976",
+   "title": "メルツ氏、ドイツは移民に依存と強調 極右AfDの「粗野なナショナリズム」批判",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.263,
+   "lon": 13.819,
+   "cat": "other",
+   "at": "2026-12-09T23:32:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666609",
+   "place": "ドイツ"
+  },
   {
    "id": "rss-3618637024",
    "title": "米国務長官、ゼレンスキー氏を「恩知らず」と批判 G20に招待されずトランプ氏やゆで",
@@ -230,18 +278,6 @@
    "place": "シリア"
   },
   {
-   "id": "rss-2791304456",
-   "title": "小泉防衛相 米国防次官補と面会 防衛費などめぐり意見交換か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.43,
-   "lon": -76.829,
-   "cat": "other",
-   "at": "2026-12-09T07:29:49.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89022",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-1888896254",
    "title": "イラン、9日を全国的な「祝日」に インフル流行と燃料不足で",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -264,18 +300,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35256078.html?ref=rss",
    "place": "スイス"
-  },
-  {
-   "id": "rss-2724770297",
-   "title": "中国・新疆の唐辛子、世界の口紅を彩る",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.502,
-   "lon": 116.63,
-   "cat": "other",
-   "at": "2026-12-09T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666321",
-   "place": "中国"
   },
   {
    "id": "rss-3447671071",
@@ -384,18 +408,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666400",
    "place": "フィリピン"
-  },
-  {
-   "id": "rss-2759311273",
-   "title": "ドイツで「極右」州政権誕生 第2次大戦後初",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.627,
-   "lon": 12.781,
-   "cat": "politics",
-   "at": "2026-12-08T22:53:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666387",
-   "place": "ドイツ"
   },
   {
    "id": "rss-3474593165",
@@ -696,18 +708,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-2198752991",
-   "title": "12年前に消息を絶ったマレーシア航空MH370便、インド洋で捜索再開",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 2.912,
-   "lon": 102.148,
-   "cat": "other",
-   "at": "2026-12-08T00:39:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255988.html?ref=rss",
-   "place": "マレーシア"
   }
  ]
 }
