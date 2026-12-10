@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-10T02:57:08.521Z",
+ "updatedAt": "2026-12-10T04:50:15.149Z",
  "items": [
+  {
+   "id": "rss-2149259953",
+   "title": "ロシア、日本人記者の勾留を3か月延長",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.53,
+   "lon": 38.151,
+   "cat": "other",
+   "at": "2026-12-10T04:41:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666710",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1654228578",
+   "title": "犯罪組織の「拷問施設」でワニ十数匹発見、犠牲者を跡形もなく「消す」ため利用か 南米エクアドル",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -1.781,
+   "lon": -78.036,
+   "cat": "other",
+   "at": "2026-12-10T03:39:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666690",
+   "place": "エクアドル"
+  },
+  {
+   "id": "rss-2263306970",
+   "title": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と トランプ氏のウクライナ支援を疑問視したことを非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.454,
+   "lon": 29.763,
+   "cat": "other",
+   "at": "2026-12-10T03:30:03.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cr3wgypgqwqpo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1620820435",
+   "title": "ルビオ米国務長官、早期辞任の予定なし 28年大統領選出馬は否定せず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.422,
+   "lon": -76.915,
+   "cat": "politics",
+   "at": "2026-12-10T03:23:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666688",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-1838929482",
+   "title": "EU、鶏のケージ飼いと雄ひよこの殺処分禁止へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.046,
+   "lon": 3.849,
+   "cat": "other",
+   "at": "2026-12-10T03:19:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666687",
+   "place": "EU（ブリュッセル）"
+  },
   {
    "id": "rss-3719596928",
    "title": "ノーベル平和賞ピレイ氏、イスラエル指導者らはいずれ国際法廷で裁かれると確信",
@@ -158,18 +218,6 @@
    "place": "ドネツク"
   },
   {
-   "id": "rss-4061059032",
-   "title": "アメリカFRB 0.25%利上げ決定 インフレ抑制へ 2会合ぶり利上げ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.606,
-   "lon": -76.594,
-   "cat": "economy",
-   "at": "2026-12-09T19:06:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89307",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-3065363099",
    "title": "台湾 日本の新幹線ベースの新型車両 1240億円相当を追加導入へ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -276,18 +324,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666567",
    "place": "中国"
-  },
-  {
-   "id": "rss-3535746697",
-   "title": "冷戦期の「ソビエト・グリーン」に酷似？ パントンが選ぶ2027年の色、ロシアで反響",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.498,
-   "lon": 38.11,
-   "cat": "other",
-   "at": "2026-12-09T09:11:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/style/design/35256080.html?ref=rss",
-   "place": "ロシア"
   },
   {
    "id": "rss-2790318718",
@@ -660,66 +696,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss",
    "place": "イギリス"
-  },
-  {
-   "id": "rss-2757664440",
-   "title": "NASA、ローマン宇宙望遠鏡で捉えた初めての画像を公開 「暗黒物質」の謎に迫る",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 41.778,
-   "lon": 13.098,
-   "cat": "other",
-   "at": "2026-12-08T04:31:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35255999.html?ref=rss",
-   "place": "ローマ"
-  },
-  {
-   "id": "rss-492366215",
-   "title": "写真特集：ローマン宇宙望遠鏡が捉えた、かつてない宇宙",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 41.772,
-   "lon": 13.09,
-   "cat": "other",
-   "at": "2026-12-08T04:13:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/photo/35256000.html?ref=rss",
-   "place": "ローマ"
-  },
-  {
-   "id": "rss-373162440",
-   "title": "相次ぐ爆発に揺れるローマ、クリスマスツリーに爆弾飾りのポスターも 捜査は難航",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 41.755,
-   "lon": 13.068,
-   "cat": "other",
-   "at": "2026-12-08T04:10:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35255998.html?ref=rss",
-   "place": "ローマ"
-  },
-  {
-   "id": "rss-3925334083",
-   "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.672,
-   "lon": -0.752,
-   "cat": "politics",
-   "at": "2026-12-08T04:04:59.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/watch/ckpqrx0qvjnvo?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-371978399",
-   "title": "東京都心の年間降水量、観測史上最多に 気象庁",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.664,
-   "lon": 138.978,
-   "cat": "other",
-   "at": "2026-12-08T03:26:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666253",
-   "place": "東京"
   }
  ]
 }
