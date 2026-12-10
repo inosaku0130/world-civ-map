@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-10T11:04:52.699Z",
+ "updatedAt": "2026-12-10T12:39:00.259Z",
  "items": [
+  {
+   "id": "rss-880308657",
+   "title": "ウクライナのショッピングセンターに攻撃 露でも工場など被害",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.932,
+   "lon": 30.667,
+   "cat": "conflict",
+   "at": "2026-12-10T12:25:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89849",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-762865324",
+   "title": "香港記者協会“報道の自由への市民の評価が過去最低”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.608,
+   "lon": 113.792,
+   "cat": "other",
+   "at": "2026-12-10T12:00:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89846",
+   "place": "香港"
+  },
+  {
+   "id": "rss-2474543662",
+   "title": "中国、AI利用者把握の米法案を非難 「国家安全保障の拡大解釈」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.362,
+   "lon": 116.522,
+   "cat": "politics",
+   "at": "2026-12-10T11:26:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666816",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3211853245",
+   "title": "韓国国会 最高裁長官の弾劾議案可決 憲政史上初 野党側は反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.569,
+   "lon": 127.74,
+   "cat": "politics",
+   "at": "2026-12-10T11:13:03.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89816",
+   "place": "韓国"
+  },
   {
    "id": "rss-3094409912",
    "title": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
@@ -98,18 +146,6 @@
    "place": "中国"
   },
   {
-   "id": "rss-229196786",
-   "title": "アメリカ議会下院 中国車の販売禁止法案を可決",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.487,
-   "lon": 116.421,
-   "cat": "politics",
-   "at": "2026-12-10T08:06:48.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89651",
-   "place": "中国"
-  },
-  {
    "id": "rss-4026823090",
    "title": "EU、中国との貿易戦争に備え新たな対抗措置を提案",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -192,18 +228,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666690",
    "place": "エクアドル"
-  },
-  {
-   "id": "rss-2263306970",
-   "title": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と トランプ氏のウクライナ支援を疑問視したことを非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.454,
-   "lon": 29.763,
-   "cat": "other",
-   "at": "2026-12-10T03:30:03.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr3wgypgqwqpo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
   },
   {
    "id": "rss-1620820435",
@@ -600,18 +624,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88665",
    "place": "韓国"
-  },
-  {
-   "id": "rss-845088589",
-   "title": "パキスタンがアフガン南西部を空爆、鉱山襲撃受け 死者数で双方に隔たり",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.658,
-   "lon": 72.26,
-   "cat": "conflict",
-   "at": "2026-12-08T11:22:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666369",
-   "place": "パキスタン"
   }
  ]
 }
