@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-10T00:50:20.926Z",
+ "updatedAt": "2026-12-10T02:57:08.521Z",
  "items": [
+  {
+   "id": "rss-3719596928",
+   "title": "ノーベル平和賞ピレイ氏、イスラエル指導者らはいずれ国際法廷で裁かれると確信",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.782,
+   "lon": 34.244,
+   "cat": "other",
+   "at": "2026-12-10T02:41:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666667",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-3213059925",
+   "title": "イスラエルのアイゼンコット氏、超正統派政党とも連立合意 信任投票を前に足場固める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.835,
+   "lon": 34.238,
+   "cat": "diplomacy",
+   "at": "2026-12-10T02:24:54.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c3zxv2x24nlro?at_medium=RSS&at_campaign=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-1604881459",
+   "title": "武装集団が中等学校襲撃、生徒25人拉致 教師1人殺害 ナイジェリア中部",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 9.647,
+   "lon": 7.511,
+   "cat": "conflict",
+   "at": "2026-12-10T02:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666639",
+   "place": "ナイジェリア"
+  },
+  {
+   "id": "rss-1806212887",
+   "title": "インド南部でニパウイルス流行、少なくとも5人死亡 約700人隔離",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.783,
+   "lon": 76.679,
+   "cat": "conflict",
+   "at": "2026-12-10T01:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666635",
+   "place": "インド"
+  },
+  {
+   "id": "rss-2057247276",
+   "title": "イラン全土で9日が公休日に、米国の経済封鎖で燃料不足が深刻化",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.672,
+   "lon": 50.604,
+   "cat": "economy",
+   "at": "2026-12-10T01:21:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256124.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-4055627565",
+   "title": "米FBI長官、事前発表なしに異例のロシア訪問 民主党議員からは批判",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.166,
+   "lon": 37.322,
+   "cat": "diplomacy",
+   "at": "2026-12-10T01:03:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256122.html?ref=rss",
+   "place": "ロシア"
+  },
   {
    "id": "rss-1940728029",
    "title": "巨額汚職で元当局者に異例の死刑執行、中国",
@@ -350,18 +422,6 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-507859862",
-   "title": "北海道へのミサイル配備にロシア外務省「断じて容認できない」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.512,
-   "lon": 38.127,
-   "cat": "conflict",
-   "at": "2026-12-09T02:57:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88816",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-3335965077",
    "title": "女性客に服装規定守らせていない イラン警察、カフェ・飲食店の取り締まり開始",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -408,18 +468,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666400",
    "place": "フィリピン"
-  },
-  {
-   "id": "rss-3474593165",
-   "title": "米 ベッセント財務長官“イランGDP25％減”制裁の効果を強調",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 36.062,
-   "lon": 51.124,
-   "cat": "diplomacy",
-   "at": "2026-12-08T22:42:47.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736",
-   "place": "イラン"
   },
   {
    "id": "rss-3407335594",
@@ -672,42 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666253",
    "place": "東京"
-  },
-  {
-   "id": "rss-2721286344",
-   "title": "ベルギーの女性受刑者、15歳の娘と服を交換し脱走",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.833,
-   "lon": 5.089,
-   "cat": "other",
-   "at": "2026-12-08T02:31:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666227",
-   "place": "ベルギー"
-  },
-  {
-   "id": "rss-1692543082",
-   "title": "バンクシーが英俳優サー・マイケル・ケインを追悼、ロンドンに壁画",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.799,
-   "lon": -0.506,
-   "cat": "other",
-   "at": "2026-12-08T02:07:38.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cqvg23yvv4pjo?at_medium=RSS&at_campaign=rss",
-   "place": "ロンドン"
-  },
-  {
-   "id": "rss-1291627028",
-   "title": "バーナム氏、ウクライナへのミサイル追加供与を発表 ゼレンスキー氏は訪英し皇太子とも面会",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.725,
-   "lon": 30.048,
-   "cat": "conflict",
-   "at": "2026-12-08T01:54:08.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
   }
  ]
 }
