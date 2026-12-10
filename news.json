@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-10T04:50:15.149Z",
+ "updatedAt": "2026-12-10T06:49:40.899Z",
  "items": [
+  {
+   "id": "rss-3287475752",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.447,
+   "lon": 38.041,
+   "cat": "conflict",
+   "at": "2026-12-10T06:32:27.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73971",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3326824157",
+   "title": "NYネイルサロン経営者への襲撃、ヘイトクライムと認定 中国人男性の暴行死めぐるデモと同日",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.282,
+   "lon": 116.147,
+   "cat": "politics",
+   "at": "2026-12-10T05:56:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256144.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1972168103",
+   "title": "エヌビディア、フアンCEOの基本給を1ドルに 米政府から多額制裁金を科される恐れあると",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.558,
+   "lon": -76.658,
+   "cat": "diplomacy",
+   "at": "2026-12-10T05:14:28.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss",
+   "place": "アメリカ"
+  },
   {
    "id": "rss-2149259953",
    "title": "ロシア、日本人記者の勾留を3か月延長",
@@ -182,18 +218,6 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-3618637024",
-   "title": "米国務長官、ゼレンスキー氏を「恩知らず」と批判 G20に招待されずトランプ氏やゆで",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.134,
-   "lon": -77.49,
-   "cat": "other",
-   "at": "2026-12-09T23:02:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666601",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-3098771242",
    "title": "イスラエル ネタニヤフ首相退任可能性高まる 新政権信任投票へ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -252,18 +276,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de89310",
    "place": "韓国"
-  },
-  {
-   "id": "rss-4094614270",
-   "title": "ロシア拘束 北海道新聞記者の勾留延長 来年3月13日まで",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.232,
-   "lon": 37.754,
-   "cat": "other",
-   "at": "2026-12-09T15:49:37.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89305",
-   "place": "ロシア"
   },
   {
    "id": "rss-4052614742",
@@ -348,18 +360,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de89102",
    "place": "パキスタン"
-  },
-  {
-   "id": "rss-3295076310",
-   "title": "中国の宇宙探査機「天問2号」、小惑星からのサンプル採取に成功 映像公開",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.285,
-   "lon": 116.152,
-   "cat": "other",
-   "at": "2026-12-09T08:45:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35256079.html?ref=rss",
-   "place": "中国"
   },
   {
    "id": "rss-1416990792",
@@ -636,66 +636,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cr868dlw6dleo?at_medium=RSS&at_campaign=rss",
    "place": "マレーシア"
-  },
-  {
-   "id": "rss-3076806106",
-   "title": "16歳未満のSNS禁止、英国は2027年5月施行 保護者の9割が支持",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.342,
-   "lon": 0.408,
-   "cat": "other",
-   "at": "2026-12-08T06:48:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666302",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-509242019",
-   "title": "上海マラソン開催 スポーツブランドや観光業にも経済効果",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.642,
-   "lon": 121.18,
-   "cat": "economy",
-   "at": "2026-12-08T06:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666341",
-   "place": "上海"
-  },
-  {
-   "id": "rss-277796618",
-   "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走 ベルギー",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.095,
-   "lon": 3.838,
-   "cat": "other",
-   "at": "2026-12-08T05:52:45.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm4gn8g5p83eo?at_medium=RSS&at_campaign=rss",
-   "place": "ベルギー"
-  },
-  {
-   "id": "rss-4271781618",
-   "title": "ロンドン中心部にバンクシー新作 マイケル・ケインさんを追悼",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.994,
-   "lon": -0.056,
-   "cat": "other",
-   "at": "2026-12-08T05:51:31.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88297",
-   "place": "ロンドン"
-  },
-  {
-   "id": "rss-3084138341",
-   "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.064,
-   "lon": 0.036,
-   "cat": "other",
-   "at": "2026-12-08T05:34:31.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
   }
  ]
 }
