@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-11T21:10:57.908Z",
+ "updatedAt": "2026-12-11T22:34:18.791Z",
  "items": [
+  {
+   "id": "rss-1998703829",
+   "title": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.19,
+   "lon": 30.934,
+   "cat": "conflict",
+   "at": "2026-12-11T22:14:13.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
+   "place": "ウクライナ"
+  },
   {
    "id": "rss-1070741263",
    "title": "開発途上国の法制度の整備 支援のあり方を話し合う会議 東京",
@@ -264,18 +276,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666954",
    "place": "スペイン"
-  },
-  {
-   "id": "rss-1467771640",
-   "title": "プーチン氏、ウクライナ東部の制圧は「必然」 恒例の年末記者会見で主張",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.088,
-   "lon": 30.798,
-   "cat": "other",
-   "at": "2026-12-11T05:39:08.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c68x029284qxo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
   },
   {
    "id": "rss-418641474",
