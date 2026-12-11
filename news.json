@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-11T04:43:46.071Z",
+ "updatedAt": "2026-12-11T06:22:44.442Z",
  "items": [
+  {
+   "id": "rss-3243768474",
+   "title": "【解説】 アイゼンコット新政権が発足、イスラエルはどう変わるのか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.33,
+   "lon": 35.164,
+   "cat": "politics",
+   "at": "2026-12-11T05:45:42.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm4gny0wnx31o?at_medium=RSS&at_campaign=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-385233331",
+   "title": "意識のない交際相手を見知らぬ男にレイプさせたか、拘禁28年求刑 スペイン",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.859,
+   "lon": -3.876,
+   "cat": "other",
+   "at": "2026-12-11T05:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666954",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-1467771640",
+   "title": "プーチン氏、ウクライナ東部の制圧は「必然」 恒例の年末記者会見で主張",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.088,
+   "lon": 30.798,
+   "cat": "other",
+   "at": "2026-12-11T05:39:08.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c68x029284qxo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2089261698",
+   "title": "プーチン氏の年末恒例会見、国民は聞きたかったことが聞けたのか BBCロシア編集長が報告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.161,
+   "lon": 37.393,
+   "cat": "other",
+   "at": "2026-12-11T04:56:45.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/watch/c9zr5xez5vm1o?at_medium=RSS&at_campaign=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-418641474",
+   "title": "イラク国立博物館が一般公開再開、「ギルガメシュ叙事詩」の粘土板断片など展示",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.732,
+   "lon": 44.162,
+   "cat": "other",
+   "at": "2026-12-11T04:53:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666944",
+   "place": "イラク"
+  },
   {
    "id": "rss-317975760",
    "title": "ロシア、カリーニングラードに4万人超の兵員配備計画 ゼレンスキー氏警告「全面侵攻前のクリミアに類似」",
@@ -254,18 +314,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-1097950981",
-   "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.122,
-   "lon": 34.888,
-   "cat": "politics",
-   "at": "2026-12-10T20:32:21.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-1047471029",
    "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -275,18 +323,6 @@
    "at": "2026-12-10T20:19:41.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3094409912",
-   "title": "プーチン大統領 管理下の外国企業は“ウクライナ軍を支援”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.899,
-   "lon": 30.357,
-   "cat": "politics",
-   "at": "2026-12-10T13:27:04.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89811",
    "place": "ウクライナ"
   },
   {
@@ -432,18 +468,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666749",
    "place": "上海"
-  },
-  {
-   "id": "rss-2149259953",
-   "title": "ロシア、日本人記者の勾留を3か月延長",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.53,
-   "lon": 38.151,
-   "cat": "other",
-   "at": "2026-12-10T04:41:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666710",
-   "place": "ロシア"
   },
   {
    "id": "rss-1654228578",
@@ -684,18 +708,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35256078.html?ref=rss",
    "place": "スイス"
-  },
-  {
-   "id": "rss-3447671071",
-   "title": "中ロ戦略安全保障協議が北京で開催",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.426,
-   "lon": 116.53,
-   "cat": "diplomacy",
-   "at": "2026-12-09T05:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666521",
-   "place": "北京"
   }
  ]
 }
