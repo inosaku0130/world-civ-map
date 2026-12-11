@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-11T08:23:25.090Z",
+ "updatedAt": "2026-12-11T10:09:42.923Z",
  "items": [
+  {
+   "id": "rss-1232710642",
+   "title": "【分析】ホワイトハウスが抱える「ナタリー・ハープ」問題 病歴に疑念、FRBに利下げ要求も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.134,
+   "lon": -77.49,
+   "cat": "other",
+   "at": "2026-12-11T08:51:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256226.html?ref=rss",
+   "place": "ワシントン"
+  },
   {
    "id": "rss-2516579324",
    "title": "中国、日本の長射程ミサイル配備に「深い懸念」",
@@ -350,6 +362,18 @@
    "place": "イスラエル"
   },
   {
+   "id": "rss-1600943392",
+   "title": "イスラエル新首相にアイゼンコット氏 ネタニヤフ氏が退陣",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.357,
+   "lon": 35.278,
+   "cat": "politics",
+   "at": "2026-12-11T01:18:52.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c8dx1d46dkg5o?at_medium=RSS&at_campaign=rss",
+   "place": "イスラエル"
+  },
+  {
    "id": "rss-2904032831",
    "title": "米F16墜落、敵機と誤認し友軍機を「ロックオン」か 過密状態のホルムズ海峡上空にひそむリスク浮き彫り",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -408,18 +432,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256186.html?ref=rss",
    "place": "コロンビア"
-  },
-  {
-   "id": "rss-3690756759",
-   "title": "イスラエルで政権交代、アイゼンコット新政権が発足 ネタニヤフ氏は退陣",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.513,
-   "lon": 35.486,
-   "cat": "politics",
-   "at": "2026-12-10T23:26:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256185.html?ref=rss",
-   "place": "イスラエル"
   },
   {
    "id": "rss-779642943",
@@ -708,18 +720,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de89293",
    "place": "オーストラリア"
-  },
-  {
-   "id": "rss-1124432074",
-   "title": "ホワイトハウスのチャン広報部長が来年1月に退任、「とても優れた人物」とトランプ氏",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.007,
-   "lon": -77.659,
-   "cat": "other",
-   "at": "2026-12-09T11:53:24.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c3vg2zjr27z1o?at_medium=RSS&at_campaign=rss",
-   "place": "ワシントン"
   }
  ]
 }
