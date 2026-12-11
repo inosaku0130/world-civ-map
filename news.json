@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-11T10:09:42.923Z",
+ "updatedAt": "2026-12-11T11:54:22.388Z",
  "items": [
+  {
+   "id": "rss-2866357571",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月11日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.028,
+   "lon": 37.138,
+   "cat": "conflict",
+   "at": "2026-12-11T11:11:48.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74038",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3211517284",
+   "title": "イスラエル新政権始動 連立拡大し政権運営安定できるか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.658,
+   "lon": 34.08,
+   "cat": "politics",
+   "at": "2026-12-11T10:19:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90393",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-3177962046",
+   "title": "中国 習主席がG20出席へ 米中首脳会談の見通し",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.001,
+   "lon": 115.696,
+   "cat": "diplomacy",
+   "at": "2026-12-11T10:17:39.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395",
+   "place": "中国"
+  },
   {
    "id": "rss-1232710642",
    "title": "【分析】ホワイトハウスが抱える「ナタリー・ハープ」問題 病歴に疑念、FRBに利下げ要求も",
@@ -110,18 +146,6 @@
    "place": "中国"
   },
   {
-   "id": "rss-4028794566",
-   "title": "【三里河中国経済観察】海外企業の生産拠点、中国回帰の動き",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.818,
-   "lon": 117.053,
-   "cat": "economy",
-   "at": "2026-12-11T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666746",
-   "place": "中国"
-  },
-  {
    "id": "rss-2851145966",
    "title": "米下院、対イラン戦争の終結求める決議可決 トランプ氏に反発",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -204,18 +228,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c68x029284qxo?at_medium=RSS&at_campaign=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-2089261698",
-   "title": "プーチン氏の年末恒例会見、国民は聞きたかったことが聞けたのか BBCロシア編集長が報告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.161,
-   "lon": 37.393,
-   "cat": "other",
-   "at": "2026-12-11T04:56:45.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/watch/c9zr5xez5vm1o?at_medium=RSS&at_campaign=rss",
-   "place": "ロシア"
   },
   {
    "id": "rss-418641474",
@@ -359,18 +371,6 @@
    "at": "2026-12-11T01:29:00.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-1600943392",
-   "title": "イスラエル新首相にアイゼンコット氏 ネタニヤフ氏が退陣",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.357,
-   "lon": 35.278,
-   "cat": "politics",
-   "at": "2026-12-11T01:18:52.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c8dx1d46dkg5o?at_medium=RSS&at_campaign=rss",
    "place": "イスラエル"
   },
   {
