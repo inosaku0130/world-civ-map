@@ -1,6 +1,162 @@
 {
- "updatedAt": "2026-12-11T06:22:44.442Z",
+ "updatedAt": "2026-12-11T08:23:25.090Z",
  "items": [
+  {
+   "id": "rss-2516579324",
+   "title": "中国、日本の長射程ミサイル配備に「深い懸念」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.916,
+   "lon": 117.182,
+   "cat": "conflict",
+   "at": "2026-12-11T08:12:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666995",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2119091806",
+   "title": "ウクライナがロシア都市を攻撃、14人死亡 南部タガンログ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.352,
+   "lon": 31.227,
+   "cat": "conflict",
+   "at": "2026-12-11T07:59:13.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cme87kpr71kwo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2601024900",
+   "title": "ギャングの拷問場か、エクアドルの施設でワニ10匹発見 被害者を消し去る目的？",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -1.819,
+   "lon": -78.087,
+   "cat": "other",
+   "at": "2026-12-11T07:50:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/fringe/35256222.html?ref=rss",
+   "place": "エクアドル"
+  },
+  {
+   "id": "rss-1627298821",
+   "title": "パテルFBI長官、予告なしにロシア訪問 米政府が認める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.344,
+   "lon": 37.826,
+   "cat": "diplomacy",
+   "at": "2026-12-11T07:40:31.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c933gyy1jnlno?at_medium=RSS&at_campaign=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2784874133",
+   "title": "アウベス、無罪確定を歓迎 性的暴行事件でスペイン最高裁",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.96,
+   "lon": -3.818,
+   "cat": "other",
+   "at": "2026-12-11T07:33:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666989",
+   "place": "スペイン"
+  },
+  {
+   "id": "rss-4076214810",
+   "title": "核戦力・ウクライナ情勢・メラニア夫人、プーチン氏が年末会見で語ったこと",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.855,
+   "lon": 30.565,
+   "cat": "other",
+   "at": "2026-12-11T07:03:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256221.html?ref=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2851984609",
+   "title": "ドイツの極右州政権、公共放送との契約解除に着手 リベラル派寄りに偏向と非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.924,
+   "lon": 13.178,
+   "cat": "politics",
+   "at": "2026-12-11T07:01:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666985",
+   "place": "ドイツ"
+  },
+  {
+   "id": "rss-4045572185",
+   "title": "中国・内モンゴルで「睡眠大会」 37時間超で4人が同時優勝",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.718,
+   "lon": 116.995,
+   "cat": "other",
+   "at": "2026-12-11T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666747",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4028794566",
+   "title": "【三里河中国経済観察】海外企業の生産拠点、中国回帰の動き",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.818,
+   "lon": 117.053,
+   "cat": "economy",
+   "at": "2026-12-11T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666746",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2851145966",
+   "title": "米下院、対イラン戦争の終結求める決議可決 トランプ氏に反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.966,
+   "lon": 50.996,
+   "cat": "conflict",
+   "at": "2026-12-11T06:56:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666975",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-1451678863",
+   "title": "学際科学ランキング発表、香港大学が世界トップ10入り",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.788,
+   "lon": 114.032,
+   "cat": "other",
+   "at": "2026-12-11T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666518",
+   "place": "香港"
+  },
+  {
+   "id": "rss-2627833933",
+   "title": "韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.221,
+   "lon": 127.276,
+   "cat": "politics",
+   "at": "2026-12-11T06:41:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90170",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-2884554109",
+   "title": "日本、北海道に長射程ミサイル配備「相手に攻撃を思いとどまらせる抑止力」 ロシア反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.281,
+   "lon": 37.82,
+   "cat": "conflict",
+   "at": "2026-12-11T06:15:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666963",
+   "place": "ロシア"
+  },
   {
    "id": "rss-3243768474",
    "title": "【解説】 アイゼンコット新政権が発足、イスラエルはどう変わるのか",
@@ -74,18 +230,6 @@
    "place": "クリミア"
   },
   {
-   "id": "rss-368308617",
-   "title": "中国軍パイロットに無許可で戦闘訓練、エクアドル空軍元操縦士を逮捕",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.904,
-   "lon": 115.643,
-   "cat": "conflict",
-   "at": "2026-12-11T04:22:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666941",
-   "place": "中国"
-  },
-  {
    "id": "rss-1899045682",
    "title": "イラク政府が「GTA6」の販売禁止、「公序良俗」守るため",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -96,18 +240,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/showbiz/35256212.html?ref=rss",
    "place": "イラク"
-  },
-  {
-   "id": "rss-384100498",
-   "title": "中国側への軍事情報売却を共謀、元米兵に拘禁5年10月",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.346,
-   "lon": 116.157,
-   "cat": "conflict",
-   "at": "2026-12-11T03:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666926",
-   "place": "中国"
   },
   {
    "id": "rss-1898607440",
@@ -170,18 +302,6 @@
    "place": "ドイツ"
   },
   {
-   "id": "rss-3346299022",
-   "title": "ウクライナ国立歌劇場 攻撃後初の公演も警報で途中終了",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.216,
-   "lon": 30.97,
-   "cat": "conflict",
-   "at": "2026-12-11T02:07:24.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89933",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-43172003",
    "title": "プーチン氏、フランスとの関係「完全修復」に意欲 次期大統領に反ロシア言説の放棄期待",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -218,6 +338,18 @@
    "place": "デンマーク"
   },
   {
+   "id": "rss-1097950981",
+   "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.122,
+   "lon": 34.888,
+   "cat": "politics",
+   "at": "2026-12-11T01:29:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
+   "place": "イスラエル"
+  },
+  {
    "id": "rss-2904032831",
    "title": "米F16墜落、敵機と誤認し友軍機を「ロックオン」か 過密状態のホルムズ海峡上空にひそむリスク浮き彫り",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -228,18 +360,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256168.html?ref=rss",
    "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-91533384",
-   "title": "エヌビディアCEO、AIシステム供給方法を抜本見直しへ 中国への横流し防止で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.084,
-   "lon": 115.883,
-   "cat": "other",
-   "at": "2026-12-11T01:02:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666858",
-   "place": "中国"
   },
   {
    "id": "rss-4269057347",
@@ -302,30 +422,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-42186265",
-   "title": "イスラエル新首相にアイゼンコット氏、ネタニヤフ氏退陣 国内の分断克服と国際的地位回復へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.954,
-   "lon": 34.396,
-   "cat": "politics",
-   "at": "2026-12-10T22:57:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666831",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-1047471029",
-   "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.973,
-   "lon": 30.379,
-   "cat": "conflict",
-   "at": "2026-12-10T20:19:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-779642943",
    "title": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -360,18 +456,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89816",
    "place": "韓国"
-  },
-  {
-   "id": "rss-4094614270",
-   "title": "ロシア拘束の北海道新聞記者「元気です」 来年3月まで勾留延長",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.232,
-   "lon": 37.754,
-   "cat": "other",
-   "at": "2026-12-10T10:24:07.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89305",
-   "place": "ロシア"
   },
   {
    "id": "rss-2474690757",
@@ -432,18 +516,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666752",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3287475752",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.447,
-   "lon": 38.041,
-   "cat": "conflict",
-   "at": "2026-12-10T06:32:27.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de73971",
-   "place": "ロシア"
   },
   {
    "id": "rss-1972168103",
@@ -648,66 +720,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c3vg2zjr27z1o?at_medium=RSS&at_campaign=rss",
    "place": "ワシントン"
-  },
-  {
-   "id": "rss-2790318718",
-   "title": "サウジアラビア首都の高層ビルにフーシ派攻撃か 13人けが",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.992,
-   "lon": 46.294,
-   "cat": "conflict",
-   "at": "2026-12-09T09:01:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89042",
-   "place": "サウジアラビア"
-  },
-  {
-   "id": "rss-485673325",
-   "title": "パキスタンとアフガニスタンが攻撃の応酬 対立の激化懸念",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.198,
-   "lon": 73.245,
-   "cat": "conflict",
-   "at": "2026-12-09T08:57:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89102",
-   "place": "パキスタン"
-  },
-  {
-   "id": "rss-3380413500",
-   "title": "アサド政権崩壊から2年、シリア各地で大規模な祝賀集会",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.803,
-   "lon": 35.842,
-   "cat": "politics",
-   "at": "2026-12-09T08:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666555",
-   "place": "シリア"
-  },
-  {
-   "id": "rss-1888896254",
-   "title": "イラン、9日を全国的な「祝日」に インフル流行と燃料不足で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 36.182,
-   "lon": 51.208,
-   "cat": "other",
-   "at": "2026-12-09T07:28:31.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/crvg2zpv87vxo?at_medium=RSS&at_campaign=rss",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-1699039863",
-   "title": "融解するスイスの氷河、ミイラ化した遺体見つかる 指に刻印入りの金の指輪、謎解明の手がかりに？",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 46.44,
-   "lon": 7.532,
-   "cat": "other",
-   "at": "2026-12-09T07:02:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35256078.html?ref=rss",
-   "place": "スイス"
   }
  ]
 }
