@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T18:26:45.010Z",
+ "updatedAt": "2026-12-11T19:57:27.370Z",
  "items": [
   {
    "id": "rss-911536268",
@@ -684,18 +684,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666609",
    "place": "ドイツ"
-  },
-  {
-   "id": "rss-3115548861",
-   "title": "プーチン大統領 ドネツク州の制圧「最優先の課題」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.469,
-   "lon": 37.587,
-   "cat": "politics",
-   "at": "2026-12-09T19:40:15.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89346",
-   "place": "ドネツク"
   }
  ]
 }
