@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-12T00:46:39.195Z",
+ "updatedAt": "2026-12-12T02:38:22.803Z",
  "items": [
+  {
+   "id": "rss-1214892070",
+   "title": "ウクライナでバス2台などに攻撃、計29人死亡 ゼレンスキー氏は「狂気」と非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.976,
+   "lon": 30.65,
+   "cat": "conflict",
+   "at": "2026-12-12T02:29:18.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cqrmgr7wjmpxo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-613052281",
+   "title": "ナポレオンの剣、5.5億円で落札 フランス国外への持ち出しは禁止",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.316,
+   "lon": 2.464,
+   "cat": "other",
+   "at": "2026-12-12T02:28:14.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cqrmgr7jlz9do?at_medium=RSS&at_campaign=rss",
+   "place": "フランス"
+  },
+  {
+   "id": "rss-1589581874",
+   "title": "英極右に広がる「キリスト教ナショナリズム」、英国国教会が反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.542,
+   "lon": -0.848,
+   "cat": "other",
+   "at": "2026-12-12T02:16:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667033",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-657096959",
+   "title": "生後11日の新生児が寒さで死亡、冬の嵐でテントや避難施設が浸水 ガザ地区",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 32.07,
+   "lon": 34.468,
+   "cat": "conflict",
+   "at": "2026-12-12T02:11:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256255.html?ref=rss",
+   "place": "ガザ"
+  },
+  {
+   "id": "rss-1606359493",
+   "title": "コンゴ民主共和国のエボラ感染者数1万3000人超、致死率は約50％",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -2.661,
+   "lon": 23.207,
+   "cat": "disaster",
+   "at": "2026-12-12T02:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667032",
+   "place": "コンゴ民主共和国"
+  },
+  {
+   "id": "rss-1572804255",
+   "title": "入管施設で死亡のスリランカ人女性、国に賠償命令 名古屋地裁",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 7.529,
+   "lon": 81.36,
+   "cat": "conflict",
+   "at": "2026-12-12T01:36:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667030",
+   "place": "スリランカ"
+  },
+  {
+   "id": "rss-1606212398",
+   "title": "エリトリア、英国の訪問ビザ発給停止を非難 難民呼び寄せているのは英国の「誤った政策」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 15.36,
+   "lon": 39.682,
+   "cat": "diplomacy",
+   "at": "2026-12-12T01:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667028",
+   "place": "エリトリア"
+  },
   {
    "id": "rss-1505546684",
    "title": "メルツ独首相と極右州首相、初会談でウクライナ支援めぐり対立",
@@ -48,18 +132,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3667021",
    "place": "イギリス"
-  },
-  {
-   "id": "rss-1998703829",
-   "title": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.19,
-   "lon": 30.934,
-   "cat": "conflict",
-   "at": "2026-12-11T22:14:13.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
-   "place": "ウクライナ"
   },
   {
    "id": "rss-1070741263",
@@ -648,42 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666688",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-1838929482",
-   "title": "EU、鶏のケージ飼いと雄ひよこの殺処分禁止へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.046,
-   "lon": 3.849,
-   "cat": "other",
-   "at": "2026-12-10T03:19:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666687",
-   "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-1604881459",
-   "title": "武装集団が中等学校襲撃、生徒25人拉致 教師1人殺害 ナイジェリア中部",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 9.647,
-   "lon": 7.511,
-   "cat": "conflict",
-   "at": "2026-12-10T02:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666639",
-   "place": "ナイジェリア"
-  },
-  {
-   "id": "rss-1806212887",
-   "title": "インド南部でニパウイルス流行、少なくとも5人死亡 約700人隔離",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 28.783,
-   "lon": 76.679,
-   "cat": "conflict",
-   "at": "2026-12-10T01:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666635",
-   "place": "インド"
   }
  ]
 }
