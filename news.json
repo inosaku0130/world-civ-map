@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-12T04:16:15.852Z",
+ "updatedAt": "2026-12-12T05:58:57.426Z",
  "items": [
+  {
+   "id": "rss-576499590",
+   "title": "南アフリカ産チェリー 初めて中国市場に参入",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -26.174,
+   "lon": 28.387,
+   "cat": "economy",
+   "at": "2026-12-12T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666351",
+   "place": "南アフリカ"
+  },
+  {
+   "id": "rss-1521338565",
+   "title": "ポーランド、公的医療部門の医師の報酬に上限 月額最低賃金の16倍まで",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.69,
+   "lon": 21.128,
+   "cat": "other",
+   "at": "2026-12-12T05:46:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667047",
+   "place": "ポーランド"
+  },
+  {
+   "id": "rss-593277209",
+   "title": "中国の兵馬俑展示 オーストラリア国立博物館で開幕",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.875,
+   "lon": 115.605,
+   "cat": "other",
+   "at": "2026-12-12T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666350",
+   "place": "中国"
+  },
+  {
+   "id": "rss-626685352",
+   "title": "主径間580メートルの鋼アーチ橋 本体工事が終了 中国重慶",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 29.788,
+   "lon": 106.092,
+   "cat": "other",
+   "at": "2026-12-12T05:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666348",
+   "place": "重慶"
+  },
+  {
+   "id": "rss-2161263064",
+   "title": "中国東部で国内最古・最深の沿岸貝塚遺跡を発見",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.473,
+   "lon": 116.592,
+   "cat": "other",
+   "at": "2026-12-12T05:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666119",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2127707826",
+   "title": "中国のエンボディドAIモデルが世界1位の快挙",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.352,
+   "lon": 116.43,
+   "cat": "other",
+   "at": "2026-12-12T05:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666117",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1504560946",
+   "title": "ポーランド、夜間の酒類販売禁止へ 広告や販促も規制",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 52.414,
+   "lon": 20.493,
+   "cat": "other",
+   "at": "2026-12-12T05:07:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667046",
+   "place": "ポーランド"
+  },
+  {
+   "id": "rss-1454228089",
+   "title": "ウクライナ南部のバス攻撃で25人死亡、キーウでは車爆弾で軍高官ら4人犠牲",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.179,
+   "lon": 30.997,
+   "cat": "conflict",
+   "at": "2026-12-12T04:12:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667043",
+   "place": "キーウ"
+  },
   {
    "id": "rss-3165039846",
    "title": "イスラエル新首相を歓迎するトランプ氏、ネタニヤフ氏に嫌気",
@@ -218,18 +314,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-3177962046",
-   "title": "中国 習主席がG20出席へ 米中首脳会談の見通し",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.001,
-   "lon": 115.696,
-   "cat": "diplomacy",
-   "at": "2026-12-11T10:17:39.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395",
-   "place": "中国"
-  },
-  {
    "id": "rss-1232710642",
    "title": "【分析】ホワイトハウスが抱える「ナタリー・ハープ」問題 病歴に疑念、FRBに利下げ要求も",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -240,18 +324,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256226.html?ref=rss",
    "place": "ワシントン"
-  },
-  {
-   "id": "rss-2516579324",
-   "title": "中国、日本の長射程ミサイル配備に「深い懸念」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.916,
-   "lon": 117.182,
-   "cat": "conflict",
-   "at": "2026-12-11T08:12:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666995",
-   "place": "中国"
   },
   {
    "id": "rss-2601024900",
@@ -300,18 +372,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666985",
    "place": "ドイツ"
-  },
-  {
-   "id": "rss-4045572185",
-   "title": "中国・内モンゴルで「睡眠大会」 37時間超で4人が同時優勝",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.718,
-   "lon": 116.995,
-   "cat": "other",
-   "at": "2026-12-11T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666747",
-   "place": "中国"
   },
   {
    "id": "rss-2851145966",
@@ -660,42 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666786",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-4129607375",
-   "title": "米中央軍司令官、対イラン開戦前に「もっと綿密な計画」必要と大統領顧問らに警告していた NYT報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.31,
-   "lon": 51.721,
-   "cat": "politics",
-   "at": "2026-12-10T06:58:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666752",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-1972168103",
-   "title": "エヌビディア、フアンCEOの基本給を1ドルに 米政府から多額制裁金を科される恐れあると",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.558,
-   "lon": -76.658,
-   "cat": "diplomacy",
-   "at": "2026-12-10T05:14:28.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-4213348375",
-   "title": "ショッピングに最適な世界の都市 上海が首位、東京は3位",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.876,
-   "lon": 121.836,
-   "cat": "other",
-   "at": "2026-12-10T05:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666749",
-   "place": "上海"
   }
  ]
 }
