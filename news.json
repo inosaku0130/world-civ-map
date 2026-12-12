@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-12T05:58:57.426Z",
+ "updatedAt": "2026-12-12T07:34:22.977Z",
  "items": [
+  {
+   "id": "rss-3635465654",
+   "title": "マレーシアからの送還第2陣、1450人がミャンマー到着",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 3.207,
+   "lon": 101.018,
+   "cat": "other",
+   "at": "2026-12-12T07:16:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667051",
+   "place": "マレーシア"
+  },
+  {
+   "id": "rss-4196570756",
+   "title": "スマホでわずか4日間撮影 中国の大学生が映画祭に入選",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.587,
+   "lon": 116.821,
+   "cat": "other",
+   "at": "2026-12-12T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666748",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3652243273",
+   "title": "イスラエル軍、新婚のパレスチナ人男性を殺害 新首相就任の数時間後",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.175,
+   "lon": 35.035,
+   "cat": "conflict",
+   "at": "2026-12-12T06:46:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667050",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-1538116184",
+   "title": "駐米イスラエル大使が辞任表明、ネタニヤフ氏退陣受け 入植地拡大推進派",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.093,
+   "lon": 34.659,
+   "cat": "diplomacy",
+   "at": "2026-12-12T06:25:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667048",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-1848985186",
+   "title": "米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.848,
+   "lon": -76.347,
+   "cat": "other",
+   "at": "2026-12-12T06:14:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-3732596404",
+   "title": "「国際多言語コーパス構築・活用連盟」が上海で発足 愛知学院大学など12大学が参加",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.352,
+   "lon": 120.872,
+   "cat": "other",
+   "at": "2026-12-12T06:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3666542",
+   "place": "上海"
+  },
   {
    "id": "rss-576499590",
    "title": "南アフリカ産チェリー 初めて中国市場に参入",
@@ -59,18 +131,6 @@
    "at": "2026-12-12T05:20:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666119",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2127707826",
-   "title": "中国のエンボディドAIモデルが世界1位の快挙",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.352,
-   "lon": 116.43,
-   "cat": "other",
-   "at": "2026-12-12T05:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666117",
    "place": "中国"
   },
   {
@@ -302,18 +362,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-3211517284",
-   "title": "イスラエル新政権始動 連立拡大し政権運営安定できるか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.658,
-   "lon": 34.08,
-   "cat": "politics",
-   "at": "2026-12-11T10:19:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90393",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-1232710642",
    "title": "【分析】ホワイトハウスが抱える「ナタリー・ハープ」問題 病歴に疑念、FRBに利下げ要求も",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -420,18 +468,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666963",
    "place": "ロシア"
-  },
-  {
-   "id": "rss-3243768474",
-   "title": "【解説】 アイゼンコット新政権が発足、イスラエルはどう変わるのか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.33,
-   "lon": 35.164,
-   "cat": "politics",
-   "at": "2026-12-11T05:45:42.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm4gny0wnx31o?at_medium=RSS&at_campaign=rss",
-   "place": "イスラエル"
   },
   {
    "id": "rss-385233331",
@@ -684,42 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666808",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-2525023614",
-   "title": "子どもに性的暴行、男にむち打ち200回 インドネシア・アチェ州",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -6.705,
-   "lon": 107.015,
-   "cat": "other",
-   "at": "2026-12-10T09:28:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666805",
-   "place": "インドネシア"
-  },
-  {
-   "id": "rss-2611074231",
-   "title": "北朝鮮 弾道ミサイルの可能性があるもの発射 被害確認されず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.9,
-   "lon": 126.352,
-   "cat": "conflict",
-   "at": "2026-12-10T08:37:01.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-4026823090",
-   "title": "EU、中国との貿易戦争に備え新たな対抗措置を提案",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.626,
-   "lon": 4.812,
-   "cat": "conflict",
-   "at": "2026-12-10T07:41:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666786",
-   "place": "EU（ブリュッセル）"
   }
  ]
 }
