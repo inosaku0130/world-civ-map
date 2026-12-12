@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-11T23:46:09.543Z",
+ "updatedAt": "2026-12-12T00:46:39.195Z",
  "items": [
+  {
+   "id": "rss-1505546684",
+   "title": "メルツ独首相と極右州首相、初会談でウクライナ支援めぐり対立",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.734,
+   "lon": 30.061,
+   "cat": "diplomacy",
+   "at": "2026-12-12T00:24:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667026",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1845389143",
+   "title": "ウクライナとロシア、一時停戦を支持 クリスマスと新年に合わせトランプ氏が働きかけ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.607,
+   "lon": 29.968,
+   "cat": "conflict",
+   "at": "2026-12-12T00:19:34.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c5wy4mxjrmnzo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
   {
    "id": "rss-4213099274",
    "title": "韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出",
@@ -146,18 +170,6 @@
    "place": "中国"
   },
   {
-   "id": "rss-2119091806",
-   "title": "ウクライナがロシア都市を攻撃、14人死亡 南部タガンログ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.352,
-   "lon": 31.227,
-   "cat": "conflict",
-   "at": "2026-12-11T07:59:13.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cme87kpr71kwo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-2601024900",
    "title": "ギャングの拷問場か、エクアドルの施設でワニ10匹発見 被害者を消し去る目的？",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -192,18 +204,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666989",
    "place": "スペイン"
-  },
-  {
-   "id": "rss-4076214810",
-   "title": "核戦力・ウクライナ情勢・メラニア夫人、プーチン氏が年末会見で語ったこと",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.855,
-   "lon": 30.565,
-   "cat": "other",
-   "at": "2026-12-11T07:03:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256221.html?ref=rss",
-   "place": "ウクライナ"
   },
   {
    "id": "rss-2851984609",
@@ -684,18 +684,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3666635",
    "place": "インド"
-  },
-  {
-   "id": "rss-2163537712",
-   "title": "コロンビアでドローン攻撃、1人死亡 大統領「私が標的だった」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 4.199,
-   "lon": -73.913,
-   "cat": "conflict",
-   "at": "2026-12-09T23:49:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256119.html?ref=rss",
-   "place": "コロンビア"
   }
  ]
 }
