@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-12T12:39:39.547Z",
+ "updatedAt": "2026-12-12T14:05:46.290Z",
  "items": [
+  {
+   "id": "rss-3678955075",
+   "title": "セルビア大規模爆発で7人死亡、1300人超負傷 警察発表",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 44.169,
+   "lon": 19.974,
+   "cat": "conflict",
+   "at": "2026-12-12T12:59:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256264.html?ref=rss",
+   "place": "セルビア"
+  },
+  {
+   "id": "rss-2992397627",
+   "title": "イランが米国の支援提案を拒否「侮辱だ」 米報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.181,
+   "lon": 51.283,
+   "cat": "other",
+   "at": "2026-12-12T12:49:36.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696",
+   "place": "イラン"
+  },
   {
    "id": "rss-3965520180",
    "title": "紛失した預け荷物、追跡タグが突き止めた先は集合住宅 航空会社は違う説明 23年米国",
@@ -35,18 +59,6 @@
    "at": "2026-12-12T08:09:00.000Z",
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256262.html?ref=rss",
-   "place": "セルビア"
-  },
-  {
-   "id": "rss-3618688035",
-   "title": "セルビアの火薬工場で爆発、約300人負傷 周辺住民に避難命令",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.312,
-   "lon": 20.088,
-   "cat": "other",
-   "at": "2026-12-12T08:04:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667052",
    "place": "セルビア"
   },
   {
@@ -708,18 +720,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256191.html?ref=rss",
    "place": "エリトリア"
-  },
-  {
-   "id": "rss-2128160763",
-   "title": "ネタニヤフ氏の首相退陣、テルアビブでは歓喜に沸く人々の姿 イスラエル",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 32.511,
-   "lon": 34.516,
-   "cat": "politics",
-   "at": "2026-12-11T00:19:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256189.html?ref=rss",
-   "place": "テルアビブ"
   }
  ]
 }
