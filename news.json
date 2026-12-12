@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-12T10:27:24.866Z",
+ "updatedAt": "2026-12-12T12:39:39.547Z",
  "items": [
+  {
+   "id": "rss-3965520180",
+   "title": "紛失した預け荷物、追跡タグが突き止めた先は集合住宅 航空会社は違う説明 23年米国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.362,
+   "lon": -76.918,
+   "cat": "other",
+   "at": "2026-12-12T12:26:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/business/35256263.html?ref=rss",
+   "place": "アメリカ"
+  },
   {
    "id": "rss-2641053366",
    "title": "セルビア 防衛産業工場で大規模な爆発 死傷者多数か",
@@ -708,18 +720,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256189.html?ref=rss",
    "place": "テルアビブ"
-  },
-  {
-   "id": "rss-954003472",
-   "title": "コロンビア大統領の「暗殺未遂」、米国が容疑者追跡を支援へ ヘグセス国防長官",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 4.202,
-   "lon": -73.908,
-   "cat": "politics",
-   "at": "2026-12-10T23:52:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256186.html?ref=rss",
-   "place": "コロンビア"
   }
  ]
 }
