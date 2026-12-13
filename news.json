@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-12T23:24:41.670Z",
+ "updatedAt": "2026-12-13T00:30:50.742Z",
  "items": [
+  {
+   "id": "rss-1573642898",
+   "title": "イスラエル軍攻撃で死亡の妊婦から赤ちゃん救出 ガザ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.241,
+   "lon": 34.963,
+   "cat": "conflict",
+   "at": "2026-12-13T00:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667082",
+   "place": "ガザ"
+  },
+  {
+   "id": "rss-1253854946",
+   "title": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.462,
+   "lon": 38.062,
+   "cat": "diplomacy",
+   "at": "2026-12-12T22:44:40.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+   "place": "ロシア"
+  },
   {
    "id": "rss-3937756986",
    "title": "トランプ氏、プーチン氏はウクライナ戦争をこれ以上激化させないと自信",
@@ -62,15 +86,15 @@
    "place": "EU（ブリュッセル）"
   },
   {
-   "id": "rss-3678955075",
-   "title": "セルビア大規模爆発で7人死亡、1300人超負傷 警察発表",
+   "id": "rss-2641053366",
+   "title": "セルビアで工場爆発 “7人死亡 約1300人けが” ロイター通信",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.169,
-   "lon": 19.974,
+   "lat": 44.734,
+   "lon": 20.651,
    "cat": "conflict",
-   "at": "2026-12-12T12:59:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256264.html?ref=rss",
+   "at": "2026-12-12T13:10:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
    "place": "セルビア"
   },
   {
@@ -482,18 +506,6 @@
    "place": "エクアドル"
   },
   {
-   "id": "rss-1627298821",
-   "title": "パテルFBI長官、予告なしにロシア訪問 米政府が認める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.344,
-   "lon": 37.826,
-   "cat": "diplomacy",
-   "at": "2026-12-11T07:40:31.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c933gyy1jnlno?at_medium=RSS&at_campaign=rss",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-2784874133",
    "title": "アウベス、無罪確定を歓迎 性的暴行事件でスペイン最高裁",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -708,18 +720,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256168.html?ref=rss",
    "place": "ホルムズ海峡"
-  },
-  {
-   "id": "rss-4269057347",
-   "title": "メキシコで市長選立候補予定者が射殺される 9月に殺害された娘に代わって出馬するはずが",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 18.938,
-   "lon": -98.948,
-   "cat": "conflict",
-   "at": "2026-12-11T00:48:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3666851",
-   "place": "メキシコ"
   }
  ]
 }
