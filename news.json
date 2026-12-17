@@ -1,6 +1,222 @@
 {
- "updatedAt": "2026-12-17T01:24:04.431Z",
+ "updatedAt": "2026-12-17T07:31:10.171Z",
  "items": [
+  {
+   "id": "rss-3051058475",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月17日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.586,
+   "lon": 38.15,
+   "cat": "conflict",
+   "at": "2026-12-17T07:06:55.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74045",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3111862285",
+   "title": "【三里河中国経済観察】AI活用で中国・義烏の海外受注が再び拡大",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.248,
+   "lon": 116.026,
+   "cat": "economy",
+   "at": "2026-12-17T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667465",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2316271418",
+   "title": "ネパール当局、8月に起きた大規模土石流の死者・行方不明者数を下方修正 4627人に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.734,
+   "lon": 83.501,
+   "cat": "other",
+   "at": "2026-12-17T06:54:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667891",
+   "place": "ネパール"
+  },
+  {
+   "id": "rss-2893753238",
+   "title": "日本の動画クリエーターも注目 中国の「生きた古城」平遥",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.714,
+   "lon": 116.914,
+   "cat": "other",
+   "at": "2026-12-17T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667468",
+   "place": "中国"
+  },
+  {
+   "id": "rss-940424276",
+   "title": "重要鉱物の脱中国依存を目指すトランプ氏、遠く離れた砂漠で計画に打撃",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.856,
+   "lon": 117.179,
+   "cat": "other",
+   "at": "2026-12-17T06:17:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256519.html?ref=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2166111490",
+   "title": "欧州消費者団体、ノルウェーサーモンの販売禁止を要求 養殖場の衝撃的映像受け",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 59.413,
+   "lon": 10.849,
+   "cat": "other",
+   "at": "2026-12-17T05:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667868",
+   "place": "ノルウェー"
+  },
+  {
+   "id": "rss-2860777774",
+   "title": "ウクライナとロシア、最大規模の捕虜交換 米特使が立ち会う",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.905,
+   "lon": 30.555,
+   "cat": "other",
+   "at": "2026-12-17T05:00:37.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6z744wqz4y2o?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-68762020",
+   "title": "EU首脳、ゼレンスキー氏への支持表明 トランプ氏の批判受け",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.972,
+   "lon": 3.752,
+   "cat": "diplomacy",
+   "at": "2026-12-17T04:46:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667857",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-102317258",
+   "title": "ハマス襲撃の生存者、宝くじで7.6億円当せん 10分の1を「善行」に使うと約束 イスラエル",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.139,
+   "lon": 34.987,
+   "cat": "other",
+   "at": "2026-12-17T04:23:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667855",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-4264049340",
+   "title": "ロシアとウクライナ、捕虜1004人を交換 米特使ら立ち会い",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.26,
+   "lon": 37.999,
+   "cat": "other",
+   "at": "2026-12-17T03:54:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667839",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3522101939",
+   "title": "ロンドンを席巻する英国旗のニット帽、ありふれた観光土産が一番人気のファッションアイテムに",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.508,
+   "lon": -0.895,
+   "cat": "other",
+   "at": "2026-12-17T03:04:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/style/fashion/35256510.html?ref=rss",
+   "place": "ロンドン"
+  },
+  {
+   "id": "rss-120080615",
+   "title": "米国、脱退表明もWHOに最も積極的に関与 テドロス事務局長",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.231,
+   "lon": -77.437,
+   "cat": "other",
+   "at": "2026-12-17T03:01:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667830",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-2988083815",
+   "title": "イギリス政府、国内全世帯がBBC受信料を払う新計画発表",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.911,
+   "lon": -0.167,
+   "cat": "other",
+   "at": "2026-12-17T02:48:56.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwx2eey573kgo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-3580506710",
+   "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.181,
+   "lon": 125.203,
+   "cat": "other",
+   "at": "2026-12-17T02:30:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92863",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-1853103501",
+   "title": "国連事務総長選 11回投票も決まらず 年明けに事務総長不在も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 41.016,
+   "lon": -74.376,
+   "cat": "diplomacy",
+   "at": "2026-12-17T01:50:35.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92822",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-1781336179",
+   "title": "EUの域内産業優遇策「欧州製」、トルコ排除すべきでない エルドアン氏",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.376,
+   "lon": 4.006,
+   "cat": "other",
+   "at": "2026-12-17T01:42:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667773",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-166429453",
+   "title": "イスラエル砲撃、ゴラン高原の国連平和維持部隊施設に着弾 4人死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.414,
+   "lon": 35.276,
+   "cat": "conflict",
+   "at": "2026-12-17T01:34:11.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6kgrrv0ym3zo?at_medium=RSS&at_campaign=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2517935463",
+   "title": "ヘンリー王子夫妻、クリスマスカードの家族写真を公開 英国での暮らしぶりの一端のぞかせる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.757,
+   "lon": -0.562,
+   "cat": "other",
+   "at": "2026-12-17T01:23:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256509.html?ref=rss",
+   "place": "イギリス"
+  },
   {
    "id": "rss-1764558560",
    "title": "ロシアの対欧ハイブリッド戦、さらに激化へ デンマーク情報機関",
@@ -74,54 +290,6 @@
    "place": "ケニア"
   },
   {
-   "id": "rss-883051584",
-   "title": "トランプ氏、対中半導体輸出拡大の「用意あり」と習氏に伝達 中国外務省",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.3,
-   "lon": 116.094,
-   "cat": "economy",
-   "at": "2026-12-16T23:19:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256498.html?ref=rss",
-   "place": "中国"
-  },
-  {
-   "id": "rss-4179991243",
-   "title": "クシュナー氏、戦争終結へロシア・ウクライナ・欧州に「一定のリスク」を取るよう要請",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.618,
-   "lon": 38.193,
-   "cat": "conflict",
-   "at": "2026-12-16T22:47:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667720",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-1963881104",
-   "title": "アメリカ4州がAI開発企業を提訴「安全性確認まで開発停止を」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.43,
-   "lon": -77.171,
-   "cat": "economy",
-   "at": "2026-12-16T22:09:59.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-4077610835",
-   "title": "世界で拘束されている報道関係者341人 最多は中国の45人",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.427,
-   "lon": 116.608,
-   "cat": "other",
-   "at": "2026-12-16T21:04:52.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92763",
-   "place": "中国"
-  },
-  {
    "id": "rss-1980658723",
    "title": "ウクライナ 仏など開発の防空システム 来年早期に試験開始方針",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -132,18 +300,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92774",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-2030991580",
-   "title": "ロシアとウクライナが捕虜交換 米特使は仲介継続の考え示す",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.264,
-   "lon": 37.454,
-   "cat": "other",
-   "at": "2026-12-16T20:26:57.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92771",
-   "place": "ロシア"
   },
   {
    "id": "rss-4228609406",
@@ -204,18 +360,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92609",
    "place": "韓国"
-  },
-  {
-   "id": "rss-2543972794",
-   "title": "中国人男性暴行死、容疑者は無賃乗車 NY州が地下鉄の改札刷新に567億円追加投入",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.436,
-   "lon": 116.277,
-   "cat": "other",
-   "at": "2026-12-16T08:17:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256473.html?ref=rss",
-   "place": "中国"
   },
   {
    "id": "rss-2139562892",
@@ -314,18 +458,6 @@
    "place": "ウクライナ"
   },
   {
-   "id": "rss-1644583824",
-   "title": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張 「戦略的敗北」発言が国内で物議",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.688,
-   "lon": 30.075,
-   "cat": "politics",
-   "at": "2026-12-16T02:28:55.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cvde18gde97xo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-603766893",
    "title": "韓国大統領、過去に差別発言した人物を行政安全相に任命 シンガポールを「世界で最も汚い人種」が暮らす国と表現",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -360,18 +492,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92180",
    "place": "ベネズエラ"
-  },
-  {
-   "id": "rss-536471329",
-   "title": "米大統領 イスラエル新首相と会談でイラン対応方針決定へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.858,
-   "lon": 34.268,
-   "cat": "diplomacy",
-   "at": "2026-12-15T21:52:35.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92182",
-   "place": "イスラエル"
   },
   {
    "id": "rss-2499202489",
@@ -410,18 +530,6 @@
    "place": "国連本部"
   },
   {
-   "id": "rss-2466523887",
-   "title": "イスラエル新外相「批判は正しい」 EU外相との会談で入植者の暴力に言及",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.9,
-   "lon": 34.324,
-   "cat": "diplomacy",
-   "at": "2026-12-15T10:25:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667504",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-2807746572",
    "title": "グテレス国連事務総長、紛争の増加に警鐘 「重い心で」退任へ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -432,114 +540,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3667497",
    "place": "国連本部"
-  },
-  {
-   "id": "rss-3078454142",
-   "title": "2027年北京亦荘人型ロボット・ハーフマラソン 来年4月に開催決定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.192,
-   "lon": 116.027,
-   "cat": "other",
-   "at": "2026-12-15T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667477",
-   "place": "北京"
-  },
-  {
-   "id": "rss-4255066920",
-   "title": "モロッコ、初の駐イスラエル大使を任命 アイゼンコット首相のルーツ歓迎",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.329,
-   "lon": -8.493,
-   "cat": "diplomacy",
-   "at": "2026-12-15T05:37:58.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cq78238ye283o?at_medium=RSS&at_campaign=rss",
-   "place": "モロッコ"
-  },
-  {
-   "id": "rss-3145564618",
-   "title": "ドイツで南京大虐殺犠牲者国家追悼日の記念行事が開催",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.014,
-   "lon": 13.486,
-   "cat": "other",
-   "at": "2026-12-15T05:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667473",
-   "place": "ドイツ"
-  },
-  {
-   "id": "rss-3529744823",
-   "title": "中国系移民の地下鉄での暴行死、17歳被告が無罪主張 米ニューヨーク",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.484,
-   "lon": -73.549,
-   "cat": "other",
-   "at": "2026-12-15T04:52:18.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cxg5rj8g713go?at_medium=RSS&at_campaign=rss",
-   "place": "ニューヨーク"
-  },
-  {
-   "id": "rss-1216043777",
-   "title": "セルビア工場爆発、欧州は不足するTNT爆薬の確保に奔走 ウクライナ軍に影響も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 43.566,
-   "lon": 20.769,
-   "cat": "other",
-   "at": "2026-12-15T04:03:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256367.html?ref=rss",
-   "place": "セルビア"
-  },
-  {
-   "id": "rss-863604936",
-   "title": "任期終える国連事務総長たたえる決議採択 アメリカは批判展開",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.959,
-   "lon": -74.453,
-   "cat": "diplomacy",
-   "at": "2026-12-15T03:08:04.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91664",
-   "place": "国連本部"
-  },
-  {
-   "id": "rss-796494460",
-   "title": "“キム総書記が核兵器基地を視察”北朝鮮のメディアが報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.653,
-   "lon": 126.099,
-   "cat": "other",
-   "at": "2026-12-15T03:02:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91668",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-1155559816",
-   "title": "日EU首脳会談 EV優遇措置念頭に双方による協議開始を確認",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.976,
-   "lon": 3.756,
-   "cat": "diplomacy",
-   "at": "2026-12-15T02:01:01.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91563",
-   "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-812067370",
-   "title": "シリア、ISIS幹部を逮捕 ヨルダン人パイロットの焼殺に関与",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.006,
-   "lon": 36.112,
-   "cat": "other",
-   "at": "2026-12-15T01:37:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256360.html?ref=rss",
-   "place": "シリア"
   }
  ]
 }
