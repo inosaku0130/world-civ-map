@@ -1,6 +1,162 @@
 {
- "updatedAt": "2026-12-17T07:31:10.171Z",
+ "updatedAt": "2026-12-17T14:39:21.347Z",
  "items": [
+  {
+   "id": "rss-537724239",
+   "title": "日本と台湾の“経済分野の包括協力取り決め”に中国が抗議",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.616,
+   "lon": 121.77,
+   "cat": "politics",
+   "at": "2026-12-17T13:54:15.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93382",
+   "place": "台湾"
+  },
+  {
+   "id": "rss-2599399900",
+   "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.696,
+   "lon": 4.984,
+   "cat": "diplomacy",
+   "at": "2026-12-17T13:47:37.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93347",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-2834433661",
+   "title": "フランス 大統領選直前にルペン氏の上告審判断 選挙戦に影響か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.684,
+   "lon": 2.876,
+   "cat": "politics",
+   "at": "2026-12-17T13:39:23.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93379",
+   "place": "フランス"
+  },
+  {
+   "id": "rss-2817656042",
+   "title": "フィリピン サラ・ドゥテルテ副大統領罷免 大統領選の資格失う",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 14.439,
+   "lon": 121.527,
+   "cat": "politics",
+   "at": "2026-12-17T13:35:25.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93378",
+   "place": "フィリピン"
+  },
+  {
+   "id": "rss-402370454",
+   "title": "中国で反スパイ法違反として韓国人技術者に懲役8年判決",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.674,
+   "lon": 116.861,
+   "cat": "politics",
+   "at": "2026-12-17T11:17:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93330",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1497862799",
+   "title": "アメリカ議会上院 中国車などの販売・製造 禁止法案を可決",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.404,
+   "lon": 116.578,
+   "cat": "politics",
+   "at": "2026-12-17T10:30:37.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93012",
+   "place": "中国"
+  },
+  {
+   "id": "rss-784678889",
+   "title": "米国の田舎道で見つかった首のない男性遺体、胸に「X」の文字 50年以上経て妻を殺人罪で訴追",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.145,
+   "lon": -77.552,
+   "cat": "other",
+   "at": "2026-12-17T10:18:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256553.html?ref=rss",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-4040986608",
+   "title": "ソフトバンクと西鉄 、 施設運営にAIやロボ活用 福岡 ・ ワンビルで",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.739,
+   "lon": 129.76,
+   "cat": "other",
+   "at": "2026-12-17T10:00:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQOJC157YX0V11C26A2000000/",
+   "place": "福岡"
+  },
+  {
+   "id": "rss-1933888092",
+   "title": "大阪市 、 スーツケース放置対策で処分方法を案内 関空で月60個放置",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.206,
+   "lon": 135.426,
+   "cat": "other",
+   "at": "2026-12-17T10:00:00.000Z",
+   "source": "nikkei.com",
+   "url": "https://www.nikkei.com/article/DGXZQOUF1750I0X11C26A2000000/",
+   "place": "大阪"
+  },
+  {
+   "id": "rss-2451414613",
+   "title": "イギリス全世帯がBBC受信料を払う政府計画、国民の反応は？",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.457,
+   "lon": 0.561,
+   "cat": "other",
+   "at": "2026-12-17T08:44:12.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/watch/c6j4rr58zd4jo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-3196289040",
+   "title": "【解説】 イギリスの全世帯から年間150ポンドの受信料、BBCにとって何を意味するのか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.588,
+   "lon": -0.788,
+   "cat": "other",
+   "at": "2026-12-17T08:09:34.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/watch/cqkg77eje90xo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-3769856608",
+   "title": "ゼレンスキー氏、トランプ氏は「ロシア側に立っている」と非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.718,
+   "lon": 38.326,
+   "cat": "other",
+   "at": "2026-12-17T08:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667927",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1922797381",
+   "title": "【解説】 イギリス全世帯からBBC受信料150ポンド……新計画には抵抗が予想される",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.258,
+   "lon": 0.372,
+   "cat": "other",
+   "at": "2026-12-17T07:27:20.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cr3egg49198do?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
   {
    "id": "rss-3051058475",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月17日の動き）",
@@ -36,30 +192,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3667891",
    "place": "ネパール"
-  },
-  {
-   "id": "rss-2893753238",
-   "title": "日本の動画クリエーターも注目 中国の「生きた古城」平遥",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.714,
-   "lon": 116.914,
-   "cat": "other",
-   "at": "2026-12-17T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667468",
-   "place": "中国"
-  },
-  {
-   "id": "rss-940424276",
-   "title": "重要鉱物の脱中国依存を目指すトランプ氏、遠く離れた砂漠で計画に打撃",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.856,
-   "lon": 117.179,
-   "cat": "other",
-   "at": "2026-12-17T06:17:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256519.html?ref=rss",
-   "place": "中国"
   },
   {
    "id": "rss-2166111490",
@@ -146,18 +278,6 @@
    "place": "アメリカ"
   },
   {
-   "id": "rss-2988083815",
-   "title": "イギリス政府、国内全世帯がBBC受信料を払う新計画発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.911,
-   "lon": -0.167,
-   "cat": "other",
-   "at": "2026-12-17T02:48:56.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwx2eey573kgo?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
    "id": "rss-3580506710",
    "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -206,30 +326,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-2517935463",
-   "title": "ヘンリー王子夫妻、クリスマスカードの家族写真を公開 英国での暮らしぶりの一端のぞかせる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.757,
-   "lon": -0.562,
-   "cat": "other",
-   "at": "2026-12-17T01:23:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256509.html?ref=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-1764558560",
-   "title": "ロシアの対欧ハイブリッド戦、さらに激化へ デンマーク情報機関",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.331,
-   "lon": 37.543,
-   "cat": "other",
-   "at": "2026-12-17T01:19:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667772",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-3978512720",
    "title": "シリアでPKO要員4人死亡、イスラエル軍は誤砲撃と説明",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -251,18 +347,6 @@
    "at": "2026-12-17T01:08:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3667755",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-2266172436",
-   "title": "アメリカ 民主党の議員グループ AI規制で“10の原則”公表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.334,
-   "lon": -77.299,
-   "cat": "other",
-   "at": "2026-12-17T00:21:37.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92797",
    "place": "アメリカ"
   },
   {
@@ -516,30 +600,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92184",
    "place": "ガザ"
-  },
-  {
-   "id": "rss-1229916936",
-   "title": "グテーレス国連事務総長が最後の演説、深刻化する紛争と分裂嘆く",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.862,
-   "lon": -74.66,
-   "cat": "diplomacy",
-   "at": "2026-12-15T11:56:26.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c6x2wvnywy24o?at_medium=RSS&at_campaign=rss",
-   "place": "国連本部"
-  },
-  {
-   "id": "rss-2807746572",
-   "title": "グテレス国連事務総長、紛争の増加に警鐘 「重い心で」退任へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.175,
-   "lon": -73.898,
-   "cat": "diplomacy",
-   "at": "2026-12-15T09:26:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667497",
-   "place": "国連本部"
   }
  ]
 }
