@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-17T22:56:38.496Z",
+ "updatedAt": "2026-12-18T02:07:15.616Z",
  "items": [
+  {
+   "id": "rss-3547385691",
+   "title": "アテネ市議会、外国人への地方選挙権付与求める決議案採択 保守派反発「有権者構成を変えるのが狙い」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.28,
+   "lon": 23.292,
+   "cat": "politics",
+   "at": "2026-12-18T01:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668000",
+   "place": "アテネ"
+  },
+  {
+   "id": "rss-3802426108",
+   "title": "インド炭鉱爆発の死者36人に、生存者発見の望み薄れる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.834,
+   "lon": 76.748,
+   "cat": "other",
+   "at": "2026-12-18T00:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667981",
+   "place": "インド"
+  },
+  {
+   "id": "rss-3819203727",
+   "title": "「夫婦間の性行為は義務ではない」と民法に明記へ フランス",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.792,
+   "lon": 3.02,
+   "cat": "other",
+   "at": "2026-12-18T00:47:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667980",
+   "place": "フランス"
+  },
+  {
+   "id": "rss-624680869",
+   "title": "イスラエル国防相、ヨルダン川西岸の過激派入植者取り締まりを指示",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.35,
+   "lon": 35.306,
+   "cat": "other",
+   "at": "2026-12-18T00:37:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256576.html?ref=rss",
+   "place": "ヨルダン川西岸"
+  },
+  {
+   "id": "rss-2469576879",
+   "title": "ゼレンスキー氏、トランプ氏の主張は「ばかげている」 「ウクライナは和平求めていない」発言に反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.488,
+   "lon": 29.81,
+   "cat": "other",
+   "at": "2026-12-18T00:31:46.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cqy4jj1rjgjmo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-4020682250",
+   "title": "米議会、中国車の輸入禁止法案を可決 トランプ氏の署名へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.55,
+   "lon": 116.694,
+   "cat": "politics",
+   "at": "2026-12-18T00:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667976",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4003904631",
+   "title": "ベラルーシ大統領、ウクライナ戦争に「うんざり」 終結に向け尽力する用意",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 53.486,
+   "lon": 27.78,
+   "cat": "conflict",
+   "at": "2026-12-17T23:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667975",
+   "place": "ベラルーシ"
+  },
   {
    "id": "rss-1839842043",
    "title": "トランプ氏、バンス・ルビオ両氏が組んで出馬すれば「素晴らしい」 米大統領選<br />",
@@ -107,18 +191,6 @@
    "at": "2026-12-17T11:17:00.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93330",
-   "place": "中国"
-  },
-  {
-   "id": "rss-1497862799",
-   "title": "アメリカ議会上院 中国車などの販売・製造 禁止法案を可決",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.404,
-   "lon": 116.578,
-   "cat": "politics",
-   "at": "2026-12-17T10:30:37.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93012",
    "place": "中国"
   },
   {
@@ -540,42 +612,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256447.html?ref=rss",
    "place": "フィリピン"
-  },
-  {
-   "id": "rss-228297422",
-   "title": "英政府、ウクライナ政策に変更なしと強調 首相の「ロシアの戦略的敗北求めず」発言受け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.199,
-   "lon": 30.947,
-   "cat": "politics",
-   "at": "2026-12-16T03:07:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667600",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-603766893",
-   "title": "韓国大統領、過去に差別発言した人物を行政安全相に任命 シンガポールを「世界で最も汚い人種」が暮らす国と表現",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.807,
-   "lon": 103.591,
-   "cat": "politics",
-   "at": "2026-12-16T00:18:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667537",
-   "place": "シンガポール"
-  },
-  {
-   "id": "rss-2393160660",
-   "title": "ブラジル カナダ メキシコ 貿易拡大などで新たな枠組み",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -16.038,
-   "lon": -47.373,
-   "cat": "economy",
-   "at": "2026-12-15T23:15:18.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92206",
-   "place": "ブラジル"
   }
  ]
 }
