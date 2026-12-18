@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-18T08:07:36.557Z",
+ "updatedAt": "2026-12-18T15:16:43.554Z",
  "items": [
+  {
+   "id": "rss-2185613985",
+   "title": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.772,
+   "lon": 116.99,
+   "cat": "other",
+   "at": "2026-12-18T14:03:59.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94021",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3918668847",
+   "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放 2028年大統領選に出られず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 14.289,
+   "lon": 121.327,
+   "cat": "politics",
+   "at": "2026-12-18T13:50:50.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmg4669qnw6xo?at_medium=RSS&at_campaign=rss",
+   "place": "フィリピン"
+  },
+  {
+   "id": "rss-4252852708",
+   "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.096,
+   "lon": -81.628,
+   "cat": "conflict",
+   "at": "2026-12-18T10:19:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256620.html?ref=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-3890285662",
+   "title": "ウクライナがクリミア橋に再攻撃、交通が遮断",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 45.015,
+   "lon": 33.425,
+   "cat": "conflict",
+   "at": "2026-12-18T08:02:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668133",
+   "place": "クリミア"
+  },
   {
    "id": "rss-2165286076",
    "title": "アメリカの人口 約70年ぶりに流出超過に 背景に移民制限",
@@ -59,18 +107,6 @@
    "at": "2026-12-18T06:50:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668124",
-   "place": "中国"
-  },
-  {
-   "id": "rss-3078307047",
-   "title": "世界に広がる中国アニメIP、海外展開の次なる課題は",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.054,
-   "lon": 115.843,
-   "cat": "other",
-   "at": "2026-12-18T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667467",
    "place": "中国"
   },
   {
@@ -600,54 +636,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92768",
    "place": "イラン"
-  },
-  {
-   "id": "rss-2894757390",
-   "title": "上海と台北が交流フォーラム 中台の公式対話ない中で都市交流",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.802,
-   "lon": 121.395,
-   "cat": "other",
-   "at": "2026-12-16T13:54:53.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92730",
-   "place": "上海"
-  },
-  {
-   "id": "rss-871718892",
-   "title": "米中首脳会談 日本 北朝鮮について意見交わされたか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.306,
-   "lon": 125.369,
-   "cat": "diplomacy",
-   "at": "2026-12-16T13:33:13.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92660",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-3321692551",
-   "title": "香港で日本語能力試験 46人不正行為などで資格取り消し",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 21.907,
-   "lon": 114.458,
-   "cat": "other",
-   "at": "2026-12-16T09:39:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92650",
-   "place": "香港"
-  },
-  {
-   "id": "rss-3236965813",
-   "title": "韓国軍「北朝鮮が黄海に飛しょう体を発射」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.266,
-   "lon": 127.414,
-   "cat": "other",
-   "at": "2026-12-16T09:27:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92609",
-   "place": "韓国"
   }
  ]
 }
