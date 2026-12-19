@@ -1,6 +1,222 @@
 {
- "updatedAt": "2026-12-19T02:44:46.934Z",
+ "updatedAt": "2026-12-19T08:39:13.642Z",
  "items": [
+  {
+   "id": "rss-2967247934",
+   "title": "台湾、トランプ氏の半導体「中国製」発言に反論 正確な理解求める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.57,
+   "lon": 121.442,
+   "cat": "other",
+   "at": "2026-12-19T08:25:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668201",
+   "place": "台湾"
+  },
+  {
+   "id": "rss-3807383305",
+   "title": "米政権、イスラエルへの60億ドルの武器売却承認 議会承認経ず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.37,
+   "lon": 35.296,
+   "cat": "politics",
+   "at": "2026-12-19T07:49:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668198",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-328124493",
+   "title": "北京冬季五輪マスコットの羊年版が初公開 新春彩る5種類",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.896,
+   "lon": 117.157,
+   "cat": "other",
+   "at": "2026-12-19T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667674",
+   "place": "北京"
+  },
+  {
+   "id": "rss-3958381876",
+   "title": "エルニーニョに伴う災害が相次ぐエクアドルで洪水、11人死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -0.835,
+   "lon": -78.452,
+   "cat": "disaster",
+   "at": "2026-12-19T06:39:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668197",
+   "place": "エクアドル"
+  },
+  {
+   "id": "rss-3975159495",
+   "title": "中国で映画「デューン」最新作の先行上映中止、ダライ・ラマに着想得た衣装が「レッドライン」越えたか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.399,
+   "lon": 116.304,
+   "cat": "other",
+   "at": "2026-12-19T06:35:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668196",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3433845018",
+   "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.084,
+   "lon": 126.826,
+   "cat": "politics",
+   "at": "2026-12-19T06:11:48.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-2156340511",
+   "title": "CGTN世論調査 深センからマイアミへ：中米関係の「安定」と「前進」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.209,
+   "lon": -80.163,
+   "cat": "other",
+   "at": "2026-12-19T06:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667687",
+   "place": "マイアミ"
+  },
+  {
+   "id": "rss-2706933763",
+   "title": "中国の消費財買い替え補助 来年は対象分野を調整か サービス消費への拡大が焦点",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.378,
+   "lon": 116.466,
+   "cat": "other",
+   "at": "2026-12-19T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667481",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2977788428",
+   "title": "「天空の鏡」チャカ塩湖 中国の国家5A級観光風景区に認定",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.664,
+   "lon": 116.923,
+   "cat": "other",
+   "at": "2026-12-19T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667479",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2994566047",
+   "title": "韓国で薬物犯罪の低年齢化 警察が特別取締を開始",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.984,
+   "lon": 126.77,
+   "cat": "other",
+   "at": "2026-12-19T05:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667478",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-87106472",
+   "title": "【分析】対キューバ軍事作戦、ベネズエラ急襲ほどあっさりとはいかない可能性 その理由は",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.858,
+   "lon": -81.868,
+   "cat": "conflict",
+   "at": "2026-12-19T05:08:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256646.html?ref=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-3334608566",
+   "title": "バーナム英首相、イギリスは「博物館国家」であってはならないと 貴族院廃止の意図説明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.954,
+   "lon": -0.032,
+   "cat": "politics",
+   "at": "2026-12-19T03:46:22.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cqwy4ynnde1zo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-3891271400",
+   "title": "シュレーダー独元首相、ロシア企業の取締役を辞任",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.31,
+   "lon": 37.514,
+   "cat": "politics",
+   "at": "2026-12-19T03:23:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668193",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3417067399",
+   "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.583,
+   "lon": 125.929,
+   "cat": "diplomacy",
+   "at": "2026-12-19T03:06:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-3941604257",
+   "title": "米、永住権のないソマリア難民を強制送還可能に 国務省",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 2.048,
+   "lon": 44.555,
+   "cat": "other",
+   "at": "2026-12-19T03:04:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668190",
+   "place": "ソマリア"
+  },
+  {
+   "id": "rss-1151189619",
+   "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 45.518,
+   "lon": 34.095,
+   "cat": "conflict",
+   "at": "2026-12-19T02:54:03.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm7828jg7443o?at_medium=RSS&at_campaign=rss",
+   "place": "クリミア"
+  },
+  {
+   "id": "rss-1559035264",
+   "title": "米商務省、メガスピードのインドネシア部門などを輸出規制リストに追加",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -6.703,
+   "lon": 106.941,
+   "cat": "economy",
+   "at": "2026-12-19T02:52:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668188",
+   "place": "インドネシア"
+  },
+  {
+   "id": "rss-1777144311",
+   "title": "カナダ最高裁、理由なき車両停止は違憲 人種プロファイリングを問題視 黒人に「重大な害」及ぼす",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 45.613,
+   "lon": -76.204,
+   "cat": "other",
+   "at": "2026-12-19T02:39:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668185",
+   "place": "カナダ"
+  },
   {
    "id": "rss-1726811454",
    "title": "ウクライナ駐英大使が辞表提出、ゼレンスキー氏のライバル",
@@ -50,18 +266,6 @@
    "place": "韓国"
   },
   {
-   "id": "rss-2558104696",
-   "title": "中国を訪れた米科学者、二度と戻らず 妻はトランプ氏の解放努力に期待",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.618,
-   "lon": 116.786,
-   "cat": "other",
-   "at": "2026-12-19T00:49:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256624.html?ref=rss",
-   "place": "中国"
-  },
-  {
    "id": "rss-1508555312",
    "title": "デンマーク、アフガン人犯罪者らの強制送還に向けタリバン暫定政権と協議",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -84,30 +288,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668174",
    "place": "台湾"
-  },
-  {
-   "id": "rss-1609221026",
-   "title": "NY中国人料理人殺害、葬儀で少年犯罪の量刑見直し求める声",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.356,
-   "lon": 116.17,
-   "cat": "conflict",
-   "at": "2026-12-18T23:59:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668173",
-   "place": "中国"
-  },
-  {
-   "id": "rss-1625998645",
-   "title": "安保3文書を「強い危機感」から改定 中国は反発",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.38,
-   "lon": 116.278,
-   "cat": "other",
-   "at": "2026-12-18T23:11:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668172",
-   "place": "中国"
   },
   {
    "id": "rss-1525185836",
@@ -242,18 +422,6 @@
    "place": "北京"
   },
   {
-   "id": "rss-3853905027",
-   "title": "台湾でエヌビディア半導体盗まれ中国に転売か 台湾メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.998,
-   "lon": 122.278,
-   "cat": "other",
-   "at": "2026-12-18T06:16:02.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93686",
-   "place": "台湾"
-  },
-  {
    "id": "rss-2013993315",
    "title": "国連加盟70年 高市首相 “分断危機の今こそ責任果たす”",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -264,18 +432,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93707",
    "place": "国連本部"
-  },
-  {
-   "id": "rss-3851786456",
-   "title": "韓国 イ・ジェミョン大統領の支持率 2週続けて過去最低に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.515,
-   "lon": 127.668,
-   "cat": "politics",
-   "at": "2026-12-18T05:52:39.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93658",
-   "place": "韓国"
   },
   {
    "id": "rss-1517691150",
@@ -516,102 +672,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/watch/c6j4rr58zd4jo?at_medium=RSS&at_campaign=rss",
    "place": "イギリス"
-  },
-  {
-   "id": "rss-3196289040",
-   "title": "【解説】 イギリスの全世帯から年間150ポンドの受信料、BBCにとって何を意味するのか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.588,
-   "lon": -0.788,
-   "cat": "other",
-   "at": "2026-12-17T08:09:34.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/watch/cqkg77eje90xo?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-3769856608",
-   "title": "ゼレンスキー氏、トランプ氏は「ロシア側に立っている」と非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.718,
-   "lon": 38.326,
-   "cat": "other",
-   "at": "2026-12-17T08:03:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667927",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-1922797381",
-   "title": "【解説】 イギリス全世帯からBBC受信料150ポンド……新計画には抵抗が予想される",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.258,
-   "lon": 0.372,
-   "cat": "other",
-   "at": "2026-12-17T07:27:20.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr3egg49198do?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-2316271418",
-   "title": "ネパール当局、8月に起きた大規模土石流の死者・行方不明者数を下方修正 4627人に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 28.734,
-   "lon": 83.501,
-   "cat": "other",
-   "at": "2026-12-17T06:54:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667891",
-   "place": "ネパール"
-  },
-  {
-   "id": "rss-2166111490",
-   "title": "欧州消費者団体、ノルウェーサーモンの販売禁止を要求 養殖場の衝撃的映像受け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 59.413,
-   "lon": 10.849,
-   "cat": "other",
-   "at": "2026-12-17T05:03:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667868",
-   "place": "ノルウェー"
-  },
-  {
-   "id": "rss-68762020",
-   "title": "EU首脳、ゼレンスキー氏への支持表明 トランプ氏の批判受け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.972,
-   "lon": 3.752,
-   "cat": "diplomacy",
-   "at": "2026-12-17T04:46:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667857",
-   "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-102317258",
-   "title": "ハマス襲撃の生存者、宝くじで7.6億円当せん 10分の1を「善行」に使うと約束 イスラエル",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.139,
-   "lon": 34.987,
-   "cat": "other",
-   "at": "2026-12-17T04:23:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667855",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-3522101939",
-   "title": "ロンドンを席巻する英国旗のニット帽、ありふれた観光土産が一番人気のファッションアイテムに",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.508,
-   "lon": -0.895,
-   "cat": "other",
-   "at": "2026-12-17T03:04:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/style/fashion/35256510.html?ref=rss",
-   "place": "ロンドン"
   }
  ]
 }
