@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-20T12:43:08.081Z",
+ "updatedAt": "2026-12-20T17:30:51.629Z",
  "items": [
+  {
+   "id": "rss-2967170380",
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.585,
+   "lon": 38.225,
+   "cat": "conflict",
+   "at": "2026-12-20T13:30:12.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74048",
+   "place": "ロシア"
+  },
   {
    "id": "rss-3922966387",
    "title": "トルコの忠犬、病院前で6日間待機 飼い主の退院を待つ 21年",
@@ -516,30 +528,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261219de94140",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-2185761080",
-   "title": "クリミアの橋に再び攻撃 鉄道が一時運転見合わせ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.834,
-   "lon": 34.706,
-   "cat": "conflict",
-   "at": "2026-12-18T15:30:35.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94035",
-   "place": "クリミア"
-  },
-  {
-   "id": "rss-3918668847",
-   "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放 2028年大統領選に出られず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 14.289,
-   "lon": 121.327,
-   "cat": "politics",
-   "at": "2026-12-18T13:50:50.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmg4669qnw6xo?at_medium=RSS&at_campaign=rss",
-   "place": "フィリピン"
   }
  ]
 }
