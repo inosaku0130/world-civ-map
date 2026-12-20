@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-20T17:30:51.629Z",
+ "updatedAt": "2026-12-20T20:46:43.216Z",
  "items": [
+  {
+   "id": "rss-2384673976",
+   "title": "ウクライナ軍“クリミア橋 通行すべて停止” 新たな攻撃で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 44.672,
+   "lon": 34.567,
+   "cat": "conflict",
+   "at": "2026-12-20T19:33:35.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de94794",
+   "place": "クリミア"
+  },
+  {
+   "id": "rss-4176037108",
+   "title": "イスラエル新政権に大規模抗議デモでまた混乱 収束見通せず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.087,
+   "lon": 34.651,
+   "cat": "politics",
+   "at": "2026-12-20T17:43:11.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94753",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-1961244305",
+   "title": "米映画の中国先行上映が中止に ダライ・ラマ関連発言に反発か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.974,
+   "lon": 115.738,
+   "cat": "other",
+   "at": "2026-12-20T17:39:48.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94747",
+   "place": "中国"
+  },
   {
    "id": "rss-2967170380",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
@@ -107,18 +143,6 @@
    "at": "2026-12-20T05:30:00.000Z",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3667919",
-   "place": "中国"
-  },
-  {
-   "id": "rss-3853891798",
-   "title": "中国式英語people mountain people sea（人の山・人の海）が権威的辞典に収録",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.423,
-   "lon": 116.259,
-   "cat": "other",
-   "at": "2026-12-20T05:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667918",
    "place": "中国"
   },
   {
@@ -240,18 +264,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668201",
    "place": "台湾"
-  },
-  {
-   "id": "rss-3807383305",
-   "title": "米政権、イスラエルへの60億ドルの武器売却承認 議会承認経ず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.37,
-   "lon": 35.296,
-   "cat": "politics",
-   "at": "2026-12-19T07:49:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668198",
-   "place": "イスラエル"
   },
   {
    "id": "rss-328124493",
@@ -492,42 +504,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668166",
    "place": "台湾"
-  },
-  {
-   "id": "rss-2872688905",
-   "title": "ウクライナ ゼレンスキー大統領 “3回の停戦は間をあけず”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.959,
-   "lon": 30.437,
-   "cat": "conflict",
-   "at": "2026-12-18T20:31:39.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94145",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-2855911286",
-   "title": "プーチン大統領 ロシア軍兵士定員を増加 ことし5回目",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.916,
-   "lon": 36.99,
-   "cat": "politics",
-   "at": "2026-12-18T20:18:26.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94144",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-2923021762",
-   "title": "アメリカとの対話担うICCの新設グループに日本が参加へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.335,
-   "lon": -76.955,
-   "cat": "other",
-   "at": "2026-12-18T20:09:33.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94140",
-   "place": "アメリカ"
   }
  ]
 }
