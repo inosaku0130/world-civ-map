@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-19T22:00:36.331Z",
+ "updatedAt": "2026-12-20T00:49:09.146Z",
  "items": [
+  {
+   "id": "rss-988712363",
+   "title": "セルビア工場爆発「ロシアによるものと米情報機関が判断」報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 43.692,
+   "lon": 20.86,
+   "cat": "other",
+   "at": "2026-12-20T00:18:39.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94464",
+   "place": "セルビア"
+  },
+  {
+   "id": "rss-568445775",
+   "title": "BTSが哀悼の意、NY中国人料理人殺害を受け",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.862,
+   "lon": 117.187,
+   "cat": "conflict",
+   "at": "2026-12-19T23:47:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668224",
+   "place": "中国"
+  },
+  {
+   "id": "rss-938232411",
+   "title": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 2.388,
+   "lon": 44.933,
+   "cat": "politics",
+   "at": "2026-12-19T23:31:52.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
+   "place": "ソマリア"
+  },
+  {
+   "id": "rss-518112918",
+   "title": "病気の豚の肉が市場に流通、調査報道で発覚 中国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.887,
+   "lon": 117.144,
+   "cat": "economy",
+   "at": "2026-12-19T23:13:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668223",
+   "place": "中国"
+  },
+  {
+   "id": "rss-703051555",
+   "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.238,
+   "lon": -77.427,
+   "cat": "other",
+   "at": "2026-12-19T22:57:41.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-2983878458",
+   "title": "セルビアの爆薬工場爆発、米情報機関はロシアが関与と判断 NYタイムズ報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 43.7,
+   "lon": 20.948,
+   "cat": "other",
+   "at": "2026-12-19T22:16:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668216",
+   "place": "セルビア"
+  },
   {
    "id": "rss-803864364",
    "title": "中国主導で設立「世界AI協力機構」運営開始",
@@ -24,18 +96,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
    "place": "ルーマニア"
-  },
-  {
-   "id": "rss-804781939",
-   "title": "「デューン 砂の惑星PART3」、中国で先行上映の中止相次ぐ ダライ・ラマに関する衣装デザイナーの発言原因か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.169,
-   "lon": 115.997,
-   "cat": "other",
-   "at": "2026-12-19T09:43:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/style/arts/35256648.html?ref=rss",
-   "place": "中国"
   },
   {
    "id": "rss-2967247934",
@@ -84,18 +144,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668197",
    "place": "エクアドル"
-  },
-  {
-   "id": "rss-3975159495",
-   "title": "中国で映画「デューン」最新作の先行上映中止、ダライ・ラマに着想得た衣装が「レッドライン」越えたか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.399,
-   "lon": 116.304,
-   "cat": "other",
-   "at": "2026-12-19T06:35:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668196",
-   "place": "中国"
   },
   {
    "id": "rss-3433845018",
@@ -482,18 +530,6 @@
    "place": "キーウ"
   },
   {
-   "id": "rss-1544935106",
-   "title": "米国で80年以上ぶりに陸生哺乳類の新種発見、小さなトガリネズミ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.736,
-   "lon": -76.498,
-   "cat": "other",
-   "at": "2026-12-18T04:02:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/fringe/35256592.html?ref=rss",
-   "place": "アメリカ"
-  },
-  {
    "id": "rss-3463203406",
    "title": "兵役放棄しウクライナ軍に加勢、男に拘禁3年6月 シンガポール",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -552,54 +588,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3667981",
    "place": "インド"
-  },
-  {
-   "id": "rss-3819203727",
-   "title": "「夫婦間の性行為は義務ではない」と民法に明記へ フランス",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.792,
-   "lon": 3.02,
-   "cat": "other",
-   "at": "2026-12-18T00:47:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667980",
-   "place": "フランス"
-  },
-  {
-   "id": "rss-624680869",
-   "title": "イスラエル国防相、ヨルダン川西岸の過激派入植者取り締まりを指示",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.35,
-   "lon": 35.306,
-   "cat": "other",
-   "at": "2026-12-18T00:37:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256576.html?ref=rss",
-   "place": "ヨルダン川西岸"
-  },
-  {
-   "id": "rss-2469576879",
-   "title": "ゼレンスキー氏、トランプ氏の主張は「ばかげている」 「ウクライナは和平求めていない」発言に反発",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.488,
-   "lon": 29.81,
-   "cat": "other",
-   "at": "2026-12-18T00:31:46.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cqy4jj1rjgjmo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-4003904631",
-   "title": "ベラルーシ大統領、ウクライナ戦争に「うんざり」 終結に向け尽力する用意",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 53.486,
-   "lon": 27.78,
-   "cat": "conflict",
-   "at": "2026-12-17T23:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667975",
-   "place": "ベラルーシ"
   }
  ]
 }
