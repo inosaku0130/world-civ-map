@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-20T06:08:08.090Z",
+ "updatedAt": "2026-12-20T12:43:08.081Z",
  "items": [
+  {
+   "id": "rss-3922966387",
+   "title": "トルコの忠犬、病院前で6日間待機 飼い主の退院を待つ 21年",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.112,
+   "lon": 32.342,
+   "cat": "other",
+   "at": "2026-12-20T10:30:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/fringe/35256676.html?ref=rss",
+   "place": "トルコ"
+  },
+  {
+   "id": "rss-4264828891",
+   "title": "元聖職者がレイプの罪で禁錮16年、性的虐待を「神の定め」と説く 英国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.852,
+   "lon": -0.512,
+   "cat": "other",
+   "at": "2026-12-20T08:52:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256668.html?ref=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-2967939482",
+   "title": "インド炭鉱爆発の死者42人に、坑道内浸水で潜水士も捜索に参加",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.36,
+   "lon": 77.716,
+   "cat": "other",
+   "at": "2026-12-20T07:09:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668249",
+   "place": "インド"
+  },
+  {
+   "id": "rss-2984717101",
+   "title": "オーストラリア内務省にサイバー攻撃、国内ではハッキング被害相次ぐ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -34.878,
+   "lon": 148.828,
+   "cat": "conflict",
+   "at": "2026-12-20T06:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668248",
+   "place": "オーストラリア"
+  },
+  {
+   "id": "rss-3923693805",
+   "title": "中国で広がるバードウォッチング経済、雲南省では農村振興にも寄与",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.851,
+   "lon": 117.096,
+   "cat": "economy",
+   "at": "2026-12-20T06:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668129",
+   "place": "中国"
+  },
   {
    "id": "rss-3906916186",
    "title": "北京のテイクアウト容器 公園のベンチに生まれ変わる",
@@ -60,18 +120,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261220de94537",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-2240228606",
-   "title": "中国が全海深掘削装備で新たな飛躍 新開発の「海牛III」が世界記録を更新",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.093,
-   "lon": 115.896,
-   "cat": "other",
-   "at": "2026-12-20T05:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667688",
-   "place": "中国"
   },
   {
    "id": "rss-1324443621",
@@ -492,78 +540,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cmg4669qnw6xo?at_medium=RSS&at_campaign=rss",
    "place": "フィリピン"
-  },
-  {
-   "id": "rss-4252852708",
-   "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.096,
-   "lon": -81.628,
-   "cat": "conflict",
-   "at": "2026-12-18T10:19:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256620.html?ref=rss",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-3890285662",
-   "title": "ウクライナがクリミア橋に再攻撃、交通が遮断",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 45.015,
-   "lon": 33.425,
-   "cat": "conflict",
-   "at": "2026-12-18T08:02:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668133",
-   "place": "クリミア"
-  },
-  {
-   "id": "rss-2165286076",
-   "title": "アメリカの人口 約70年ぶりに流出超過に 背景に移民制限",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.202,
-   "lon": -77.475,
-   "cat": "other",
-   "at": "2026-12-18T07:46:44.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93768",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-1591457669",
-   "title": "アンデス山中で土石流発生、19人死亡 13人不明 ペルー",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -12.489,
-   "lon": -76.864,
-   "cat": "conflict",
-   "at": "2026-12-18T07:24:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668114",
-   "place": "ペルー"
-  },
-  {
-   "id": "rss-3722362377",
-   "title": "北京・上海の大学院入試 受験生は試験会場入場時に眼鏡を外し検査義務付け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.47,
-   "lon": 116.398,
-   "cat": "other",
-   "at": "2026-12-18T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668125",
-   "place": "北京"
-  },
-  {
-   "id": "rss-2013993315",
-   "title": "国連加盟70年 高市首相 “分断危機の今こそ責任果たす”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.895,
-   "lon": -74.538,
-   "cat": "diplomacy",
-   "at": "2026-12-18T06:10:06.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93707",
-   "place": "国連本部"
   }
  ]
 }
