@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-21T13:22:20.808Z",
+ "updatedAt": "2026-12-21T21:46:14.907Z",
  "items": [
+  {
+   "id": "rss-1607089067",
+   "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.274,
+   "lon": 4.153,
+   "cat": "diplomacy",
+   "at": "2026-12-21T21:14:02.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
+   "place": "EU（ブリュッセル）"
+  },
+  {
+   "id": "rss-1539978591",
+   "title": "ウクライナ インフラへの攻撃相次ぐ中 公共交通機関を無料に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.174,
+   "lon": 30.914,
+   "cat": "conflict",
+   "at": "2026-12-21T20:46:29.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95429",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-3905769965",
+   "title": "イラン 平日に再び政府機関を閉鎖 攻撃で燃料不足が深刻化",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.392,
+   "lon": 51.832,
+   "cat": "conflict",
+   "at": "2026-12-21T20:35:01.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95430",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-1523200972",
+   "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.799,
+   "lon": 117.027,
+   "cat": "diplomacy",
+   "at": "2026-12-21T20:25:12.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3744014555",
+   "title": "ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 34.376,
+   "lon": 35.31,
+   "cat": "politics",
+   "at": "2026-12-21T13:35:19.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95389",
+   "place": "レバノン"
+  },
   {
    "id": "rss-3609793603",
    "title": "ゼレンスキー大統領“ドイツから防空システム追加供与”",
@@ -84,18 +144,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256719.html?ref=rss",
    "place": "クリミア"
-  },
-  {
-   "id": "rss-2282716180",
-   "title": "中国・長白山、冬季観光に向け巨大雪像をリニューアル",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.485,
-   "lon": 116.685,
-   "cat": "other",
-   "at": "2026-12-21T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667893",
-   "place": "中国"
   },
   {
    "id": "rss-2350126077",
@@ -492,18 +540,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-837419602",
-   "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 43.975,
-   "lon": 26.255,
-   "cat": "conflict",
-   "at": "2026-12-19T21:11:30.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
-   "place": "ルーマニア"
   }
  ]
 }
