@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-21T21:46:14.907Z",
+ "updatedAt": "2026-12-22T02:54:21.234Z",
  "items": [
+  {
+   "id": "rss-614487472",
+   "title": "妻に薬物投与しレイプ、複数の男に虐待させた夫に終身刑 英国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.841,
+   "lon": -0.527,
+   "cat": "other",
+   "at": "2026-12-22T01:17:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256762.html?ref=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-2029342422",
+   "title": "仏外相、ガザ地区に短時間入る 支援物資の搬入拡大を要求",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.081,
+   "lon": 34.75,
+   "cat": "diplomacy",
+   "at": "2026-12-22T00:24:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668490",
+   "place": "ガザ"
+  },
+  {
+   "id": "rss-2079822374",
+   "title": "米議会、対中半導体輸出規制法案を可決 中国「断固たる措置」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.925,
+   "lon": 117.195,
+   "cat": "politics",
+   "at": "2026-12-21T23:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668487",
+   "place": "中国"
+  },
+  {
+   "id": "rss-4059810762",
+   "title": "イスラエル首相、トランプ氏と初会談へ 短時間の訪米も議題は山積",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.087,
+   "lon": 34.841,
+   "cat": "diplomacy",
+   "at": "2026-12-21T23:41:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256759.html?ref=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2046267136",
+   "title": "妻に薬物投与しレイプ、元夫に終身刑 仏ペリコ事件に類似 英国",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.793,
+   "lon": -0.591,
+   "cat": "other",
+   "at": "2026-12-21T23:09:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668485",
+   "place": "イギリス"
+  },
   {
    "id": "rss-1607089067",
    "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
@@ -120,18 +180,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cqe8816w2rdwo?at_medium=RSS&at_campaign=rss",
    "place": "フィリピン"
-  },
-  {
-   "id": "rss-210681160",
-   "title": "【三里河中国経済観察】中国、特殊化学工業の国有企業を新設 戦略基盤を強化",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.478,
-   "lon": 116.675,
-   "cat": "economy",
-   "at": "2026-12-21T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667673",
-   "place": "中国"
   },
   {
    "id": "rss-4178740358",
@@ -386,18 +434,6 @@
    "place": "スペイン"
   },
   {
-   "id": "rss-4176037108",
-   "title": "イスラエル新政権に大規模抗議デモでまた混乱 収束見通せず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.087,
-   "lon": 34.651,
-   "cat": "politics",
-   "at": "2026-12-20T17:43:11.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94753",
-   "place": "イスラエル"
-  },
-  {
    "id": "rss-2967170380",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -420,18 +456,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35256676.html?ref=rss",
    "place": "トルコ"
-  },
-  {
-   "id": "rss-4264828891",
-   "title": "元聖職者がレイプの罪で禁錮16年、性的虐待を「神の定め」と説く 英国",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.852,
-   "lon": -0.512,
-   "cat": "other",
-   "at": "2026-12-20T08:52:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256668.html?ref=rss",
-   "place": "イギリス"
   },
   {
    "id": "rss-2967939482",
@@ -504,42 +528,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668235",
    "place": "ガザ"
-  },
-  {
-   "id": "rss-988712363",
-   "title": "セルビア工場爆発「ロシアによるものと米情報機関が判断」報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 43.692,
-   "lon": 20.86,
-   "cat": "other",
-   "at": "2026-12-20T00:18:39.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94464",
-   "place": "セルビア"
-  },
-  {
-   "id": "rss-938232411",
-   "title": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 2.388,
-   "lon": 44.933,
-   "cat": "politics",
-   "at": "2026-12-19T23:31:52.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
-   "place": "ソマリア"
-  },
-  {
-   "id": "rss-703051555",
-   "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.238,
-   "lon": -77.427,
-   "cat": "other",
-   "at": "2026-12-19T22:57:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
-   "place": "アメリカ"
   }
  ]
 }
