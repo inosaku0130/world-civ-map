@@ -1,6 +1,210 @@
 {
- "updatedAt": "2026-12-22T02:54:21.234Z",
+ "updatedAt": "2026-12-22T10:00:54.601Z",
  "items": [
+  {
+   "id": "rss-1495153285",
+   "title": "ロシア軍のザポリージャ攻撃「数倍に増加」 ゼレンスキー氏",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 48.135,
+   "lon": 34.772,
+   "cat": "conflict",
+   "at": "2026-12-22T09:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668644",
+   "place": "ザポリージャ"
+  },
+  {
+   "id": "rss-3604198288",
+   "title": "クリスマス停戦を前に戦闘激化 ザポリージャで住宅被害拡大",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 47.552,
+   "lon": 35.594,
+   "cat": "conflict",
+   "at": "2026-12-22T09:34:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
+   "place": "ザポリージャ"
+  },
+  {
+   "id": "rss-1315360596",
+   "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.114,
+   "lon": 115.846,
+   "cat": "politics",
+   "at": "2026-12-22T08:59:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3760573135",
+   "title": "中国、米半導体輸出規制強化法案「極めて悪質」 対抗措置も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.992,
+   "lon": 115.685,
+   "cat": "politics",
+   "at": "2026-12-22T07:52:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668619",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3863078889",
+   "title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.274,
+   "lon": 30.79,
+   "cat": "other",
+   "at": "2026-12-22T07:49:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+   "place": "エジプト"
+  },
+  {
+   "id": "rss-1205860799",
+   "title": "米軍、キューバ近海で訓練中 南方軍が発表",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.081,
+   "lon": -83.17,
+   "cat": "other",
+   "at": "2026-12-22T07:40:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256793.html?ref=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2581169876",
+   "title": "流氷で流れ着いた？ ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 64.107,
+   "lon": -21.236,
+   "cat": "other",
+   "at": "2026-12-22T07:36:29.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cq5yy5v1j71ro?at_medium=RSS&at_campaign=rss",
+   "place": "アイスランド"
+  },
+  {
+   "id": "rss-2333049037",
+   "title": "【三里河中国経済観察】中国、2027年の経済政策の方向性を提示 中央政治局会議",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.697,
+   "lon": 116.891,
+   "cat": "economy",
+   "at": "2026-12-22T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667890",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1476010318",
+   "title": "グリーンランド首相、アメリカによる拘束を想定していたと 対応策も準備",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 72.327,
+   "lon": -42.069,
+   "cat": "politics",
+   "at": "2026-12-22T06:47:41.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss",
+   "place": "グリーンランド"
+  },
+  {
+   "id": "rss-2393701818",
+   "title": "ネタニヤフ前首相“新政権がイラン攻撃を中止”新首相側は反論",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.912,
+   "lon": 50.924,
+   "cat": "conflict",
+   "at": "2026-12-22T06:30:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95651",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3928349325",
+   "title": "中国宇宙ステーションが北京上空で月面を横切る様子を撮影 通過時間は1秒未満",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.151,
+   "lon": 115.973,
+   "cat": "other",
+   "at": "2026-12-22T06:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668613",
+   "place": "北京"
+  },
+  {
+   "id": "rss-3084613713",
+   "title": "【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.03,
+   "lon": 37.218,
+   "cat": "conflict",
+   "at": "2026-12-22T05:23:04.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74047",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1441723721",
+   "title": "オンタリオ湖の「アメリカ湖」への改称、米自治体が提訴 トランプ氏に権限ないと",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.396,
+   "lon": -77.218,
+   "cat": "other",
+   "at": "2026-12-22T05:09:28.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cr933pqppkd4o?at_medium=RSS&at_campaign=rss",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-560951089",
+   "title": "米政府、赤十字本部をトランプ氏財団に売却へ 評価額の4分の1未満か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.154,
+   "lon": -77.539,
+   "cat": "other",
+   "at": "2026-12-22T04:18:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668565",
+   "place": "アメリカ"
+  },
+  {
+   "id": "rss-682994078",
+   "title": "意識ない妻を他人にレイプさせ撮影、インターネットで公開……元夫に終身刑 イギリス",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.284,
+   "lon": 0.331,
+   "cat": "other",
+   "at": "2026-12-22T04:06:19.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm0llw8xwwxxo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-1062416383",
+   "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.781,
+   "lon": 126.27,
+   "cat": "other",
+   "at": "2026-12-22T03:52:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-2674533725",
+   "title": "国連安保理、暫定事務総長にポラード事務次長を推薦 後任選び難航",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.463,
+   "lon": -73.514,
+   "cat": "diplomacy",
+   "at": "2026-12-22T03:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668547",
+   "place": "国連本部"
+  },
   {
    "id": "rss-614487472",
    "title": "妻に薬物投与しレイプ、複数の男に虐待させた夫に終身刑 英国",
@@ -14,6 +218,18 @@
    "place": "イギリス"
   },
   {
+   "id": "rss-1606794877",
+   "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.704,
+   "lon": -73.269,
+   "cat": "diplomacy",
+   "at": "2026-12-22T00:59:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
+   "place": "国連本部"
+  },
+  {
    "id": "rss-2029342422",
    "title": "仏外相、ガザ地区に短時間入る 支援物資の搬入拡大を要求",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -24,18 +240,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668490",
    "place": "ガザ"
-  },
-  {
-   "id": "rss-2079822374",
-   "title": "米議会、対中半導体輸出規制法案を可決 中国「断固たる措置」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.925,
-   "lon": 117.195,
-   "cat": "politics",
-   "at": "2026-12-21T23:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668487",
-   "place": "中国"
   },
   {
    "id": "rss-4059810762",
@@ -98,18 +302,6 @@
    "place": "イラン"
   },
   {
-   "id": "rss-1523200972",
-   "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.799,
-   "lon": 117.027,
-   "cat": "diplomacy",
-   "at": "2026-12-21T20:25:12.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-   "place": "中国"
-  },
-  {
    "id": "rss-3744014555",
    "title": "ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -132,18 +324,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261221de95381",
    "place": "ドイツ"
-  },
-  {
-   "id": "rss-3964536363",
-   "title": "中国軍空母が遠方海域の実戦想定訓練を終了 2か月余りは最長",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.35,
-   "lon": 116.162,
-   "cat": "other",
-   "at": "2026-12-21T12:13:36.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95374",
-   "place": "中国"
   },
   {
    "id": "rss-359268939",
@@ -194,18 +374,6 @@
    "place": "クリミア"
   },
   {
-   "id": "rss-2350126077",
-   "title": "外交官は法律を順守せよ……イギリスがサウジアラビアに警告、2人が国外逃亡との報道受け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.992,
-   "lon": 0.017,
-   "cat": "other",
-   "at": "2026-12-21T05:57:15.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cxzddpg505r2o?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
    "id": "rss-1096898643",
    "title": "イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -240,6 +408,18 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/watch/cke88d005ze9o?at_medium=RSS&at_campaign=rss",
    "place": "ベイルート"
+  },
+  {
+   "id": "rss-859490270",
+   "title": "オーストラリア内務省にサイバー攻撃、公共機関や企業への影響相次ぐ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -35.312,
+   "lon": 149.848,
+   "cat": "conflict",
+   "at": "2026-12-21T04:27:22.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cqvgg3kr9x9mo?at_medium=RSS&at_campaign=rss",
+   "place": "オーストラリア"
   },
   {
    "id": "rss-3223087720",
@@ -336,18 +516,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668328",
    "place": "イエメン"
-  },
-  {
-   "id": "rss-666456637",
-   "title": "人気ゲーム「GTA6」、イランも禁止 アラブ諸国に広がる規制の動き",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.87,
-   "lon": 50.868,
-   "cat": "other",
-   "at": "2026-12-21T01:16:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/showbiz/35256695.html?ref=rss",
-   "place": "イラン"
   },
   {
    "id": "rss-2647532621",
@@ -456,78 +624,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/fringe/35256676.html?ref=rss",
    "place": "トルコ"
-  },
-  {
-   "id": "rss-2967939482",
-   "title": "インド炭鉱爆発の死者42人に、坑道内浸水で潜水士も捜索に参加",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 28.36,
-   "lon": 77.716,
-   "cat": "other",
-   "at": "2026-12-20T07:09:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668249",
-   "place": "インド"
-  },
-  {
-   "id": "rss-2984717101",
-   "title": "オーストラリア内務省にサイバー攻撃、国内ではハッキング被害相次ぐ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -34.878,
-   "lon": 148.828,
-   "cat": "conflict",
-   "at": "2026-12-20T06:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668248",
-   "place": "オーストラリア"
-  },
-  {
-   "id": "rss-3906916186",
-   "title": "北京のテイクアウト容器 公園のベンチに生まれ変わる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.998,
-   "lon": 115.693,
-   "cat": "other",
-   "at": "2026-12-20T06:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668128",
-   "place": "北京"
-  },
-  {
-   "id": "rss-3688807139",
-   "title": "中国のハルビン氷雪大世界開園 中国製ウィンタースポーツ用品が海外でも好調な売れ行き",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 45.546,
-   "lon": 126.952,
-   "cat": "other",
-   "at": "2026-12-20T05:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668127",
-   "place": "ハルビン"
-  },
-  {
-   "id": "rss-1324443621",
-   "title": "トランプ政権、ソマリア難民数千人を強制退去の対象に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.962,
-   "lon": 45.965,
-   "cat": "politics",
-   "at": "2026-12-20T04:00:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256665.html?ref=rss",
-   "place": "ソマリア"
-  },
-  {
-   "id": "rss-887073441",
-   "title": "ガザ攻撃で11人死亡、ハマスはイスラエル新首相を非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.045,
-   "lon": 34.625,
-   "cat": "conflict",
-   "at": "2026-12-20T03:26:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668235",
-   "place": "ガザ"
   }
  ]
 }
