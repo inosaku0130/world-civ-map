@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-23T09:49:39.056Z",
+ "updatedAt": "2026-12-23T17:11:56.640Z",
  "items": [
+  {
+   "id": "rss-2192040997",
+   "title": "韓国 最高裁長官弾劾可決に抗議の大規模学生デモ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.431,
+   "lon": 127.556,
+   "cat": "politics",
+   "at": "2026-12-23T16:55:26.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96519",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-3034972404",
+   "title": "【詳細】ロシア ウクライナに軍事侵攻（12月23日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.509,
+   "lon": 38.047,
+   "cat": "conflict",
+   "at": "2026-12-23T14:48:20.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74084",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2208671521",
+   "title": "ウクライナとロシア 停戦前に攻撃の応酬で死者も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.979,
+   "lon": 30.464,
+   "cat": "conflict",
+   "at": "2026-12-23T13:56:15.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96520",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2225596235",
+   "title": "米大統領 キューバへの軍事行動 \"差し迫っていない\" 報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.693,
+   "lon": -82.354,
+   "cat": "conflict",
+   "at": "2026-12-23T13:52:01.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96517",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2007634283",
+   "title": "ミャンマー拠点詐欺グループの中心メンバーか 日本で拘束",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.575,
+   "lon": 96.672,
+   "cat": "other",
+   "at": "2026-12-23T12:27:26.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96508",
+   "place": "ミャンマー"
+  },
+  {
+   "id": "rss-3042895241",
+   "title": "黎智英氏の仮釈放要求、中国が反発 外国勢力による「利用」非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.187,
+   "lon": 115.944,
+   "cat": "other",
+   "at": "2026-12-23T11:28:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668859",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3193893812",
+   "title": "ロシア軍参加のタイ人「自らの意思で」 外相",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.055,
+   "lon": 37.252,
+   "cat": "diplomacy",
+   "at": "2026-12-23T10:47:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668856",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2459181855",
+   "title": "台湾 「鉄道」のある風景との別れ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.144,
+   "lon": 120.874,
+   "cat": "other",
+   "at": "2026-12-23T10:17:58.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261126de81829",
+   "place": "台湾"
+  },
   {
    "id": "rss-169002499",
    "title": "中国 ガリウムの無許可輸出で日系2社に罰金125億円",
@@ -86,18 +182,6 @@
    "place": "中国"
   },
   {
-   "id": "rss-710364915",
-   "title": "中国、日系企業2社に罰金計125億円 ガリウムの無許可輸出で",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.911,
-   "lon": 115.653,
-   "cat": "economy",
-   "at": "2026-12-23T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668800",
-   "place": "中国"
-  },
-  {
    "id": "rss-3970384987",
    "title": "トランプ氏、イラン再攻撃「近く実施する計画ない」 イスラエル新首相と会談",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -132,18 +216,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668779",
    "place": "イラン"
-  },
-  {
-   "id": "rss-3192699444",
-   "title": "ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.575,
-   "lon": 38.212,
-   "cat": "conflict",
-   "at": "2026-12-23T05:23:37.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c62kkd87n445o?at_medium=RSS&at_campaign=rss",
-   "place": "ロシア"
   },
   {
    "id": "rss-1835163642",
@@ -240,18 +312,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35256838.html?ref=rss",
    "place": "イラク"
-  },
-  {
-   "id": "rss-1681678570",
-   "title": "ロシア、ウクライナは「ナチス」と繰り返し主張 ドイツ反論",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.623,
-   "lon": 38.276,
-   "cat": "other",
-   "at": "2026-12-23T00:38:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668689",
-   "place": "ロシア"
   },
   {
    "id": "rss-4256362168",
@@ -576,42 +636,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-1539978591",
-   "title": "ウクライナ インフラへの攻撃相次ぐ中 公共交通機関を無料に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.174,
-   "lon": 30.914,
-   "cat": "conflict",
-   "at": "2026-12-21T20:46:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95429",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3744014555",
-   "title": "ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.376,
-   "lon": 35.31,
-   "cat": "politics",
-   "at": "2026-12-21T13:35:19.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95389",
-   "place": "レバノン"
-  },
-  {
-   "id": "rss-3609793603",
-   "title": "ゼレンスキー大統領“ドイツから防空システム追加供与”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.116,
-   "lon": 13.622,
-   "cat": "politics",
-   "at": "2026-12-21T12:55:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95381",
-   "place": "ドイツ"
   }
  ]
 }
