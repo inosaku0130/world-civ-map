@@ -1,6 +1,174 @@
 {
- "updatedAt": "2026-12-22T22:29:30.094Z",
+ "updatedAt": "2026-12-23T02:57:41.452Z",
  "items": [
+  {
+   "id": "rss-1231063794",
+   "title": "米大統領 イラン対応「直近の計画ない」 イスラエル首相と会談",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.866,
+   "lon": 50.864,
+   "cat": "diplomacy",
+   "at": "2026-12-23T02:53:45.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-4266096509",
+   "title": "トランプ氏、米赤十字社本部を自身の財団に売却すると発表 ホワイトハウス拡張のためと",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.418,
+   "lon": -76.845,
+   "cat": "other",
+   "at": "2026-12-23T02:44:23.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/ck1ll4zl310qo?at_medium=RSS&at_campaign=rss",
+   "place": "ワシントン"
+  },
+  {
+   "id": "rss-1770942780",
+   "title": "中国訪問について質問した記者を「殺す」と脅迫 NZ市長、公式行事での禁酒を約束",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.617,
+   "lon": 116.784,
+   "cat": "diplomacy",
+   "at": "2026-12-23T02:43:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668737",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1346454291",
+   "title": "イランで初めて女性に二輪免許を交付 小型限定、それでも歓迎の声",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.045,
+   "lon": 51.102,
+   "cat": "other",
+   "at": "2026-12-23T02:36:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256844.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-1634776810",
+   "title": "トランプ氏、イスラエルの新首相と会談 イランについて「当面の計画なし」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.84,
+   "lon": 34.321,
+   "cat": "diplomacy",
+   "at": "2026-12-23T02:00:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35256846.html?ref=rss",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-1163082097",
+   "title": "ミャンマー アウン・サン・スー・チー氏対応に苦慮 日本政府",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 20.343,
+   "lon": 96.096,
+   "cat": "other",
+   "at": "2026-12-23T01:51:30.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95588",
+   "place": "ミャンマー"
+  },
+  {
+   "id": "rss-1804645113",
+   "title": "いじめで17歳女子生徒死亡、16～17歳の4人を計画殺人罪で起訴 インドネシア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -6.171,
+   "lon": 106.127,
+   "cat": "conflict",
+   "at": "2026-12-23T01:47:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668705",
+   "place": "インドネシア"
+  },
+  {
+   "id": "rss-138970422",
+   "title": "ドローン攻撃で4人死亡、イラク首相が米国に抗議",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.758,
+   "lon": 44.118,
+   "cat": "conflict",
+   "at": "2026-12-23T01:21:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256838.html?ref=rss",
+   "place": "イラク"
+  },
+  {
+   "id": "rss-1681678570",
+   "title": "ロシア、ウクライナは「ナチス」と繰り返し主張 ドイツ反論",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.623,
+   "lon": 38.276,
+   "cat": "other",
+   "at": "2026-12-23T00:38:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668689",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-4256362168",
+   "title": "土砂崩れで23人死亡、エルニーニョ現象の影響を懸念 ペルー",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -12.504,
+   "lon": -76.806,
+   "cat": "disaster",
+   "at": "2026-12-22T23:39:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35256832.html?ref=rss",
+   "place": "ペルー"
+  },
+  {
+   "id": "rss-1446791904",
+   "title": "「日本列島全体が標的に」 北朝鮮、安保3文書改定に猛反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.842,
+   "lon": 126.275,
+   "cat": "other",
+   "at": "2026-12-22T23:29:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668687",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-1497124761",
+   "title": "中国、中南米の政治家・実業家の代理人疑惑を否定 米非難に「根拠がない」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.486,
+   "lon": 116.61,
+   "cat": "other",
+   "at": "2026-12-22T23:08:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668684",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3075763241",
+   "title": "クリスマス停戦のキーウで上演予定 新作バレエを公開",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.293,
+   "lon": 30.598,
+   "cat": "conflict",
+   "at": "2026-12-22T22:47:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96043",
+   "place": "キーウ"
+  },
+  {
+   "id": "rss-3609280374",
+   "title": "ペルーでまた土石流、23人死亡 エルニーニョ現象の影響か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -12.114,
+   "lon": -76.286,
+   "cat": "conflict",
+   "at": "2026-12-22T22:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668674",
+   "place": "ペルー"
+  },
   {
    "id": "rss-3244525169",
    "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
@@ -122,18 +290,6 @@
    "place": "中国"
   },
   {
-   "id": "rss-3760573135",
-   "title": "中国、米半導体輸出規制強化法案「極めて悪質」 対抗措置も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.992,
-   "lon": 115.685,
-   "cat": "politics",
-   "at": "2026-12-22T07:52:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668619",
-   "place": "中国"
-  },
-  {
    "id": "rss-3863078889",
    "title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -168,18 +324,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cq5yy5v1j71ro?at_medium=RSS&at_campaign=rss",
    "place": "アイスランド"
-  },
-  {
-   "id": "rss-2333049037",
-   "title": "【三里河中国経済観察】中国、2027年の経済政策の方向性を提示 中央政治局会議",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.697,
-   "lon": 116.891,
-   "cat": "economy",
-   "at": "2026-12-22T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667890",
-   "place": "中国"
   },
   {
    "id": "rss-1476010318",
@@ -374,18 +518,6 @@
    "place": "ウクライナ"
   },
   {
-   "id": "rss-3905769965",
-   "title": "イラン 平日に再び政府機関を閉鎖 攻撃で燃料不足が深刻化",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.392,
-   "lon": 51.832,
-   "cat": "conflict",
-   "at": "2026-12-21T20:35:01.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95430",
-   "place": "イラン"
-  },
-  {
    "id": "rss-3744014555",
    "title": "ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -506,18 +638,6 @@
    "place": "オーストラリア"
   },
   {
-   "id": "rss-3223087720",
-   "title": "イラン当局が「テロ組織」の26人拘束、反政府デモ発生から1年を前に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.295,
-   "lon": 51.625,
-   "cat": "conflict",
-   "at": "2026-12-21T04:24:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668382",
-   "place": "イラン"
-  },
-  {
    "id": "rss-2935602531",
    "title": "仏パリ空港利用者に新税、都心と結ぶ連絡鉄道の建設費に",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -540,126 +660,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/ckreed55djn0o?at_medium=RSS&at_campaign=rss",
    "place": "クリミア"
-  },
-  {
-   "id": "rss-3289741355",
-   "title": "レバノン首都で大規模な反政府デモ ヒズボラ支持者ら武装解除などに抗議",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.902,
-   "lon": 36.278,
-   "cat": "politics",
-   "at": "2026-12-21T02:48:37.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o?at_medium=RSS&at_campaign=rss",
-   "place": "レバノン"
-  },
-  {
-   "id": "rss-3086895292",
-   "title": "ガザで生後38日の女児が低体温症で死亡、今冬4人目",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.921,
-   "lon": 34.193,
-   "cat": "conflict",
-   "at": "2026-12-21T02:42:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668342",
-   "place": "ガザ"
-  },
-  {
-   "id": "rss-1040423132",
-   "title": "フーシ派、サウジのガス会社を攻撃 イエメン空爆への報復",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 15.239,
-   "lon": 44.854,
-   "cat": "conflict",
-   "at": "2026-12-21T02:05:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668328",
-   "place": "イエメン"
-  },
-  {
-   "id": "rss-2647532621",
-   "title": "セルビア、工場爆発の調査で国際的な支援を要請 ロシア関与の報道も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.612,
-   "lon": 20.564,
-   "cat": "other",
-   "at": "2026-12-21T00:46:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256693.html?ref=rss",
-   "place": "セルビア"
-  },
-  {
-   "id": "rss-2613490912",
-   "title": "仏外相、イスラエルにレバノン南部からの撤退要求 入植地拡大も非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.391,
-   "lon": 35.246,
-   "cat": "diplomacy",
-   "at": "2026-12-21T00:36:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668290",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-2831747054",
-   "title": "サンタ約1000人がチャリティーレース コソボ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 42.761,
-   "lon": 20.263,
-   "cat": "other",
-   "at": "2026-12-21T00:13:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668289",
-   "place": "コソボ"
-  },
-  {
-   "id": "rss-2731081340",
-   "title": "ヒズボラ指導者、抗議活動に「制限はない」 レバノンで約20万人がデモ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.532,
-   "lon": 35.862,
-   "cat": "politics",
-   "at": "2026-12-20T23:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668287",
-   "place": "レバノン"
-  },
-  {
-   "id": "rss-3562736542",
-   "title": "テヘラン近郊で車両が爆発、2人死亡 「標的絞った暗殺」とイランメディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.498,
-   "lon": 51.972,
-   "cat": "conflict",
-   "at": "2026-12-20T23:43:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35256683.html?ref=rss",
-   "place": "テヘラン"
-  },
-  {
-   "id": "rss-2764636578",
-   "title": "クリミア橋に再攻撃、ウクライナ軍「黒海の海底に沈める」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.754,
-   "lon": 34.601,
-   "cat": "conflict",
-   "at": "2026-12-20T23:07:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668285",
-   "place": "クリミア"
-  },
-  {
-   "id": "rss-2901123196",
-   "title": "スペイン北部に嵐、1人行方不明 サグラダ・ファミリアでクリスマス飾り倒れる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.241,
-   "lon": -3.1,
-   "cat": "other",
-   "at": "2026-12-20T22:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668269",
-   "place": "スペイン"
   }
  ]
 }
