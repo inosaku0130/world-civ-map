@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-23T17:11:56.640Z",
+ "updatedAt": "2026-12-23T22:00:39.635Z",
  "items": [
+  {
+   "id": "rss-1661058749",
+   "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 49.261,
+   "lon": 2.123,
+   "cat": "politics",
+   "at": "2026-12-23T21:47:11.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96598",
+   "place": "フランス"
+  },
+  {
+   "id": "rss-1426172083",
+   "title": "イラク沖のペルシャ湾でも石油タンカーへの攻撃相次ぐ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.458,
+   "lon": 43.795,
+   "cat": "conflict",
+   "at": "2026-12-23T21:46:14.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96596",
+   "place": "イラク"
+  },
+  {
+   "id": "rss-1358914512",
+   "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.849,
+   "lon": 36.9,
+   "cat": "conflict",
+   "at": "2026-12-23T21:30:10.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1476357845",
+   "title": "パキスタンがアフガニスタン空爆 過激派対策めぐり対立深まる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 34.089,
+   "lon": 72.757,
+   "cat": "conflict",
+   "at": "2026-12-23T20:58:02.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96583",
+   "place": "パキスタン"
+  },
+  {
+   "id": "rss-3605585267",
+   "title": "タイ人をロシア軍のよう兵として戦闘強制か 訴え相次ぐ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.988,
+   "lon": 37.162,
+   "cat": "conflict",
+   "at": "2026-12-23T20:56:46.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96578",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1560245940",
+   "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.256,
+   "lon": 37.442,
+   "cat": "other",
+   "at": "2026-12-23T20:38:45.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
+   "place": "ロシア"
+  },
   {
    "id": "rss-2192040997",
    "title": "韓国 最高裁長官弾劾可決に抗議の大規模学生デモ",
@@ -12,18 +84,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96519",
    "place": "韓国"
-  },
-  {
-   "id": "rss-3034972404",
-   "title": "【詳細】ロシア ウクライナに軍事侵攻（12月23日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.509,
-   "lon": 38.047,
-   "cat": "conflict",
-   "at": "2026-12-23T14:48:20.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74084",
-   "place": "ロシア"
   },
   {
    "id": "rss-2208671521",
@@ -72,18 +132,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668859",
    "place": "中国"
-  },
-  {
-   "id": "rss-3193893812",
-   "title": "ロシア軍参加のタイ人「自らの意思で」 外相",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.055,
-   "lon": 37.252,
-   "cat": "diplomacy",
-   "at": "2026-12-23T10:47:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668856",
-   "place": "ロシア"
   },
   {
    "id": "rss-2459181855",
@@ -156,18 +204,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668838",
    "place": "ケニア"
-  },
-  {
-   "id": "rss-3142722312",
-   "title": "クリスマス停戦直前、ロシア軍の攻撃で10人死亡 ウクライナ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.238,
-   "lon": 37.495,
-   "cat": "conflict",
-   "at": "2026-12-23T07:33:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668823",
-   "place": "ロシア"
   },
   {
    "id": "rss-3243388026",
@@ -624,18 +660,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668485",
    "place": "イギリス"
-  },
-  {
-   "id": "rss-1607089067",
-   "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.274,
-   "lon": 4.153,
-   "cat": "diplomacy",
-   "at": "2026-12-21T21:14:02.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-   "place": "EU（ブリュッセル）"
   }
  ]
 }
