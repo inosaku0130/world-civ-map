@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-24T16:40:40.680Z",
+ "updatedAt": "2026-12-24T21:36:44.219Z",
  "items": [
+  {
+   "id": "rss-780040408",
+   "title": "「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.144,
+   "lon": 37.37,
+   "cat": "conflict",
+   "at": "2026-12-24T21:08:01.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97250",
+   "place": "ロシア"
+  },
   {
    "id": "rss-3051750023",
    "title": "【詳細】ロシア ウクライナに軍事侵攻（12月24日の動き）",
@@ -156,18 +168,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cw8rrle3vkpno?at_medium=RSS&at_campaign=rss",
    "place": "フィンランド"
-  },
-  {
-   "id": "rss-3930603421",
-   "title": "ロシアとウクライナ、クリスマス停戦入り 双方が違反なら報復と警告<br />",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.868,
-   "lon": 36.926,
-   "cat": "conflict",
-   "at": "2026-12-24T07:13:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669001",
-   "place": "ロシア"
   },
   {
    "id": "rss-878869909",
@@ -636,42 +636,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668674",
    "place": "ペルー"
-  },
-  {
-   "id": "rss-3160637074",
-   "title": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.696,
-   "lon": -82.351,
-   "cat": "conflict",
-   "at": "2026-12-22T20:06:13.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96024",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-3076748979",
-   "title": "ＩＣＣ締約国とアメリカの対話グループ 日本の参加決定",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.539,
-   "lon": -76.683,
-   "cat": "other",
-   "at": "2026-12-22T20:03:55.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-1247841413",
-   "title": "フーシ派「サウジ側の攻撃で１９人死亡」リヤドへの報復主張",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.943,
-   "lon": 46.152,
-   "cat": "conflict",
-   "at": "2026-12-22T18:13:18.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
-   "place": "リヤド"
   }
  ]
 }
