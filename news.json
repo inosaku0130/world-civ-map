@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-24T09:09:25.251Z",
+ "updatedAt": "2026-12-24T16:40:40.680Z",
  "items": [
+  {
+   "id": "rss-3051750023",
+   "title": "【詳細】ロシア ウクライナに軍事侵攻（12月24日の動き）",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.172,
+   "lon": 37.33,
+   "cat": "conflict",
+   "at": "2026-12-24T15:17:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74085",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2546401622",
+   "title": "ネパール土石流 541人の不明者を死亡認定 死者4400人を超える",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.752,
+   "lon": 83.602,
+   "cat": "conflict",
+   "at": "2026-12-24T14:50:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97215",
+   "place": "ネパール"
+  },
+  {
+   "id": "rss-2613512098",
+   "title": "パキスタン 住民の葬儀中に爆発 27人死亡 自爆テロか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.109,
+   "lon": 73.05,
+   "cat": "conflict",
+   "at": "2026-12-24T13:57:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97211",
+   "place": "パキスタン"
+  },
+  {
+   "id": "rss-2596734479",
+   "title": "ロシアとウクライナ クリスマス停戦始まる 維持されるかが焦点",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.241,
+   "lon": 37.5,
+   "cat": "conflict",
+   "at": "2026-12-24T13:53:13.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97212",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-1518019753",
+   "title": "中国「判決は過激思想と暴力行為を容認」中国大使館侵入事件",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.136,
+   "lon": 115.877,
+   "cat": "diplomacy",
+   "at": "2026-12-24T10:34:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97131",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3796235374",
+   "title": "ウクライナがクリスマス停戦に違反、346件確認とロシア主張",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.488,
+   "lon": 29.81,
+   "cat": "conflict",
+   "at": "2026-12-24T10:03:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669031",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-3796088279",
+   "title": "セブン－イレブン、カンボジアから撤退 タイ製品の不買運動で",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 12.734,
+   "lon": 105.631,
+   "cat": "other",
+   "at": "2026-12-24T09:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669025",
+   "place": "カンボジア"
+  },
   {
    "id": "rss-1944954914",
    "title": "韓国軍 竹島周辺で定例の訓練実施と発表",
@@ -60,18 +144,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96480",
    "place": "ロサンゼルス"
-  },
-  {
-   "id": "rss-2101333387",
-   "title": "アメリカと中国、貿易「休戦」の6カ月延長で合意",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.566,
-   "lon": 116.717,
-   "cat": "diplomacy",
-   "at": "2026-12-24T07:29:48.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c60mmzr1lyrgo?at_medium=RSS&at_campaign=rss",
-   "place": "中国"
   },
   {
    "id": "rss-3673732322",
@@ -170,18 +242,6 @@
    "place": "ホルムズ海峡"
   },
   {
-   "id": "rss-3383676641",
-   "title": "ロシア外務省「日本がウクライナへの資金支援を積極的に続けるのは公然たる非友好的措置」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.743,
-   "lon": 38.359,
-   "cat": "other",
-   "at": "2026-12-24T05:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668998",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-3234482104",
    "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -203,30 +263,6 @@
    "at": "2026-12-24T03:20:33.000Z",
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cvj66k5r47ggo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-1560245940",
-   "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.256,
-   "lon": 37.442,
-   "cat": "other",
-   "at": "2026-12-24T03:17:33.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-816763988",
-   "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.382,
-   "lon": 31.19,
-   "cat": "conflict",
-   "at": "2026-12-24T03:06:02.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cx5yypvjne84o?at_medium=RSS&at_campaign=rss",
    "place": "ウクライナ"
   },
   {
@@ -636,42 +672,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
    "place": "リヤド"
-  },
-  {
-   "id": "rss-1394340476",
-   "title": "ラムセス2世の妻子の墓を発見 エジプト・サッカラ遺跡",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 29.62,
-   "lon": 31.442,
-   "cat": "other",
-   "at": "2026-12-22T10:48:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668654",
-   "place": "エジプト"
-  },
-  {
-   "id": "rss-1495153285",
-   "title": "ロシア軍のザポリージャ攻撃「数倍に増加」 ゼレンスキー氏",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 48.135,
-   "lon": 34.772,
-   "cat": "conflict",
-   "at": "2026-12-22T09:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668644",
-   "place": "ザポリージャ"
-  },
-  {
-   "id": "rss-3604198288",
-   "title": "クリスマス停戦を前に戦闘激化 ザポリージャで住宅被害拡大",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 47.552,
-   "lon": 35.594,
-   "cat": "conflict",
-   "at": "2026-12-22T09:34:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
-   "place": "ザポリージャ"
   }
  ]
 }
