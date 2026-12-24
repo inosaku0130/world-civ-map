@@ -1,29 +1,245 @@
 {
- "updatedAt": "2026-12-24T02:28:13.847Z",
+ "updatedAt": "2026-12-24T09:09:25.251Z",
  "items": [
   {
-   "id": "rss-3284143760",
-   "title": "中国BYDの欧州初の乗用車工場に車両の無許可組み立て疑惑、ハンガリーが調査 ネズミの大量発生などの苦情も",
+   "id": "rss-1944954914",
+   "title": "韓国軍 竹島周辺で定例の訓練実施と発表",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.57,
-   "lon": 116.722,
+   "lat": 37.482,
+   "lon": 127.625,
    "cat": "other",
-   "at": "2026-12-24T01:53:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668908",
+   "at": "2026-12-24T09:04:50.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97053",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-1827364486",
+   "title": "中国交通当局が台湾東海域で再び取り締まり活動 日本に対抗",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.382,
+   "lon": 116.547,
+   "cat": "other",
+   "at": "2026-12-24T09:03:43.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97040",
    "place": "中国"
   },
   {
-   "id": "rss-2435232995",
-   "title": "ウクライナのスターリンク利用制限、スペースXが認める 攻撃ドローンでの使用を理由に",
+   "id": "rss-1447766072",
+   "title": "中国、米のAI半導体規制強化法案に反発「両国関係を著しく損なう」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.41,
-   "lon": 31.229,
+   "lat": 39.457,
+   "lon": 116.571,
+   "cat": "politics",
+   "at": "2026-12-24T08:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669019",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3923558773",
+   "title": "シリアの元憲兵隊トップに死刑判決、悪名高いサイドナヤ刑務所での拷問めぐり",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.782,
+   "lon": 35.892,
+   "cat": "politics",
+   "at": "2026-12-24T07:54:17.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crlyyg84ywweo?at_medium=RSS&at_campaign=rss",
+   "place": "シリア"
+  },
+  {
+   "id": "rss-16724000",
+   "title": "【動画】ロサンゼルス クリスマスの街を彩るイルミネーション",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.746,
+   "lon": -117.806,
+   "cat": "other",
+   "at": "2026-12-24T07:45:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96480",
+   "place": "ロサンゼルス"
+  },
+  {
+   "id": "rss-2101333387",
+   "title": "アメリカと中国、貿易「休戦」の6カ月延長で合意",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.566,
+   "lon": 116.717,
+   "cat": "diplomacy",
+   "at": "2026-12-24T07:29:48.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c60mmzr1lyrgo?at_medium=RSS&at_campaign=rss",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3673732322",
+   "title": "フィンランド、無人飛行物体を撃墜 ロシアとの国境越え侵入",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 60.764,
+   "lon": 24.894,
+   "cat": "other",
+   "at": "2026-12-24T07:21:33.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cw8rrle3vkpno?at_medium=RSS&at_campaign=rss",
+   "place": "フィンランド"
+  },
+  {
+   "id": "rss-3930603421",
+   "title": "ロシアとウクライナ、クリスマス停戦入り 双方が違反なら報復と警告<br />",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.868,
+   "lon": 36.926,
    "cat": "conflict",
-   "at": "2026-12-24T00:42:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256920.html?ref=rss",
+   "at": "2026-12-24T07:13:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669001",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-878869909",
+   "title": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 33.177,
+   "lon": 45.021,
+   "cat": "diplomacy",
+   "at": "2026-12-24T07:11:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
+   "place": "イラク"
+  },
+  {
+   "id": "rss-3503385640",
+   "title": "英BBC、イラン軍当局者の「正当な軍事目標になり得る」発言受け国連特別報告者に申し立て",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.157,
+   "lon": 51.441,
+   "cat": "conflict",
+   "at": "2026-12-24T06:31:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668975",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-2757418784",
+   "title": "ペルーで大規模土砂崩れ 54人死亡 エルニーニョ現象の影響か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -12.132,
+   "lon": -76.387,
+   "cat": "disaster",
+   "at": "2026-12-24T06:21:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96845",
+   "place": "ペルー"
+  },
+  {
+   "id": "rss-2958750212",
+   "title": "スペースＸ ウクライナでの衛星ネットサービスの制限 認める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.584,
+   "lon": 29.938,
+   "cat": "other",
+   "at": "2026-12-24T06:08:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96849",
    "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1221482361",
+   "title": "シンガポールでバス暴走、21人負傷 警察の発砲で運転手死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 0.818,
+   "lon": 103.873,
+   "cat": "conflict",
+   "at": "2026-12-24T06:07:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668969",
+   "place": "シンガポール"
+  },
+  {
+   "id": "rss-2817607134",
+   "title": "ホルムズ海峡通過の船 軍事作戦開始前の水準に戻らず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 26.903,
+   "lon": 56.109,
+   "cat": "conflict",
+   "at": "2026-12-24T06:01:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96630",
+   "place": "ホルムズ海峡"
+  },
+  {
+   "id": "rss-3383676641",
+   "title": "ロシア外務省「日本がウクライナへの資金支援を積極的に続けるのは公然たる非友好的措置」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.743,
+   "lon": 38.359,
+   "cat": "other",
+   "at": "2026-12-24T05:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668998",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3234482104",
+   "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.26,
+   "lon": 31.029,
+   "cat": "conflict",
+   "at": "2026-12-24T03:52:26.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/watch/cq0llp1n0y9po?at_medium=RSS&at_campaign=rss",
+   "place": "キーウ"
+  },
+  {
+   "id": "rss-3925312905",
+   "title": "スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.649,
+   "lon": 30.024,
+   "cat": "conflict",
+   "at": "2026-12-24T03:20:33.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cvj66k5r47ggo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1560245940",
+   "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.256,
+   "lon": 37.442,
+   "cat": "other",
+   "at": "2026-12-24T03:17:33.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-816763988",
+   "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.382,
+   "lon": 31.19,
+   "cat": "conflict",
+   "at": "2026-12-24T03:06:02.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cx5yypvjne84o?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-1170708219",
+   "title": "目覚まし時計がうるさい、近隣住民の苦情で男性に罰金2万6000円 オーストリア",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 47.834,
+   "lon": 16.631,
+   "cat": "other",
+   "at": "2026-12-24T03:04:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668938",
+   "place": "オーストリア"
   },
   {
    "id": "rss-3040923765",
@@ -36,30 +252,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3668891",
    "place": "EU（ブリュッセル）"
-  },
-  {
-   "id": "rss-3051750023",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.172,
-   "lon": 37.33,
-   "cat": "conflict",
-   "at": "2026-12-24T00:07:48.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74085",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-502001522",
-   "title": "ロシアと北朝鮮の軍事協力の記念碑完成 連携どこまで進むか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.306,
-   "lon": 37.854,
-   "cat": "conflict",
-   "at": "2026-12-23T23:57:08.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96612",
-   "place": "ロシア"
   },
   {
    "id": "rss-2599350992",
@@ -110,18 +302,6 @@
    "place": "ソマリア"
   },
   {
-   "id": "rss-3108181336",
-   "title": "ゼレンスキー氏、Xマス停戦直前のロシアによる首都攻撃を非難「愚劣で邪悪な本性あらわに」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.332,
-   "lon": 37.545,
-   "cat": "conflict",
-   "at": "2026-12-23T22:37:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668881",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-1661058749",
    "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -170,18 +350,6 @@
    "place": "韓国"
   },
   {
-   "id": "rss-2208671521",
-   "title": "ウクライナとロシア 停戦前に攻撃の応酬で死者も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.979,
-   "lon": 30.464,
-   "cat": "conflict",
-   "at": "2026-12-23T13:56:15.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96520",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-2225596235",
    "title": "米大統領 キューバへの軍事行動 \"差し迫っていない\" 報道",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -206,18 +374,6 @@
    "place": "ミャンマー"
   },
   {
-   "id": "rss-3042895241",
-   "title": "黎智英氏の仮釈放要求、中国が反発 外国勢力による「利用」非難",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.187,
-   "lon": 115.944,
-   "cat": "other",
-   "at": "2026-12-23T11:28:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668859",
-   "place": "中国"
-  },
-  {
    "id": "rss-2459181855",
    "title": "台湾 「鉄道」のある風景との別れ",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -228,18 +384,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81829",
    "place": "台湾"
-  },
-  {
-   "id": "rss-169002499",
-   "title": "中国 ガリウムの無許可輸出で日系2社に罰金125億円",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.048,
-   "lon": 115.835,
-   "cat": "economy",
-   "at": "2026-12-23T09:29:11.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96409",
-   "place": "中国"
   },
   {
    "id": "rss-377193472",
@@ -336,18 +480,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/usa/35256855.html?ref=rss",
    "place": "アメリカ"
-  },
-  {
-   "id": "rss-904232697",
-   "title": "トランプ氏、イランへの追加攻撃は当面ないと イスラエル・アイゼンコット新首相との初会談後に説明",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.101,
-   "lon": 51.366,
-   "cat": "conflict",
-   "at": "2026-12-23T04:39:31.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm8xxe78ekzpo?at_medium=RSS&at_campaign=rss",
-   "place": "イラン"
   },
   {
    "id": "rss-703315824",
@@ -470,18 +602,6 @@
    "place": "ペルー"
   },
   {
-   "id": "rss-3244525169",
-   "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.21,
-   "lon": 31.038,
-   "cat": "conflict",
-   "at": "2026-12-22T21:27:53.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96029",
-   "place": "ウクライナ"
-  },
-  {
    "id": "rss-3160637074",
    "title": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -552,114 +672,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
    "place": "ザポリージャ"
-  },
-  {
-   "id": "rss-3863078889",
-   "title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.274,
-   "lon": 30.79,
-   "cat": "other",
-   "at": "2026-12-22T07:49:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
-   "place": "エジプト"
-  },
-  {
-   "id": "rss-1205860799",
-   "title": "米軍、キューバ近海で訓練中 南方軍が発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.081,
-   "lon": -83.17,
-   "cat": "other",
-   "at": "2026-12-22T07:40:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35256793.html?ref=rss",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-2581169876",
-   "title": "流氷で流れ着いた？ ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 64.107,
-   "lon": -21.236,
-   "cat": "other",
-   "at": "2026-12-22T07:36:29.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cq5yy5v1j71ro?at_medium=RSS&at_campaign=rss",
-   "place": "アイスランド"
-  },
-  {
-   "id": "rss-1476010318",
-   "title": "グリーンランド首相、アメリカによる拘束を想定していたと 対応策も準備",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 72.327,
-   "lon": -42.069,
-   "cat": "politics",
-   "at": "2026-12-22T06:47:41.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss",
-   "place": "グリーンランド"
-  },
-  {
-   "id": "rss-3928349325",
-   "title": "中国宇宙ステーションが北京上空で月面を横切る様子を撮影 通過時間は1秒未満",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.151,
-   "lon": 115.973,
-   "cat": "other",
-   "at": "2026-12-22T06:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668613",
-   "place": "北京"
-  },
-  {
-   "id": "rss-1441723721",
-   "title": "オンタリオ湖の「アメリカ湖」への改称、米自治体が提訴 トランプ氏に権限ないと",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.396,
-   "lon": -77.218,
-   "cat": "other",
-   "at": "2026-12-22T05:09:28.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr933pqppkd4o?at_medium=RSS&at_campaign=rss",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-682994078",
-   "title": "意識ない妻を他人にレイプさせ撮影、インターネットで公開……元夫に終身刑 イギリス",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 51.284,
-   "lon": 0.331,
-   "cat": "other",
-   "at": "2026-12-22T04:06:19.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm0llw8xwwxxo?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-1062416383",
-   "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.781,
-   "lon": 126.27,
-   "cat": "other",
-   "at": "2026-12-22T03:52:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-2674533725",
-   "title": "国連安保理、暫定事務総長にポラード事務次長を推薦 後任選び難航",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.463,
-   "lon": -73.514,
-   "cat": "diplomacy",
-   "at": "2026-12-22T03:03:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668547",
-   "place": "国連本部"
   }
  ]
 }
