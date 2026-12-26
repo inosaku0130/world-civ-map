@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-26T15:19:06.341Z",
+ "updatedAt": "2026-12-26T23:02:25.713Z",
  "items": [
+  {
+   "id": "rss-2100157871",
+   "title": "韓国、原子力潜水艦建造計画に着手 米国と燃料調達協議",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.456,
+   "lon": 127.666,
+   "cat": "diplomacy",
+   "at": "2026-12-26T22:29:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669281",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-1823498145",
+   "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.386,
+   "lon": 37.959,
+   "cat": "conflict",
+   "at": "2026-12-26T20:09:38.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+   "place": "ロシア"
+  },
   {
    "id": "rss-18158997",
    "title": "クリスマス停戦終了後にロシアが攻撃再開、キーウで少なくとも11人負傷",
@@ -240,18 +264,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669246",
    "place": "コンゴ民主共和国"
-  },
-  {
-   "id": "rss-1980743062",
-   "title": "ロシア軍機、フィンランド領空を侵犯か 巡航ミサイルとみられる飛行物体に続き",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.167,
-   "lon": 37.401,
-   "cat": "conflict",
-   "at": "2026-12-26T02:11:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669242",
-   "place": "ロシア"
   },
   {
    "id": "rss-4249023749",
@@ -708,18 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669064",
    "place": "ブルキナファソ"
-  },
-  {
-   "id": "rss-3897886826",
-   "title": "マクロン氏、イラン大統領に「敵対的行為」の停止要求 冷蔵庫への大規模サイバー攻撃めぐり",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.556,
-   "lon": 52.049,
-   "cat": "conflict",
-   "at": "2026-12-24T22:58:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669053",
-   "place": "イラン"
   }
  ]
 }
