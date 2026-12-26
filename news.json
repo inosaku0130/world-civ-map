@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:30:55.460Z",
+ "updatedAt": "2026-12-26T15:19:06.341Z",
  "items": [
   {
    "id": "rss-18158997",
@@ -218,6 +218,18 @@
    "place": "ロシア"
   },
   {
+   "id": "rss-3715950821",
+   "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.294,
+   "lon": 31.15,
+   "cat": "conflict",
+   "at": "2026-12-26T02:50:52.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
+   "place": "キーウ"
+  },
+  {
    "id": "rss-2047853538",
    "title": "コンゴ民主共和国の首都で豪雨による洪水、少なくとも115人死亡",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -348,18 +360,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
    "place": "フィンランド"
-  },
-  {
-   "id": "rss-2508910601",
-   "title": "キーウでクリスマスのパレード「平穏な時間を最大限楽しむ」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.554,
-   "lon": 29.821,
-   "cat": "other",
-   "at": "2026-12-25T17:15:25.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261226de97937",
-   "place": "キーウ"
   },
   {
    "id": "rss-2029223395",
