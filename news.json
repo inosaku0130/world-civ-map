@@ -1,17 +1,125 @@
 {
- "updatedAt": "2026-12-28T07:58:12.333Z",
+ "updatedAt": "2026-12-28T18:54:36.331Z",
  "items": [
   {
-   "id": "rss-2317237710",
-   "title": "アメリカがキューバ軍事施設など攻撃 トランプ大統領がSNS投稿",
+   "id": "rss-3106762485",
+   "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」 記者会見で説明",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.69,
-   "lon": -82.168,
+   "lat": 23.637,
+   "lon": -82.506,
    "cat": "conflict",
-   "at": "2026-12-28T07:44:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+   "at": "2026-12-28T17:14:57.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
    "place": "キューバ"
+  },
+  {
+   "id": "rss-821231323",
+   "title": "トランプ氏、対キューバで「最後までやる」可能性 報復なら「壊滅的攻撃」と警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.336,
+   "lon": -82.908,
+   "cat": "conflict",
+   "at": "2026-12-28T16:25:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669447",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2182956547",
+   "title": "トランプ氏、標的の攻撃用兵器を「完全に破壊」 キューバ攻撃の戦果強調",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.676,
+   "lon": -82.376,
+   "cat": "conflict",
+   "at": "2026-12-28T15:49:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35257109.html?ref=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-838008942",
+   "title": "中国、米国のキューバ攻撃を強く非難 「威圧と圧力」の停止求める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.355,
+   "lon": 116.245,
+   "cat": "conflict",
+   "at": "2026-12-28T14:12:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669444",
+   "place": "中国"
+  },
+  {
+   "id": "rss-769773874",
+   "title": "高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.138,
+   "lon": 34.908,
+   "cat": "diplomacy",
+   "at": "2026-12-28T13:22:47.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99118",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-905119418",
+   "title": "ロシア、米のキューバ攻撃は「明白な侵略行為」 米ロ関係への影響示唆",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.375,
+   "lon": 37.868,
+   "cat": "conflict",
+   "at": "2026-12-28T10:53:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669440",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-2939757030",
+   "title": "メガスピードをサーバー違法移転関与で起訴 シンガポール当局",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 1.148,
+   "lon": 104.39,
+   "cat": "other",
+   "at": "2026-12-28T10:45:06.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99082",
+   "place": "シンガポール"
+  },
+  {
+   "id": "rss-2420476210",
+   "title": "イラン・中国・ロシア、米国によるキューバ攻撃を非難 国際法と主権の侵害",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.864,
+   "lon": 50.86,
+   "cat": "conflict",
+   "at": "2026-12-28T10:43:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35257103.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3006867506",
+   "title": "中国「AI法」が審議入り 世界のルール作り主導もねらいか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.876,
+   "lon": 117.13,
+   "cat": "other",
+   "at": "2026-12-28T10:23:45.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99086",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2784654031",
+   "title": "イラン、米からの直接交渉打診認める リークは「心理戦」と反発",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.746,
+   "lon": 50.627,
+   "cat": "diplomacy",
+   "at": "2026-12-28T09:37:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669432",
+   "place": "イラン"
   },
   {
    "id": "rss-2784801126",
@@ -86,16 +194,16 @@
    "place": "大阪"
   },
   {
-   "id": "rss-905958061",
-   "title": "「中国メーク」が国内外で大ブーム 年初来の輸出額は前年同期比24%増の1兆5200億円",
+   "id": "rss-889180442",
+   "title": "NYタイムズ 日本が米国に譲歩と報道",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.456,
-   "lon": 116.646,
-   "cat": "economy",
-   "at": "2026-12-28T05:30:00.000Z",
+   "lat": 38.431,
+   "lon": -76.827,
+   "cat": "other",
+   "at": "2026-12-28T05:40:00.000Z",
    "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669412",
-   "place": "中国"
+   "url": "https://www.afpbb.com/articles/-/3669413",
+   "place": "アメリカ"
   },
   {
    "id": "rss-855625204",
@@ -156,18 +264,6 @@
    "source": "mainichi.jp",
    "url": "https://mainichi.jp/articles/20261228/spp/sp0/006/191000c",
    "place": "東京"
-  },
-  {
-   "id": "rss-872402823",
-   "title": "英首相 中国の明確な方向性と国を挙げた結束を称賛",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.743,
-   "lon": 116.952,
-   "cat": "politics",
-   "at": "2026-12-28T05:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669410",
-   "place": "中国"
   },
   {
    "id": "rss-2850418595",
@@ -266,18 +362,6 @@
    "place": "ベルリン"
   },
   {
-   "id": "rss-3919746370",
-   "title": "トランプ氏「解放する機会ある」 キューバへの軍事行動に米議員から反対の声相次ぐ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.148,
-   "lon": -83.08,
-   "cat": "conflict",
-   "at": "2026-12-28T03:04:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669365",
-   "place": "キューバ"
-  },
-  {
    "id": "rss-2661993674",
    "title": "ゼレンスキー氏、初のウクライナ製ミサイルのみ使用のロシア攻撃が成功と評価",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -288,18 +372,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/cq999y7n437xo?at_medium=RSS&at_campaign=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-4104447274",
-   "title": "ヒズボラ、イスラエルによる司令官殺害は「危険な結果」招くと警告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.686,
-   "lon": 34.116,
-   "cat": "conflict",
-   "at": "2026-12-28T02:05:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669358",
-   "place": "イスラエル"
   },
   {
    "id": "rss-3189676498",
@@ -348,18 +420,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669341",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3308105569",
-   "title": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.569,
-   "lon": -82.33,
-   "cat": "conflict",
-   "at": "2026-12-27T23:03:04.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
-   "place": "キューバ"
   },
   {
    "id": "rss-1974234114",
@@ -636,30 +696,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669281",
    "place": "韓国"
-  },
-  {
-   "id": "rss-1823498145",
-   "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.386,
-   "lon": 37.959,
-   "cat": "conflict",
-   "at": "2026-12-26T20:09:38.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-4249023749",
-   "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.945,
-   "lon": 30.685,
-   "cat": "conflict",
-   "at": "2026-12-26T09:19:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
-   "place": "キーウ"
   }
  ]
 }
