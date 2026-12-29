@@ -1,16 +1,52 @@
 {
- "updatedAt": "2026-12-29T17:53:46.763Z",
+ "updatedAt": "2026-12-29T23:26:58.646Z",
  "items": [
   {
-   "id": "rss-3157748647",
-   "title": "NYダウは一進一退で始まる キューバ攻撃のリスクや金利上昇が重荷",
+   "id": "rss-2424602937",
+   "title": "米国のキューバ攻撃に非難相次ぐ 国連安保理 米大使は反論",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.722,
-   "lon": -82.125,
+   "lat": 23.681,
+   "lon": -82.447,
    "cat": "conflict",
-   "at": "2026-12-29T16:15:00.000Z",
-   "source": "nikkei.com",
-   "url": "https://www.nikkei.com/article/DGXZQOFL293H50Z21C26A2000000/",
+   "at": "2026-12-29T22:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669535",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2458158175",
+   "title": "金正恩氏、米国のキューバ攻撃を「最も重大な主権侵害」と非難 トランプ氏には「好意」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.782,
+   "lon": -82.045,
+   "cat": "conflict",
+   "at": "2026-12-29T22:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669533",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-1339291608",
+   "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.495,
+   "lon": 38.105,
+   "cat": "diplomacy",
+   "at": "2026-12-29T20:53:38.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-4254095819",
+   "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.693,
+   "lon": -82.354,
+   "cat": "conflict",
+   "at": "2026-12-29T20:33:45.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
    "place": "キューバ"
   },
   {
@@ -48,18 +84,6 @@
    "source": "sankei.com",
    "url": "https://www.sankei.com/article/20261229-OHLTK7ASGNJ5LEHMRWS3SXRTAU/",
    "place": "中国"
-  },
-  {
-   "id": "rss-1878126802",
-   "title": "米のキューバ攻撃 、 非難避ける ウクライナ支援に配慮か ― ＥＵ ： 時事ドットコム",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.721,
-   "lon": -82.127,
-   "cat": "conflict",
-   "at": "2026-12-29T14:00:00.000Z",
-   "source": "jiji.com",
-   "url": "https://www.jiji.com/jc/article?k=2026122900795&g=int",
-   "place": "キューバ"
   },
   {
    "id": "rss-1671050181",
@@ -120,18 +144,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669518",
    "place": "中国"
-  },
-  {
-   "id": "rss-3092755369",
-   "title": "アメリカとキューバ 今後の対話は不透明な情勢に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.484,
-   "lon": -82.632,
-   "cat": "other",
-   "at": "2026-12-29T10:30:06.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99268",
-   "place": "キューバ"
   },
   {
    "id": "rss-2306865414",
@@ -300,18 +312,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669470",
    "place": "アルゼンチン"
-  },
-  {
-   "id": "rss-2951799060",
-   "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.723,
-   "lon": 38.409,
-   "cat": "conflict",
-   "at": "2026-12-29T01:29:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
-   "place": "ロシア"
   },
   {
    "id": "rss-2134848130",
@@ -696,18 +696,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669341",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-1974234114",
-   "title": "仏パリの老舗百貨店BHVが閉店 170年の歴史に幕",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.317,
-   "lon": 2.121,
-   "cat": "other",
-   "at": "2026-12-27T22:49:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669329",
-   "place": "パリ"
   }
  ]
 }
