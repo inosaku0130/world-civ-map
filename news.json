@@ -1,41 +1,173 @@
 {
- "updatedAt": "2026-12-28T18:54:36.331Z",
+ "updatedAt": "2026-12-29T02:19:56.991Z",
  "items": [
   {
-   "id": "rss-3106762485",
-   "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」 記者会見で説明",
+   "id": "rss-1480649163",
+   "title": "誰がキューバを動かしているのか 島国の権力構造の内側を探る",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.637,
-   "lon": -82.506,
-   "cat": "conflict",
-   "at": "2026-12-28T17:14:57.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-821231323",
-   "title": "トランプ氏、対キューバで「最後までやる」可能性 報復なら「壊滅的攻撃」と警告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.336,
-   "lon": -82.908,
-   "cat": "conflict",
-   "at": "2026-12-28T16:25:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669447",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-2182956547",
-   "title": "トランプ氏、標的の攻撃用兵器を「完全に破壊」 キューバ攻撃の戦果強調",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.676,
-   "lon": -82.376,
-   "cat": "conflict",
-   "at": "2026-12-28T15:49:00.000Z",
+   "lat": 23.152,
+   "lon": -83.076,
+   "cat": "other",
+   "at": "2026-12-29T01:55:00.000Z",
    "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35257109.html?ref=rss",
+   "url": "https://www.cnn.co.jp/world/35257120.html?ref=rss",
    "place": "キューバ"
+  },
+  {
+   "id": "rss-787528990",
+   "title": "国連安保理、29日に緊急会合 米のキューバ攻撃めぐりロ中要請",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.456,
+   "lon": -82.671,
+   "cat": "conflict",
+   "at": "2026-12-29T01:54:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669471",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-804306609",
+   "title": "アルゼンチン、キューバ国民の「独裁体制」からの解放を支持 トランプ氏に同調",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -35.021,
+   "lon": -58.103,
+   "cat": "other",
+   "at": "2026-12-29T01:45:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669470",
+   "place": "アルゼンチン"
+  },
+  {
+   "id": "rss-586050467",
+   "title": "欧州各地で米国のキューバ攻撃に抗議デモ 数千人が参加",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.87,
+   "lon": -81.852,
+   "cat": "conflict",
+   "at": "2026-12-29T01:32:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669469",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2951799060",
+   "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.723,
+   "lon": 38.409,
+   "cat": "conflict",
+   "at": "2026-12-29T01:29:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-569272848",
+   "title": "中国、米国の半導体輸出規制強化法案を非難 「同盟国の利益も損なう」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.205,
+   "lon": 116.045,
+   "cat": "politics",
+   "at": "2026-12-29T01:12:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669468",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2134848130",
+   "title": "日本生命 、 インド生保の子会社化検討 海外事業の柱に ： 時事ドットコム",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.134,
+   "lon": 77.413,
+   "cat": "other",
+   "at": "2026-12-29T01:00:00.000Z",
+   "source": "jiji.com",
+   "url": "https://www.jiji.com/jc/article?k=2026122800569&g=eco",
+   "place": "インド"
+  },
+  {
+   "id": "rss-804159514",
+   "title": "プーチン氏、フィンランドへのロシア巡航ミサイル侵入を認める 謝罪は「極めて異例」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 59.618,
+   "lon": 24.966,
+   "cat": "conflict",
+   "at": "2026-12-29T00:34:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669466",
+   "place": "フィンランド"
+  },
+  {
+   "id": "rss-787381895",
+   "title": "EUとロシアは「互いを必要としている」スロバキア首相、モスクワでプーチン氏と会談",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.992,
+   "lon": 37.167,
+   "cat": "diplomacy",
+   "at": "2026-12-28T23:59:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669465",
+   "place": "モスクワ"
+  },
+  {
+   "id": "rss-936968197",
+   "title": "対中露傾斜で日本敵視強める北朝鮮 、 在日同胞の訪朝は拡大 … 日朝交渉見据えパイプ維持か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.899,
+   "lon": 126.427,
+   "cat": "diplomacy",
+   "at": "2026-12-28T23:45:00.000Z",
+   "source": "sankei.com",
+   "url": "https://www.sankei.com/article/20261229-J6RPL373LRJT7HDFP7FDII5PEY/",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-753826657",
+   "title": "ノーベル平和賞マチャド氏、米国のキューバ攻撃を支持 共産主義政権は「西半球の脅威」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 14.951,
+   "lon": 19.02,
+   "cat": "conflict",
+   "at": "2026-12-28T23:22:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669463",
+   "place": "チャド"
+  },
+  {
+   "id": "rss-4278245359",
+   "title": "北朝鮮への原発提供費 クリントン氏が日本に25~30 % の負担要請 [ 外交文書 ]： 朝日新聞",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.044,
+   "lon": 126.544,
+   "cat": "other",
+   "at": "2026-12-28T23:00:00.000Z",
+   "source": "asahi.com",
+   "url": "https://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-2779085094",
+   "title": "部下の頭蹴った消防士を懲戒免職 別の職員も被害 東京消防庁",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.38,
+   "lon": 140.198,
+   "cat": "other",
+   "at": "2026-12-28T21:45:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261228/k00/00m/310/322000c",
+   "place": "東京"
+  },
+  {
+   "id": "rss-502811139",
+   "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.107,
+   "lon": 37.321,
+   "cat": "diplomacy",
+   "at": "2026-12-28T20:28:44.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
+   "place": "ロシア"
   },
   {
    "id": "rss-838008942",
@@ -146,18 +278,6 @@
    "place": "バングラデシュ"
   },
   {
-   "id": "rss-202112142",
-   "title": "【三里河中国経済観察】中国、企業への不当な費用徴収を規制 民間投資の拡大へ環境整備",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.198,
-   "lon": 116.035,
-   "cat": "economy",
-   "at": "2026-12-28T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668407",
-   "place": "中国"
-  },
-  {
    "id": "rss-3778484002",
    "title": "挑んだのは 「 社会の常識 」 「 女性が働きやすい社会に 」― 日本初のセクハラ裁判原告 ・ 福岡 ： 時事ドットコム",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -264,18 +384,6 @@
    "source": "mainichi.jp",
    "url": "https://mainichi.jp/articles/20261228/spp/sp0/006/191000c",
    "place": "東京"
-  },
-  {
-   "id": "rss-2850418595",
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月28日の動き）",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.563,
-   "lon": 38.119,
-   "cat": "conflict",
-   "at": "2026-12-28T05:02:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74089",
-   "place": "ロシア"
   },
   {
    "id": "rss-549893856",
@@ -432,18 +540,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669329",
    "place": "パリ"
-  },
-  {
-   "id": "rss-3123551760",
-   "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.022,
-   "lon": 37.13,
-   "cat": "conflict",
-   "at": "2026-12-27T20:47:06.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
-   "place": "ロシア"
   },
   {
    "id": "rss-1046315422",
@@ -624,78 +720,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669294",
    "place": "キーウ"
-  },
-  {
-   "id": "rss-174774866",
-   "title": "勝利目指して一丸 、 頂点へ駆け抜けろ 東亜学園 、 下北沢成徳など東京都代表男女6校の主将 春高バレー出場校紹介",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.741,
-   "lon": 139.08,
-   "cat": "other",
-   "at": "2026-12-27T01:45:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261227-CVSSADEX3FOVDALFD63UO4I2VA/",
-   "place": "東京"
-  },
-  {
-   "id": "rss-4116293107",
-   "title": "ロシアによるさらなる攻撃、ゼレンスキー氏が警告 キーウで広範囲の停電・断水被害",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.379,
-   "lon": 31.187,
-   "cat": "conflict",
-   "at": "2026-12-27T01:20:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257069.html?ref=rss",
-   "place": "キーウ"
-  },
-  {
-   "id": "rss-1076898545",
-   "title": "イスラエル、ベイルート近郊を攻撃 ヒズボラの軍事指導者狙う",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.31,
-   "lon": 35.298,
-   "cat": "conflict",
-   "at": "2026-12-26T23:40:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257067.html?ref=rss",
-   "place": "ベイルート"
-  },
-  {
-   "id": "rss-2066602633",
-   "title": "ポーランド南東部で無人機墜落 ロシアのものか",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.752,
-   "lon": 20.944,
-   "cat": "disaster",
-   "at": "2026-12-26T23:21:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669287",
-   "place": "ポーランド"
-  },
-  {
-   "id": "rss-1967781254",
-   "title": "韓国与党 、 弾劾巡り深まるジレンマ ８０年代民主化勢力 、 窮地に ― 学生抗議拡大も大統領沈黙 ： 時事ドットコム",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.125,
-   "lon": 127.148,
-   "cat": "politics",
-   "at": "2026-12-26T23:00:00.000Z",
-   "source": "jiji.com",
-   "url": "https://www.jiji.com/jc/article?k=2026122600196&g=int",
-   "place": "韓国"
-  },
-  {
-   "id": "rss-2100157871",
-   "title": "韓国、原子力潜水艦建造計画に着手 米国と燃料調達協議",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 37.456,
-   "lon": 127.666,
-   "cat": "diplomacy",
-   "at": "2026-12-26T22:29:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669281",
-   "place": "韓国"
   }
  ]
 }
