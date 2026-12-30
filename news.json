@@ -1,29 +1,149 @@
 {
- "updatedAt": "2026-12-29T23:26:58.646Z",
+ "updatedAt": "2026-12-30T03:39:21.925Z",
  "items": [
   {
-   "id": "rss-2424602937",
-   "title": "米国のキューバ攻撃に非難相次ぐ 国連安保理 米大使は反論",
+   "id": "rss-1127915012",
+   "title": "キューバでの最終的な目標は民主主義の実現、ルビオ米国務長官が示唆",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.681,
-   "lon": -82.447,
-   "cat": "conflict",
-   "at": "2026-12-29T22:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669535",
+   "lat": 23.153,
+   "lon": -83.151,
+   "cat": "other",
+   "at": "2026-12-30T02:56:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35257146.html?ref=rss",
    "place": "キューバ"
   },
   {
-   "id": "rss-2458158175",
-   "title": "金正恩氏、米国のキューバ攻撃を「最も重大な主権侵害」と非難 トランプ氏には「好意」",
+   "id": "rss-3365599067",
+   "title": "北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.782,
-   "lon": -82.045,
+   "lat": 39.531,
+   "lon": 125.593,
    "cat": "conflict",
-   "at": "2026-12-29T22:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669533",
+   "at": "2026-12-30T02:40:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99404",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-2038491428",
+   "title": "キューバを支持するロシア、ゼレンスキー氏が「愚か」と批判 ウクライナへの攻撃準備理由に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.652,
+   "lon": -82.485,
+   "cat": "conflict",
+   "at": "2026-12-30T02:18:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35257145.html?ref=rss",
    "place": "キューバ"
+  },
+  {
+   "id": "rss-4256578553",
+   "title": "米のキューバ攻撃を中ロが激しく非難、米は反論 国連安保理",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.946,
+   "lon": -81.828,
+   "cat": "conflict",
+   "at": "2026-12-30T02:16:34.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6d992pd583wo?at_medium=RSS&at_campaign=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-529276443",
+   "title": "吸血鬼小説が殺人誘発と疑われ逮捕されたメキシコ人作家「一番したくないのは殺人犯を称賛すること」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 19.059,
+   "lon": -98.786,
+   "cat": "other",
+   "at": "2026-12-30T02:05:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669546",
+   "place": "メキシコ"
+  },
+  {
+   "id": "rss-1280109100",
+   "title": "「 86世代 」 に若者が不信 弾劾で揺れる韓国政治 、 転換点か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.331,
+   "lon": 127.5,
+   "cat": "other",
+   "at": "2026-12-30T01:30:00.000Z",
+   "source": "mainichi.jp",
+   "url": "https://mainichi.jp/articles/20261229/k00/00m/030/254000c",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-2108532063",
+   "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 44.62,
+   "lon": 34.422,
+   "cat": "other",
+   "at": "2026-12-30T01:13:35.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+   "place": "クリミア"
+  },
+  {
+   "id": "rss-562831681",
+   "title": "ローマ教皇に新たな家族、子犬の「マックス」の写真公開",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 42.168,
+   "lon": 12.018,
+   "cat": "other",
+   "at": "2026-12-30T01:09:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669544",
+   "place": "ローマ"
+  },
+  {
+   "id": "rss-2158717825",
+   "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 32.046,
+   "lon": 34.36,
+   "cat": "other",
+   "at": "2026-12-30T00:51:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
+   "place": "ガザ"
+  },
+  {
+   "id": "rss-2175495444",
+   "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 56.026,
+   "lon": 37.214,
+   "cat": "politics",
+   "at": "2026-12-30T00:42:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3708179838",
+   "title": "キューバ・ハバナの造船所、米国の攻撃前後の様子 衛星画像で判明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.01,
+   "lon": -81.741,
+   "cat": "conflict",
+   "at": "2026-12-30T00:32:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35257143.html?ref=rss",
+   "place": "ハバナ"
+  },
+  {
+   "id": "rss-2625934365",
+   "title": "ゼレンスキー氏、ロシアが停戦前に大規模ミサイル攻撃を準備と警告 プーチン氏は「破壊に快感」と非難",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.774,
+   "lon": 38.401,
+   "cat": "conflict",
+   "at": "2026-12-30T00:14:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669539",
+   "place": "ロシア"
   },
   {
    "id": "rss-1339291608",
@@ -35,30 +155,6 @@
    "at": "2026-12-29T20:53:38.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-4254095819",
-   "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.693,
-   "lon": -82.354,
-   "cat": "conflict",
-   "at": "2026-12-29T20:33:45.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-3554595023",
-   "title": "ロシア関与疑惑の爆発 、 捜査は 「 自国主導 」 セルビア次期大統領語る ： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 56.187,
-   "lon": 37.351,
-   "cat": "politics",
-   "at": "2026-12-29T15:15:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVDY3VHXVDYUHBI009M.html",
    "place": "ロシア"
   },
   {
@@ -288,18 +384,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669487",
    "place": "ガザ"
-  },
-  {
-   "id": "rss-3768526945",
-   "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.554,
-   "lon": 38.106,
-   "cat": "conflict",
-   "at": "2026-12-29T02:52:08.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss",
-   "place": "ロシア"
   },
   {
    "id": "rss-804306609",
@@ -602,18 +686,6 @@
    "place": "ベイルート"
   },
   {
-   "id": "rss-4257962231",
-   "title": "北朝鮮 最高人民会議前にキム総書記の動静を連日報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.55,
-   "lon": 125.961,
-   "cat": "other",
-   "at": "2026-12-28T04:36:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98860",
-   "place": "北朝鮮"
-  },
-  {
    "id": "rss-1637843091",
    "title": "AI半導体の中国横流し疑惑、メガスピードを金融犯罪で起訴 シンガポール",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -624,78 +696,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669371",
    "place": "シンガポール"
-  },
-  {
-   "id": "rss-1457480811",
-   "title": "撮影するのを忘れてしまうほど 永瀬正敏が撮ったベルリン ( 401 ) | 朝日新聞デジタルマガジン ＆[ and ]",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 52.1,
-   "lon": 13.602,
-   "cat": "other",
-   "at": "2026-12-28T03:30:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/and/travel/article/17124049",
-   "place": "ベルリン"
-  },
-  {
-   "id": "rss-2661993674",
-   "title": "ゼレンスキー氏、初のウクライナ製ミサイルのみ使用のロシア攻撃が成功と評価",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.292,
-   "lon": 31.07,
-   "cat": "conflict",
-   "at": "2026-12-28T02:51:32.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cq999y7n437xo?at_medium=RSS&at_campaign=rss",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3189676498",
-   "title": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 43.927,
-   "lon": 21.251,
-   "cat": "politics",
-   "at": "2026-12-28T01:41:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
-   "place": "セルビア"
-  },
-  {
-   "id": "rss-2310572681",
-   "title": "ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.925,
-   "lon": 30.315,
-   "cat": "conflict",
-   "at": "2026-12-28T01:06:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257085.html?ref=rss",
-   "place": "ウクライナ"
-  },
-  {
-   "id": "rss-4087816750",
-   "title": "セルビア大統領選、学生主導勢力の大学教授が勝利宣言",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 44.602,
-   "lon": 20.552,
-   "cat": "politics",
-   "at": "2026-12-28T00:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669343",
-   "place": "セルビア"
-  },
-  {
-   "id": "rss-4054261512",
-   "title": "ウクライナ、国産弾道ミサイルで初のロシア領内攻撃 ゼレンスキー氏",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 49.914,
-   "lon": 30.643,
-   "cat": "conflict",
-   "at": "2026-12-27T23:38:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669341",
-   "place": "ウクライナ"
   }
  ]
 }
