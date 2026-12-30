@@ -1,17 +1,149 @@
 {
- "updatedAt": "2026-12-30T03:39:21.925Z",
+ "updatedAt": "2026-12-30T11:17:52.936Z",
  "items": [
   {
-   "id": "rss-1127915012",
-   "title": "キューバでの最終的な目標は民主主義の実現、ルビオ米国務長官が示唆",
+   "id": "rss-3068674737",
+   "title": "【詳細】ロシア ウクライナに軍事侵攻（12月29日の動き）",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.153,
-   "lon": -83.151,
-   "cat": "other",
-   "at": "2026-12-30T02:56:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35257146.html?ref=rss",
+   "lat": 55.952,
+   "lon": 37.114,
+   "cat": "conflict",
+   "at": "2026-12-30T11:15:54.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261111de74090",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3619467377",
+   "title": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.894,
+   "lon": -81.896,
+   "cat": "conflict",
+   "at": "2026-12-30T11:07:18.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99543",
    "place": "キューバ"
+  },
+  {
+   "id": "rss-3180751068",
+   "title": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.117,
+   "lon": -83.122,
+   "cat": "diplomacy",
+   "at": "2026-12-30T09:49:31.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99423",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2090554067",
+   "title": "機内で電子機器の充電装置が発火し乗客やけど、離陸中止 米シカゴ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 41.831,
+   "lon": -86.934,
+   "cat": "other",
+   "at": "2026-12-30T07:55:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35257152.html?ref=rss",
+   "place": "シカゴ"
+  },
+  {
+   "id": "rss-3701685675",
+   "title": "【分析】キューバ攻撃は中国へのメッセージでもあるのか、台湾問題で微妙な発言繰り返すトランプ氏",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.694,
+   "lon": -82.164,
+   "cat": "conflict",
+   "at": "2026-12-30T07:10:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35257151.html?ref=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-3260312740",
+   "title": "【三里河中国経済観察】中国、輸入拡大で世界に新たなビジネス機会",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.064,
+   "lon": 115.858,
+   "cat": "economy",
+   "at": "2026-12-30T07:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668812",
+   "place": "中国"
+  },
+  {
+   "id": "rss-2341406390",
+   "title": "中国人向け代理出産ビジネスが社会問題化、スキャンダル受け法規制強化へ キルギス",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.846,
+   "lon": 117.166,
+   "cat": "other",
+   "at": "2026-12-30T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669570",
+   "place": "中国"
+  },
+  {
+   "id": "rss-394908396",
+   "title": "北朝鮮の暗号資産窃取額、2026年は1兆円超 外貨調達の主要手段",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.624,
+   "lon": 126.06,
+   "cat": "other",
+   "at": "2026-12-30T06:05:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669558",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-2340567747",
+   "title": "中国、映画を起点に新たな消費を開拓 観光や飲食との連携も拡大",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.845,
+   "lon": 117.088,
+   "cat": "other",
+   "at": "2026-12-30T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669502",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1284438836",
+   "title": "北朝鮮キム総書記「日本は地域の最も重大な安全保障上の脅威」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 38.816,
+   "lon": 126.316,
+   "cat": "other",
+   "at": "2026-12-30T05:07:41.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99452",
+   "place": "北朝鮮"
+  },
+  {
+   "id": "rss-338757715",
+   "title": "イギリスはアメリカのキューバ攻撃を「支持できない」とバーナム首相",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.938,
+   "lon": -0.055,
+   "cat": "conflict",
+   "at": "2026-12-30T03:37:59.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cm622z6evw0zo?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-462018872",
+   "title": "11歳男児、モンゴルのチベット仏教最高位に即位 中国との外交に影響か",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 47.754,
+   "lon": 107.481,
+   "cat": "other",
+   "at": "2026-12-30T03:31:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669554",
+   "place": "モンゴル"
   },
   {
    "id": "rss-3365599067",
@@ -24,30 +156,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99404",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-2038491428",
-   "title": "キューバを支持するロシア、ゼレンスキー氏が「愚か」と批判 ウクライナへの攻撃準備理由に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.652,
-   "lon": -82.485,
-   "cat": "conflict",
-   "at": "2026-12-30T02:18:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257145.html?ref=rss",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-4256578553",
-   "title": "米のキューバ攻撃を中ロが激しく非難、米は反論 国連安保理",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.946,
-   "lon": -81.828,
-   "cat": "conflict",
-   "at": "2026-12-30T02:16:34.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/c6d992pd583wo?at_medium=RSS&at_campaign=rss",
-   "place": "キューバ"
   },
   {
    "id": "rss-529276443",
@@ -146,18 +254,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-1339291608",
-   "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.495,
-   "lon": 38.105,
-   "cat": "diplomacy",
-   "at": "2026-12-29T20:53:38.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-955990654",
    "title": "フィンランド領内に侵入した巡航ミサイル、不具合によるものとプーチン氏が主張 専門家は懐疑的な見方",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -168,18 +264,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35257136.html?ref=rss",
    "place": "フィンランド"
-  },
-  {
-   "id": "rss-2367471246",
-   "title": "中国 、「 台湾出席者 」 巡り日本を揺さぶり 意向に沿った村山政権の対応 95年外交文書",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.184,
-   "lon": 115.941,
-   "cat": "politics",
-   "at": "2026-12-29T14:15:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261229-OHLTK7ASGNJ5LEHMRWS3SXRTAU/",
-   "place": "中国"
   },
   {
    "id": "rss-1671050181",
@@ -228,30 +312,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99304",
    "place": "韓国"
-  },
-  {
-   "id": "rss-2407531128",
-   "title": "中国、企業にサイバー対策強化を要請 AI使った攻撃相次ぐ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.782,
-   "lon": 117.082,
-   "cat": "conflict",
-   "at": "2026-12-29T11:15:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669518",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2306865414",
-   "title": "中国、米にキューバ軍事作戦の停止要求 「地域の平和損なう」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.397,
-   "lon": 116.301,
-   "cat": "conflict",
-   "at": "2026-12-29T09:39:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669512",
-   "place": "中国"
   },
   {
    "id": "rss-3704229491",
@@ -434,18 +494,6 @@
    "place": "モスクワ"
   },
   {
-   "id": "rss-936968197",
-   "title": "対中露傾斜で日本敵視強める北朝鮮 、 在日同胞の訪朝は拡大 … 日朝交渉見据えパイプ維持か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.899,
-   "lon": 126.427,
-   "cat": "diplomacy",
-   "at": "2026-12-28T23:45:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261229-J6RPL373LRJT7HDFP7FDII5PEY/",
-   "place": "北朝鮮"
-  },
-  {
    "id": "rss-753826657",
    "title": "ノーベル平和賞マチャド氏、米国のキューバ攻撃を支持 共産主義政権は「西半球の脅威」",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -456,18 +504,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669463",
    "place": "チャド"
-  },
-  {
-   "id": "rss-4278245359",
-   "title": "北朝鮮への原発提供費 クリントン氏が日本に25~30 % の負担要請 [ 外交文書 ]： 朝日新聞",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.044,
-   "lon": 126.544,
-   "cat": "other",
-   "at": "2026-12-28T23:00:00.000Z",
-   "source": "asahi.com",
-   "url": "https://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html",
-   "place": "北朝鮮"
   },
   {
    "id": "rss-2779085094",
@@ -492,210 +528,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261228de99118",
    "place": "イスラエル"
-  },
-  {
-   "id": "rss-2939757030",
-   "title": "メガスピードをサーバー違法移転関与で起訴 シンガポール当局",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.148,
-   "lon": 104.39,
-   "cat": "other",
-   "at": "2026-12-28T10:45:06.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99082",
-   "place": "シンガポール"
-  },
-  {
-   "id": "rss-2420476210",
-   "title": "イラン・中国・ロシア、米国によるキューバ攻撃を非難 国際法と主権の侵害",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.864,
-   "lon": 50.86,
-   "cat": "conflict",
-   "at": "2026-12-28T10:43:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257103.html?ref=rss",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-2784654031",
-   "title": "イラン、米からの直接交渉打診認める リークは「心理戦」と反発",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.746,
-   "lon": 50.627,
-   "cat": "diplomacy",
-   "at": "2026-12-28T09:37:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669432",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-2784801126",
-   "title": "台湾、トランプ氏の「台湾侵攻不可避」発言報道に反発",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 25.577,
-   "lon": 121.528,
-   "cat": "conflict",
-   "at": "2026-12-28T07:30:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669408",
-   "place": "台湾"
-  },
-  {
-   "id": "rss-2902244459",
-   "title": "バングラデシュのハシナ元首相、帰国目指し国境に到着",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.875,
-   "lon": 89.735,
-   "cat": "politics",
-   "at": "2026-12-28T07:13:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669403",
-   "place": "バングラデシュ"
-  },
-  {
-   "id": "rss-3778484002",
-   "title": "挑んだのは 「 社会の常識 」 「 女性が働きやすい社会に 」― 日本初のセクハラ裁判原告 ・ 福岡 ： 時事ドットコム",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 33.564,
-   "lon": 131.126,
-   "cat": "other",
-   "at": "2026-12-28T06:30:00.000Z",
-   "source": "jiji.com",
-   "url": "https://www.jiji.com/jc/article?k=2026122800105&g=soc",
-   "place": "福岡"
-  },
-  {
-   "id": "rss-2042771613",
-   "title": "イスラエル首相、反政府デモの暴徒化受け省庁横断の対策チーム設置指示",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.076,
-   "lon": 34.827,
-   "cat": "politics",
-   "at": "2026-12-28T06:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669395",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-3279177179",
-   "title": "神社で鬼門を封じる御神羊 「 もこざね 」 と 「 もこみ 」 大阪 ・ 豊野の吉川八幡大神宮の境内に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.277,
-   "lon": 135.788,
-   "cat": "other",
-   "at": "2026-12-28T06:15:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261228-3GAZ7JYZ6VNSDEJIT5I6XPB6DI/",
-   "place": "大阪"
-  },
-  {
-   "id": "rss-889180442",
-   "title": "NYタイムズ 日本が米国に譲歩と報道",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.431,
-   "lon": -76.827,
-   "cat": "other",
-   "at": "2026-12-28T05:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669413",
-   "place": "アメリカ"
-  },
-  {
-   "id": "rss-855625204",
-   "title": "乗車すると「パンダ」に囲まれる！ パンダをテーマにしたモノレールが中国の重慶に登場",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 29.464,
-   "lon": 107.26,
-   "cat": "other",
-   "at": "2026-12-28T05:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669411",
-   "place": "重慶"
-  },
-  {
-   "id": "rss-2633247113",
-   "title": "トランプ政権 ： 米政権に翻弄される 「 リトル ・ ベネズエラ 」 「 1年後 」 の胸中は",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 10.64,
-   "lon": -67.526,
-   "cat": "politics",
-   "at": "2026-12-28T05:15:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261227/k00/00m/030/156000c",
-   "place": "ベネズエラ"
-  },
-  {
-   "id": "rss-2021963854",
-   "title": "死刑判決のバングラデシュ前首相が28日に帰国意向 混乱広がる",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.233,
-   "lon": 90.402,
-   "cat": "politics",
-   "at": "2026-12-28T05:15:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261228/k00/00m/030/118000c",
-   "place": "バングラデシュ"
-  },
-  {
-   "id": "rss-3679673081",
-   "title": "自転車で自由を取り戻す ガザの片脚サイクリストの闘い",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.686,
-   "lon": 33.956,
-   "cat": "other",
-   "at": "2026-12-28T05:15:00.000Z",
-   "source": "mainichi.jp",
-   "url": "https://mainichi.jp/articles/20261224/k00/00m/030/054000c",
-   "place": "ガザ"
-  },
-  {
-   "id": "rss-549893856",
-   "title": "シンガポール、エヌビディアの取引先メガスピードを起訴 チップ密輸疑惑めぐり",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 0.872,
-   "lon": 103.945,
-   "cat": "other",
-   "at": "2026-12-28T04:47:46.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cr2kk580lekyo?at_medium=RSS&at_campaign=rss",
-   "place": "シンガポール"
-  },
-  {
-   "id": "rss-4123343464",
-   "title": "フィンランド、撃墜した飛翔体はロシアの巡航ミサイルと確認",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 60.322,
-   "lon": 24.305,
-   "cat": "conflict",
-   "at": "2026-12-28T04:39:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669385",
-   "place": "フィンランド"
-  },
-  {
-   "id": "rss-1205421142",
-   "title": "ベイルートでヒズボラ軍事部門トップの葬儀 イスラエルが殺害",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 34.129,
-   "lon": 34.98,
-   "cat": "conflict",
-   "at": "2026-12-28T04:38:34.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/ck0ee4d25r02o?at_medium=RSS&at_campaign=rss",
-   "place": "ベイルート"
-  },
-  {
-   "id": "rss-1637843091",
-   "title": "AI半導体の中国横流し疑惑、メガスピードを金融犯罪で起訴 シンガポール",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.322,
-   "lon": 103.022,
-   "cat": "other",
-   "at": "2026-12-28T03:51:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669371",
-   "place": "シンガポール"
   }
  ]
 }
