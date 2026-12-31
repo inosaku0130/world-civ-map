@@ -1,6 +1,210 @@
 {
- "updatedAt": "2026-12-31T00:05:27.624Z",
+ "updatedAt": "2026-12-31T06:05:18.966Z",
  "items": [
+  {
+   "id": "rss-2425441580",
+   "title": "中国 化粧品ラベルに関する強制的な国家標準を発表 2029年から実施",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.27,
+   "lon": 116.054,
+   "cat": "other",
+   "at": "2026-12-31T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669561",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3637538615",
+   "title": "ネタニヤフ氏、首相公邸に居座り アイゼンコット氏はホテル暮らし イスラエル",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.074,
+   "lon": 34.824,
+   "cat": "politics",
+   "at": "2026-12-31T05:23:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669616",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2424455842",
+   "title": "第2次世界大戦中の日本軍による過酷な略奪がベトナムの飢饉を悪化させた=歴史学者",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 20.786,
+   "lon": 106.287,
+   "cat": "other",
+   "at": "2026-12-31T05:20:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669505",
+   "place": "ベトナム"
+  },
+  {
+   "id": "rss-2323790128",
+   "title": "中国でアルツハイマー病治療に新たな進展",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.394,
+   "lon": 116.221,
+   "cat": "other",
+   "at": "2026-12-31T05:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669503",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3654316234",
+   "title": "米大使館、キューバ滞在の米国民に出国検討を勧告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.357,
+   "lon": -82.802,
+   "cat": "diplomacy",
+   "at": "2026-12-31T04:48:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669615",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-1375045045",
+   "title": "中国 「反スパイ法」新たな実施条例 AIやドローン利用が対象に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.712,
+   "lon": 116.987,
+   "cat": "conflict",
+   "at": "2026-12-31T04:45:31.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3671093853",
+   "title": "「お前らの村が焼け落ちますように」イスラエルのサッカー試合で人種差別的チャント、アラブ系政党がFIFAに申し立て",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.489,
+   "lon": 35.377,
+   "cat": "other",
+   "at": "2026-12-31T04:29:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669614",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-3101316986",
+   "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.149,
+   "lon": 30.88,
+   "cat": "conflict",
+   "at": "2026-12-31T02:49:49.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6qxx44pen0xo?at_medium=RSS&at_campaign=rss",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-3471408777",
+   "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.569,
+   "lon": -82.33,
+   "cat": "conflict",
+   "at": "2026-12-31T02:46:00.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-3385727235",
+   "title": "武装集団がキリスト教徒コミュニティー襲撃、男性34人を斬首か モザンビーク",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -16.73,
+   "lon": 35.441,
+   "cat": "other",
+   "at": "2026-12-31T02:46:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669609",
+   "place": "モザンビーク"
+  },
+  {
+   "id": "rss-303796363",
+   "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.907,
+   "lon": 50.841,
+   "cat": "conflict",
+   "at": "2026-12-31T02:40:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35257170.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-2786967730",
+   "title": "キューバは「帝国にひざまずかない」とディアス＝カネル大統領、アメリカに対する強硬姿勢崩さず",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.733,
+   "lon": -82.034,
+   "cat": "politics",
+   "at": "2026-12-31T02:33:29.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crwyy77x35nyo?at_medium=RSS&at_campaign=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-3639184967",
+   "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.65,
+   "lon": -73.341,
+   "cat": "diplomacy",
+   "at": "2026-12-31T02:22:18.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
+   "place": "国連本部"
+  },
+  {
+   "id": "rss-3553503425",
+   "title": "トランプ氏、イランへの新たな攻撃を検討 米メディア報道",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 36.23,
+   "lon": 51.272,
+   "cat": "conflict",
+   "at": "2026-12-31T01:26:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669603",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3519948187",
+   "title": "気温55度も観測、アルゼンチン北西部で猛暑 37人死亡「経験したことのない暑さ」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": -34.941,
+   "lon": -58.073,
+   "cat": "conflict",
+   "at": "2026-12-31T01:06:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669601",
+   "place": "アルゼンチン"
+  },
+  {
+   "id": "rss-2626920103",
+   "title": "プーチン氏がウクライナ戦争終結と平和を望んでいると「強く感じる」 トランプ氏",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 50.253,
+   "lon": 31.019,
+   "cat": "conflict",
+   "at": "2026-12-31T00:29:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669595",
+   "place": "ウクライナ"
+  },
+  {
+   "id": "rss-2610142484",
+   "title": "ロシア、飛び地カリーニングラードに最大4000人増派へ NATO幹部",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.461,
+   "lon": 37.983,
+   "cat": "other",
+   "at": "2026-12-30T23:56:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669594",
+   "place": "ロシア"
+  },
   {
    "id": "rss-644614535",
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月31日の動き）",
@@ -14,30 +218,6 @@
    "place": "ロシア"
   },
   {
-   "id": "rss-4045554552",
-   "title": "CIA、キューバのドローンは米本土に到達できず 攻撃正当化するトランプ氏の主張に疑義 CNN EXCLUSIVE",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.177,
-   "lon": -83.042,
-   "cat": "conflict",
-   "at": "2026-12-30T23:52:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35257164.html?ref=rss",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-2559809627",
-   "title": "キューバ大統領、「帝国にひざまずかない」と表明 米空爆受け",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.612,
-   "lon": -82.54,
-   "cat": "conflict",
-   "at": "2026-12-30T22:51:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669591",
-   "place": "キューバ"
-  },
-  {
    "id": "rss-2514521621",
    "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -47,30 +227,6 @@
    "at": "2026-12-30T21:59:47.000Z",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
-   "place": "ロシア"
-  },
-  {
-   "id": "rss-2497744002",
-   "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.973,
-   "lon": -81.714,
-   "cat": "conflict",
-   "at": "2026-12-30T21:53:47.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-2480966383",
-   "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.777,
-   "lon": 36.881,
-   "cat": "other",
-   "at": "2026-12-30T20:41:58.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
    "place": "ロシア"
   },
   {
@@ -98,30 +254,6 @@
    "place": "シカゴ"
   },
   {
-   "id": "rss-3260312740",
-   "title": "【三里河中国経済観察】中国、輸入拡大で世界に新たなビジネス機会",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.064,
-   "lon": 115.858,
-   "cat": "economy",
-   "at": "2026-12-30T07:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668812",
-   "place": "中国"
-  },
-  {
-   "id": "rss-2341406390",
-   "title": "中国人向け代理出産ビジネスが社会問題化、スキャンダル受け法規制強化へ キルギス",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.846,
-   "lon": 117.166,
-   "cat": "other",
-   "at": "2026-12-30T06:50:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669570",
-   "place": "中国"
-  },
-  {
    "id": "rss-394908396",
    "title": "北朝鮮の暗号資産窃取額、2026年は1兆円超 外貨調達の主要手段",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -132,18 +264,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669558",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-2340567747",
-   "title": "中国、映画を起点に新たな消費を開拓 観光や飲食との連携も拡大",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.845,
-   "lon": 117.088,
-   "cat": "other",
-   "at": "2026-12-30T05:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669502",
-   "place": "中国"
   },
   {
    "id": "rss-1284438836",
@@ -384,114 +504,6 @@
    "source": "asahi.com",
    "url": "https://www.asahi.com/articles/ASVDX268NVDXUCVL00YM.html",
    "place": "大阪"
-  },
-  {
-   "id": "rss-2504776654",
-   "title": "ハバナ港付近で連続爆発、米国の攻撃の瞬間捉えた映像 現地の住民提供",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.488,
-   "lon": -82.628,
-   "cat": "conflict",
-   "at": "2026-12-29T06:03:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257125.html?ref=rss",
-   "place": "ハバナ"
-  },
-  {
-   "id": "rss-2699780198",
-   "title": "北京-上海間の高速鉄道が無停車直行に 所要時間はわずか4時間8分",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.253,
-   "lon": 116.109,
-   "cat": "other",
-   "at": "2026-12-29T05:40:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669497",
-   "place": "北京"
-  },
-  {
-   "id": "rss-2734174079",
-   "title": "上海、寄港地のない海上クルーズを2027年に本格展開 定期運航へ移行",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.327,
-   "lon": 120.838,
-   "cat": "other",
-   "at": "2026-12-29T05:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669421",
-   "place": "上海"
-  },
-  {
-   "id": "rss-3588859946",
-   "title": "米 ・ イスラエルがイラン攻撃 、 史上初の米中露首脳会談 2026年海外10大ニュース",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.381,
-   "lon": 35.233,
-   "cat": "conflict",
-   "at": "2026-12-29T04:00:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261229-WOMQIEVGR5LZPLEDVNXETEKGQI/",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-2107806518",
-   "title": "「 居酒屋で覚醒剤を売るな !」 大阪 ・ 西成にある衝撃の看板 誕生の理由を生みの親に尋ねた 釜ケ崎こもごも",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.09,
-   "lon": 135.194,
-   "cat": "other",
-   "at": "2026-12-29T04:00:00.000Z",
-   "source": "sankei.com",
-   "url": "https://www.sankei.com/article/20261229-CEFA7RQ2GNNRHOH6NWX7JCXPHU/",
-   "place": "大阪"
-  },
-  {
-   "id": "rss-2699633103",
-   "title": "ガザ紛争の死者、7万5000人に 保健省発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.78,
-   "lon": 34.081,
-   "cat": "other",
-   "at": "2026-12-29T03:15:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669487",
-   "place": "ガザ"
-  },
-  {
-   "id": "rss-804306609",
-   "title": "アルゼンチン、キューバ国民の「独裁体制」からの解放を支持 トランプ氏に同調",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": -35.021,
-   "lon": -58.103,
-   "cat": "other",
-   "at": "2026-12-29T01:45:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669470",
-   "place": "アルゼンチン"
-  },
-  {
-   "id": "rss-2134848130",
-   "title": "日本生命 、 インド生保の子会社化検討 海外事業の柱に ： 時事ドットコム",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 28.134,
-   "lon": 77.413,
-   "cat": "other",
-   "at": "2026-12-29T01:00:00.000Z",
-   "source": "jiji.com",
-   "url": "https://www.jiji.com/jc/article?k=2026122800569&g=eco",
-   "place": "インド"
-  },
-  {
-   "id": "rss-804159514",
-   "title": "プーチン氏、フィンランドへのロシア巡航ミサイル侵入を認める 謝罪は「極めて異例」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 59.618,
-   "lon": 24.966,
-   "cat": "conflict",
-   "at": "2026-12-29T00:34:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669466",
-   "place": "フィンランド"
   }
  ]
 }
