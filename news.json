@@ -1,17 +1,221 @@
 {
- "updatedAt": "2027-01-01T01:52:19.170Z",
+ "updatedAt": "2027-01-01T09:38:59.597Z",
  "items": [
   {
-   "id": "rss-3638524353",
-   "title": "「米国の弟分になれる」ライブ配信でキューバ攻撃支持した男を逮捕 ベトナム",
+   "id": "rss-3367816783",
+   "title": "トランプ氏、世界を少数の大国の勢力圏に分割する構想か キューバ攻撃で鮮明に",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.809,
-   "lon": -82.01,
+   "lat": 23.361,
+   "lon": -82.797,
    "cat": "conflict",
-   "at": "2027-01-01T01:38:00.000Z",
+   "at": "2027-01-01T08:09:00.000Z",
    "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669676",
+   "url": "https://www.afpbb.com/articles/-/3669696",
    "place": "キューバ"
+  },
+  {
+   "id": "rss-2757155522",
+   "title": "トランプ氏、イランが「悪さをしている」 軍事行動再開の「差し迫った」計画はないとも",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.601,
+   "lon": 52.11,
+   "cat": "conflict",
+   "at": "2027-01-01T07:10:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35257194.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3453052783",
+   "title": "【三里河中国経済観察】中国の金準備、世界第3位に浮上する見通し",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.409,
+   "lon": 116.507,
+   "cat": "economy",
+   "at": "2027-01-01T07:10:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668978",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3778324922",
+   "title": "中国・海南島、外国人観光客にマリンスポーツが人気",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.859,
+   "lon": 117.184,
+   "cat": "other",
+   "at": "2027-01-01T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669088",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3536940878",
+   "title": "【中国科技生活】中国のロボットハンド、巧みな動作を実現し世界市場へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.898,
+   "lon": 115.635,
+   "cat": "economy",
+   "at": "2027-01-01T07:00:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3668977",
+   "place": "中国"
+  },
+  {
+   "id": "rss-431451061",
+   "title": "ローマ教皇、チャウチャウの子犬「マックス」を迎え入れる",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 42.171,
+   "lon": 12.023,
+   "cat": "other",
+   "at": "2027-01-01T06:27:14.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmreeqevlrgeo?at_medium=RSS&at_campaign=rss",
+   "place": "ローマ"
+  },
+  {
+   "id": "rss-761804370",
+   "title": "台湾総統「台湾は台湾 中国は中国 混同してはならない」と強調",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 25.187,
+   "lon": 121.008,
+   "cat": "other",
+   "at": "2027-01-01T06:18:49.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270101de00055",
+   "place": "台湾"
+  },
+  {
+   "id": "rss-1008481428",
+   "title": "イギリス、2009年1月1日以降に生まれた人へのたばこ販売禁止 「無煙世代」の実現目指す",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.715,
+   "lon": -0.618,
+   "cat": "other",
+   "at": "2027-01-01T05:55:56.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/crgqqvxx0w82o?at_medium=RSS&at_campaign=rss",
+   "place": "イギリス"
+  },
+  {
+   "id": "rss-2391886342",
+   "title": "ミシン取引額が25倍超に急増 上海で「手作り縫製」体験店が人気",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.145,
+   "lon": 122.195,
+   "cat": "other",
+   "at": "2027-01-01T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669567",
+   "place": "上海"
+  },
+  {
+   "id": "rss-19747847",
+   "title": "トランプ氏、キューバへの地上部隊派遣を排除せず カストロ一族は「出ていくことになる」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 22.906,
+   "lon": -81.804,
+   "cat": "other",
+   "at": "2027-01-01T05:32:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/usa/35257192.html?ref=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-2872115645",
+   "title": "インド・カシミールの大規模雪崩、死者が少なくとも60人に",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 28.173,
+   "lon": 77.389,
+   "cat": "other",
+   "at": "2027-01-01T04:20:06.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmr44ng522qqo?at_medium=RSS&at_campaign=rss",
+   "place": "インド"
+  },
+  {
+   "id": "rss-280449704",
+   "title": "世界各地で2027年が始まる、英ロンドンの祝賀テーマは「希望と一体感」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 51.245,
+   "lon": 0.355,
+   "cat": "other",
+   "at": "2027-01-01T03:49:14.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cw8rrgzr5z6eo?at_medium=RSS&at_campaign=rss",
+   "place": "ロンドン"
+  },
+  {
+   "id": "rss-3300706307",
+   "title": "トランプ氏、カストロ一族は「キューバを出ていく」",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.597,
+   "lon": -82.482,
+   "cat": "other",
+   "at": "2027-01-01T03:44:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669692",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-1650893412",
+   "title": "ロシアとウクライナ、さらに捕虜交換 一時停戦はおおむね維持",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 55.856,
+   "lon": 36.986,
+   "cat": "conflict",
+   "at": "2027-01-01T03:42:23.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/c6y88elyj54lo?at_medium=RSS&at_campaign=rss",
+   "place": "ロシア"
+  },
+  {
+   "id": "rss-3317483926",
+   "title": "バングラデシュの「暴徒文化」終わらず、2026年に約400人死亡 人権団体は政府が責任追及怠っていると批判",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.409,
+   "lon": 90.447,
+   "cat": "conflict",
+   "at": "2027-01-01T03:26:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669691",
+   "place": "バングラデシュ"
+  },
+  {
+   "id": "rss-3334114450",
+   "title": "イランは「臨戦態勢」 アラグチ外相、新たな攻撃には反撃すると警告",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.305,
+   "lon": 51.638,
+   "cat": "conflict",
+   "at": "2027-01-01T02:54:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669686",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3267003974",
+   "title": "イスラエル軍、大隊ぐるみでガザ民間人を「人間の盾」として利用か 将校3人を事情聴取",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.62,
+   "lon": 33.792,
+   "cat": "other",
+   "at": "2027-01-01T02:28:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669682",
+   "place": "ガザ"
+  },
+  {
+   "id": "rss-3621746734",
+   "title": "台湾総統、対米関係は「強固で盤石」と強調 トランプ氏の発言で懸念広がる中",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 24.485,
+   "lon": 121.595,
+   "cat": "other",
+   "at": "2027-01-01T01:54:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669677",
+   "place": "台湾"
   },
   {
    "id": "rss-3510276021",
@@ -122,18 +326,6 @@
    "place": "ソウル"
   },
   {
-   "id": "rss-182551568",
-   "title": "中国 習近平国家主席が新年祝辞 党大会に向けて団結呼びかけ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.302,
-   "lon": 116.442,
-   "cat": "other",
-   "at": "2026-12-31T19:38:03.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99815",
-   "place": "中国"
-  },
-  {
    "id": "rss-2396947013",
    "title": "トルコ ロシア製の地対空ミサイルを国外へ移送",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -168,30 +360,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c6q880d85449o?at_medium=RSS&at_campaign=rss",
    "place": "ニュージーランド"
-  },
-  {
-   "id": "rss-3131680896",
-   "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.263,
-   "lon": 51.582,
-   "cat": "conflict",
-   "at": "2026-12-31T10:01:54.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-3132372444",
-   "title": "トランプ大統領 中国車などの販売を禁止する法案に署名",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 40.361,
-   "lon": 116.253,
-   "cat": "politics",
-   "at": "2026-12-31T09:24:32.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
-   "place": "中国"
   },
   {
    "id": "rss-1104515504",
@@ -230,18 +398,6 @@
    "place": "イスラエル"
   },
   {
-   "id": "rss-3226757502",
-   "title": "【三里河中国経済観察】中国、買い替え促進政策で長期的な消費拡大へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.341,
-   "lon": 116.493,
-   "cat": "economy",
-   "at": "2026-12-31T07:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668814",
-   "place": "中国"
-  },
-  {
    "id": "rss-3469762425",
    "title": "トランプ氏、米国からソマリアへの送金を禁止 狙いはイスラム過激派の資金源遮断",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -252,18 +408,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669618",
    "place": "ソマリア"
-  },
-  {
-   "id": "rss-3620760996",
-   "title": "タイの空港でイラン人数十人足止め、米イランが応酬",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.78,
-   "lon": 50.748,
-   "cat": "other",
-   "at": "2026-12-31T06:04:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669617",
-   "place": "イラン"
   },
   {
    "id": "rss-3637538615",
@@ -290,30 +434,6 @@
    "place": "ベトナム"
   },
   {
-   "id": "rss-3654316234",
-   "title": "米大使館、キューバ滞在の米国民に出国検討を勧告",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.357,
-   "lon": -82.802,
-   "cat": "diplomacy",
-   "at": "2026-12-31T04:48:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669615",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-2514521621",
-   "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 55.472,
-   "lon": 38.074,
-   "cat": "conflict",
-   "at": "2026-12-31T04:03:18.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
-   "place": "ロシア"
-  },
-  {
    "id": "rss-3101316986",
    "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -324,18 +444,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c6qxx44pen0xo?at_medium=RSS&at_campaign=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3471408777",
-   "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 22.569,
-   "lon": -82.33,
-   "cat": "conflict",
-   "at": "2026-12-31T02:46:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
-   "place": "キューバ"
   },
   {
    "id": "rss-3385727235",
@@ -384,102 +492,6 @@
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669595",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3451691187",
-   "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 28.857,
-   "lon": 76.778,
-   "cat": "other",
-   "at": "2026-12-30T11:24:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
-   "place": "インド"
-  },
-  {
-   "id": "rss-2090554067",
-   "title": "機内で電子機器の充電装置が発火し乗客やけど、離陸中止 米シカゴ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 41.831,
-   "lon": -86.934,
-   "cat": "other",
-   "at": "2026-12-30T07:55:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/usa/35257152.html?ref=rss",
-   "place": "シカゴ"
-  },
-  {
-   "id": "rss-394908396",
-   "title": "北朝鮮の暗号資産窃取額、2026年は1兆円超 外貨調達の主要手段",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.624,
-   "lon": 126.06,
-   "cat": "other",
-   "at": "2026-12-30T06:05:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669558",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-1284438836",
-   "title": "北朝鮮キム総書記「日本は地域の最も重大な安全保障上の脅威」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 38.816,
-   "lon": 126.316,
-   "cat": "other",
-   "at": "2026-12-30T05:07:41.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99452",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-338757715",
-   "title": "イギリスはアメリカのキューバ攻撃を「支持できない」とバーナム首相",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 50.938,
-   "lon": -0.055,
-   "cat": "conflict",
-   "at": "2026-12-30T03:37:59.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cm622z6evw0zo?at_medium=RSS&at_campaign=rss",
-   "place": "イギリス"
-  },
-  {
-   "id": "rss-462018872",
-   "title": "11歳男児、モンゴルのチベット仏教最高位に即位 中国との外交に影響か",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 47.754,
-   "lon": 107.481,
-   "cat": "other",
-   "at": "2026-12-30T03:31:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669554",
-   "place": "モンゴル"
-  },
-  {
-   "id": "rss-3365599067",
-   "title": "北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.531,
-   "lon": 125.593,
-   "cat": "conflict",
-   "at": "2026-12-30T02:40:00.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261230de99404",
-   "place": "北朝鮮"
-  },
-  {
-   "id": "rss-529276443",
-   "title": "吸血鬼小説が殺人誘発と疑われ逮捕されたメキシコ人作家「一番したくないのは殺人犯を称賛すること」",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 19.059,
-   "lon": -98.786,
-   "cat": "other",
-   "at": "2026-12-30T02:05:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669546",
-   "place": "メキシコ"
   }
  ]
 }
