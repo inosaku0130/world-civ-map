@@ -1,6 +1,174 @@
 {
- "updatedAt": "2027-01-02T03:20:21.152Z",
+ "updatedAt": "2027-01-02T10:40:03.282Z",
  "items": [
+  {
+   "id": "rss-1118976824",
+   "title": "ペルシャ湾など周辺でのタンカー接岸禁止へ イラン革命防衛隊",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.553,
+   "lon": 52.046,
+   "cat": "other",
+   "at": "2027-01-02T10:02:06.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00430",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-1944159541",
+   "title": "イラン大統領、抗戦姿勢強調 外相も「屈しない」 新たな攻撃受け",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.138,
+   "lon": 51.416,
+   "cat": "conflict",
+   "at": "2027-01-02T08:39:00.000Z",
+   "source": "CNN.co.jp",
+   "url": "https://www.cnn.co.jp/world/35257225.html?ref=rss",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3295624382",
+   "title": "イラン革命防衛隊、ペルシャ湾・オマーン湾の石油ターミナルへのタンカー接岸禁止 違反施設は攻撃対象",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 35.403,
+   "lon": 51.846,
+   "cat": "conflict",
+   "at": "2027-01-02T07:35:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669747",
+   "place": "イラン"
+  },
+  {
+   "id": "rss-3312402001",
+   "title": "米イスラエル、イランを武力で「屈服」させようとしている ペゼシュキアン大統領",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.769,
+   "lon": 34.15,
+   "cat": "politics",
+   "at": "2027-01-02T07:18:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669746",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2952577316",
+   "title": "中国・海南島で人気 若者のスポーツバカンス",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.032,
+   "lon": 115.814,
+   "cat": "other",
+   "at": "2027-01-02T06:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669406",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3262069144",
+   "title": "韓国、2026年輸出額で1兆ドル超え 中・米・独に次ぐ世界4位へ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 37.076,
+   "lon": 127.082,
+   "cat": "economy",
+   "at": "2027-01-02T06:49:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669745",
+   "place": "韓国"
+  },
+  {
+   "id": "rss-1540586503",
+   "title": "北京の通勤人口の3割近く 職場との往復に毎日2時間以上",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.36,
+   "lon": 116.518,
+   "cat": "other",
+   "at": "2027-01-02T05:50:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669623",
+   "place": "北京"
+  },
+  {
+   "id": "rss-3278846763",
+   "title": "ナイジェリア、国連大使を召還 米軍によるキューバ攻撃を国際法違反と非難したためか",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 9.256,
+   "lon": 6.989,
+   "cat": "conflict",
+   "at": "2027-01-02T05:43:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669744",
+   "place": "ナイジェリア"
+  },
+  {
+   "id": "rss-1523808884",
+   "title": "中国、各種産業の付加価値額の対GDP比を発表 デジタル経済が好調",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 39.938,
+   "lon": 115.69,
+   "cat": "economy",
+   "at": "2027-01-02T05:40:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669622",
+   "place": "中国"
+  },
+  {
+   "id": "rss-1574141741",
+   "title": "史上最高 中国天津港の年間貨物取扱量が6億トンを初突破",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 40.478,
+   "lon": 116.333,
+   "cat": "other",
+   "at": "2027-01-02T05:30:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669621",
+   "place": "中国"
+  },
+  {
+   "id": "rss-3362734858",
+   "title": "米イスラエルのイラン港湾都市攻撃で4人死亡、1歳女児も 国営テレビ",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.316,
+   "lon": 35.147,
+   "cat": "conflict",
+   "at": "2027-01-02T05:21:00.000Z",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3669743",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-2218096186",
+   "title": "キューバ、アメリカが攻撃したドローンは「防衛」用と主張 米当局は脅威と評価",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 23.374,
+   "lon": -82.856,
+   "cat": "conflict",
+   "at": "2027-01-02T05:03:04.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cw4ggr70jne9o?at_medium=RSS&at_campaign=rss",
+   "place": "キューバ"
+  },
+  {
+   "id": "rss-3823040756",
+   "title": "【エネルギー価格に影響は】アメリカとイスラエルがイラン攻撃",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 30.714,
+   "lon": 34.076,
+   "cat": "conflict",
+   "at": "2027-01-02T03:35:39.000Z",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00368",
+   "place": "イスラエル"
+  },
+  {
+   "id": "rss-645254952",
+   "title": "イスラエル軍の攻撃でパレスチナ人20人が死亡、ガザ地区の医療関係者らが証言",
+   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
+   "lat": 31.194,
+   "lon": 34.9,
+   "cat": "conflict",
+   "at": "2027-01-02T03:31:56.000Z",
+   "source": "BBC News Japan",
+   "url": "https://www.bbc.com/japanese/articles/cmy88d56l768o?at_medium=RSS&at_campaign=rss",
+   "place": "ガザ"
+  },
   {
    "id": "rss-3518132168",
    "title": "ウクライナとロシアの年末年始の停戦終了、この期間のロシアの攻撃で6人死亡とウクライナ政府",
@@ -12,30 +180,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c6p9928jgn41o?at_medium=RSS&at_campaign=rss",
    "place": "ウクライナ"
-  },
-  {
-   "id": "rss-3669421586",
-   "title": "米・イスラエル、イラン攻撃を再開 イランは反撃を発表",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.099,
-   "lon": 34.857,
-   "cat": "conflict",
-   "at": "2027-01-02T02:56:41.000Z",
-   "source": "BBC News Japan",
-   "url": "https://www.bbc.com/japanese/articles/cmx22exqp2wvo?at_medium=RSS&at_campaign=rss",
-   "place": "イスラエル"
-  },
-  {
-   "id": "rss-3278662262",
-   "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 30.618,
-   "lon": 35.548,
-   "cat": "conflict",
-   "at": "2027-01-02T02:55:23.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
-   "place": "イスラエル"
   },
   {
    "id": "rss-1231351459",
@@ -50,42 +194,6 @@
    "place": "キューバ"
   },
   {
-   "id": "rss-2487858672",
-   "title": "イラン政権強硬派の有力人物ジャリリ氏、米イスラエルの攻撃で死亡 国営メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.304,
-   "lon": 51.713,
-   "cat": "conflict",
-   "at": "2027-01-02T02:35:00.000Z",
-   "source": "CNN.co.jp",
-   "url": "https://www.cnn.co.jp/world/35257220.html?ref=rss",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-3210603454",
-   "title": "米軍、イラン攻撃で大規模爆風爆弾（MOAB）を使用か 米メディア",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 35.6,
-   "lon": 52.032,
-   "cat": "conflict",
-   "at": "2027-01-02T02:35:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669732",
-   "place": "イラン"
-  },
-  {
-   "id": "rss-979430390",
-   "title": "トランプ氏、イラン攻撃で新議会との対立は避けられず 「弾劾決議案」提出を表明する民主党議員も",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 36.111,
-   "lon": 51.113,
-   "cat": "conflict",
-   "at": "2027-01-02T02:12:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669729",
-   "place": "イラン"
-  },
-  {
    "id": "rss-3937165898",
    "title": "イランの反撃に備えるイスラエル、テルアビブの空横切る迎撃ミサイルを確認",
    "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
@@ -96,18 +204,6 @@
    "source": "CNN.co.jp",
    "url": "https://www.cnn.co.jp/world/35257217.html?ref=rss",
    "place": "テルアビブ"
-  },
-  {
-   "id": "rss-1742321810",
-   "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 31.044,
-   "lon": 34.516,
-   "cat": "conflict",
-   "at": "2027-01-02T01:35:29.000Z",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
-   "place": "イスラエル"
   },
   {
    "id": "rss-1147353675",
@@ -180,54 +276,6 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20270101de00139",
    "place": "北朝鮮"
-  },
-  {
-   "id": "rss-3367816783",
-   "title": "トランプ氏、世界を少数の大国の勢力圏に分割する構想か キューバ攻撃で鮮明に",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 23.361,
-   "lon": -82.797,
-   "cat": "conflict",
-   "at": "2027-01-01T08:09:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669696",
-   "place": "キューバ"
-  },
-  {
-   "id": "rss-3453052783",
-   "title": "【三里河中国経済観察】中国の金準備、世界第3位に浮上する見通し",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.409,
-   "lon": 116.507,
-   "cat": "economy",
-   "at": "2027-01-01T07:10:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668978",
-   "place": "中国"
-  },
-  {
-   "id": "rss-3778324922",
-   "title": "中国・海南島、外国人観光客にマリンスポーツが人気",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.859,
-   "lon": 117.184,
-   "cat": "other",
-   "at": "2027-01-01T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669088",
-   "place": "中国"
-  },
-  {
-   "id": "rss-3536940878",
-   "title": "【中国科技生活】中国のロボットハンド、巧みな動作を実現し世界市場へ",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 39.898,
-   "lon": 115.635,
-   "cat": "economy",
-   "at": "2027-01-01T07:00:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668977",
-   "place": "中国"
   },
   {
    "id": "rss-431451061",
@@ -444,42 +492,6 @@
    "source": "BBC News Japan",
    "url": "https://www.bbc.com/japanese/articles/c6q880d85449o?at_medium=RSS&at_campaign=rss",
    "place": "ニュージーランド"
-  },
-  {
-   "id": "rss-1104515504",
-   "title": "トランプ氏の「台湾は中国の一部」発言、半導体輸出規制強化法案めぐる対中宥和が狙いか 専門家分析",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 24.794,
-   "lon": 122.083,
-   "cat": "politics",
-   "at": "2026-12-31T08:07:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669631",
-   "place": "台湾"
-  },
-  {
-   "id": "rss-3469762425",
-   "title": "トランプ氏、米国からソマリアへの送金を禁止 狙いはイスラム過激派の資金源遮断",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 1.59,
-   "lon": 45.546,
-   "cat": "other",
-   "at": "2026-12-31T06:38:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669618",
-   "place": "ソマリア"
-  },
-  {
-   "id": "rss-2424455842",
-   "title": "第2次世界大戦中の日本軍による過酷な略奪がベトナムの飢饉を悪化させた=歴史学者",
-   "summary": "報道機関の見出しを自動で取り込み、見出しの地名から場所を推定しています。",
-   "lat": 20.786,
-   "lon": 106.287,
-   "cat": "other",
-   "at": "2026-12-31T05:20:00.000Z",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3669505",
-   "place": "ベトナム"
   }
  ]
 }
